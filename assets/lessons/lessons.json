@@ -1,0 +1,3938 @@
+{
+ "version": 1,
+ "count": 60,
+ "units": [
+  {
+   "id": "basics",
+   "title_en": "Basics",
+   "title_hi": "बुनियादी शुरुआत"
+  },
+  {
+   "id": "grammar",
+   "title_en": "Grammar Core",
+   "title_hi": "व्याकरण की बुनियाद"
+  },
+  {
+   "id": "conversation",
+   "title_en": "Daily Conversation",
+   "title_hi": "दैनिक बातचीत"
+  },
+  {
+   "id": "work",
+   "title_en": "Work & Office",
+   "title_hi": "काम और ऑफिस"
+  },
+  {
+   "id": "interview",
+   "title_en": "Interview English",
+   "title_hi": "इंटरव्यू अंग्रेज़ी"
+  },
+  {
+   "id": "fluency",
+   "title_en": "Advanced Fluency",
+   "title_hi": "उन्नत प्रवाह"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l01",
+   "unit": "basics",
+   "title": "Greetings & first words",
+   "phrases": [
+    {
+     "en": "Good morning! How are you?",
+     "hi": "सुप्रभात! आप कैसे हैं?",
+     "pron": "गुड मॉर्निंग! हाउ आर यू?"
+    },
+    {
+     "en": "I am fine, thank you. And you?",
+     "hi": "मैं ठीक हूँ, धन्यवाद। और आप?",
+     "pron": "आई ऐम फ़ाइन, थैंक यू। ऐंड यू?"
+    },
+    {
+     "en": "Nice to meet you.",
+     "hi": "आपसे मिलकर खुशी हुई।",
+     "pron": "नाइस टू मीट यू।"
+    },
+    {
+     "en": "See you later!",
+     "hi": "फिर मिलेंगे!",
+     "pron": "सी यू लेटर!"
+    },
+    {
+     "en": "Have a nice day!",
+     "hi": "आपका दिन शुभ हो!",
+     "pron": "हैव अ नाइस डे!"
+    }
+   ],
+   "grammar": {
+    "point": "Greeting responses",
+    "explain_hi": "अंग्रेज़ी में 'How are you?' का जवाब सवाल नहीं, एक अभिवादन है। छोटा जवाब दें: 'Fine, thanks. And you?' लंबा जवाब देने की ज़रूरत नहीं।"
+   },
+   "quiz": [
+    {
+     "q": "How are you? का सही जवाब क्या है?",
+     "choices": [
+      "I am fine, thank you.",
+      "I am 25 years old.",
+      "Yes, I am."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'Nice to meet you' कब कहते हैं?",
+     "choices": [
+      "पहली बार मिलने पर",
+      "रोज़ दोस्त से",
+      "सोने से पहले"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'See you later' का मतलब?",
+     "choices": [
+      "फिर मिलेंगे",
+      "मुझे देखो",
+      "बाद में आओ"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "unit": "basics",
+   "title": "Introducing yourself",
+   "phrases": [
+    {
+     "en": "My name is Ravi. I am from Delhi.",
+     "hi": "मेरा नाम रवि है। मैं दिल्ली से हूँ।",
+     "pron": "माई नेम इज़ रवि। आई ऐम फ्रॉम दिल्ली।"
+    },
+    {
+     "en": "I work as a teacher.",
+     "hi": "मैं शिक्षक के रूप में काम करता हूँ।",
+     "pron": "आई वर्क ऐज़ अ टीचर।"
+    },
+    {
+     "en": "I am learning English these days.",
+     "hi": "मैं इन दिनों अंग्रेज़ी सीख रहा हूँ।",
+     "pron": "आई ऐम लर्निंग इंग्लिश दीज़ डेज़।"
+    },
+    {
+     "en": "What do you do?",
+     "hi": "आप क्या करते हैं?",
+     "pron": "व्हाट डू यू डू?"
+    },
+    {
+     "en": "I live with my family.",
+     "hi": "मैं अपने परिवार के साथ रहता हूँ।",
+     "pron": "आई लिव विद माई फ़ैमिली।"
+    }
+   ],
+   "grammar": {
+    "point": "I am vs My",
+    "explain_hi": "अपना नाम बताने के लिए: 'My name is...' या 'I am...'। 'Myself Ravi' गलत है — बोलचाल में 'I am Ravi' कहें।"
+   },
+   "quiz": [
+    {
+     "q": "सही परिचय कौन सा है?",
+     "choices": [
+      "I am Ravi.",
+      "Myself Ravi.",
+      "Me Ravi."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'What do you do?' का मतलब?",
+     "choices": [
+      "आप क्या काम करते हैं?",
+      "आप क्या कर रहे हैं?",
+      "आप कहाँ जाते हैं?"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'I work as a teacher' में 'as' का काम?",
+     "choices": [
+      "पद/भूमिका बताना",
+      "समय बताना",
+      "जगह बताना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "unit": "basics",
+   "title": "Polite words",
+   "phrases": [
+    {
+     "en": "Please help me.",
+     "hi": "कृपया मेरी मदद कीजिए।",
+     "pron": "प्लीज़ हेल्प मी।"
+    },
+    {
+     "en": "Thank you very much.",
+     "hi": "बहुत-बहुत धन्यवाद।",
+     "pron": "थैंक यू वैरी मच।"
+    },
+    {
+     "en": "Excuse me, where is the station?",
+     "hi": "माफ़ कीजिए, स्टेशन कहाँ है?",
+     "pron": "एक्सक्यूज़ मी, व्हेयर इज़ द स्टेशन?"
+    },
+    {
+     "en": "I am sorry for the delay.",
+     "hi": "देरी के लिए मुझे खेद है।",
+     "pron": "आई ऐम सॉरी फ़ॉर द डिले।"
+    },
+    {
+     "en": "You are welcome.",
+     "hi": "आपका स्वागत है / कोई बात नहीं।",
+     "pron": "यू आर वेलकम।"
+    }
+   ],
+   "grammar": {
+    "point": "Please & Excuse me",
+    "explain_hi": "'Please' विनम्रता बढ़ाता है — वाक्य के शुरू या अंत में रखें। किसी को टोकने या ध्यान खींचने के लिए 'Excuse me' कहें, 'Sorry' गलती के बाद।"
+   },
+   "quiz": [
+    {
+     "q": "किसी अजनबी से पूछने से पहले क्या कहेंगे?",
+     "choices": [
+      "Excuse me",
+      "Sorry",
+      "Thanks"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'You are welcome' कब कहते हैं?",
+     "choices": [
+      "Thank you के जवाब में",
+      "गलती पर",
+      "मिलने पर"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'I am sorry for the delay' का मतलब?",
+     "choices": [
+      "देरी के लिए खेद है",
+      "मुझे देर होगी",
+      "आप देर से आए"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "unit": "basics",
+   "title": "Numbers, time & dates",
+   "phrases": [
+    {
+     "en": "What time is it?",
+     "hi": "समय क्या हुआ है?",
+     "pron": "व्हाट टाइम इज़ इट?"
+    },
+    {
+     "en": "It is half past ten.",
+     "hi": "साढ़े दस बजे हैं।",
+     "pron": "इट इज़ हाफ़ पास्ट टेन।"
+    },
+    {
+     "en": "The meeting is at 3 pm.",
+     "hi": "मीटिंग दोपहर 3 बजे है।",
+     "pron": "द मीटिंग इज़ ऐट थ्री पीएम।"
+    },
+    {
+     "en": "Today is Monday, 5th January.",
+     "hi": "आज सोमवार, 5 जनवरी है।",
+     "pron": "टुडे इज़ मंडे, फ़िफ़्थ ऑफ़ जनवरी।"
+    },
+    {
+     "en": "I will come in five minutes.",
+     "hi": "मैं पाँच मिनट में आऊँगा।",
+     "pron": "आई विल कम इन फ़ाइव मिनट्स।"
+    }
+   ],
+   "grammar": {
+    "point": "Telling time",
+    "explain_hi": "साढ़े = 'half past' (10:30 = half past ten), सवा = 'quarter past', पौने = 'quarter to'। तारीख: '5th January' या 'January 5th' दोनों सही।"
+   },
+   "quiz": [
+    {
+     "q": "10:30 को अंग्रेज़ी में कैसे कहें?",
+     "choices": [
+      "Half past ten",
+      "Ten half",
+      "Thirty ten"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'quarter to nine' का समय?",
+     "choices": [
+      "8:45",
+      "9:15",
+      "9:45"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'I will come in five minutes' में 'in' का मतलब?",
+     "choices": [
+      "पाँच मिनट बाद",
+      "पाँच मिनट के अंदर ही",
+      "हमेशा पाँच"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "unit": "basics",
+   "title": "Family & relations",
+   "phrases": [
+    {
+     "en": "This is my mother.",
+     "hi": "यह मेरी माता जी हैं।",
+     "pron": "दिस इज़ माई मदर।"
+    },
+    {
+     "en": "I have two brothers and one sister.",
+     "hi": "मेरे दो भाई और एक बहन हैं।",
+     "pron": "आई हैव टू ब्रदर्स ऐंड वन सिस्टर।"
+    },
+    {
+     "en": "My father is a farmer.",
+     "hi": "मेरे पिता किसान हैं।",
+     "pron": "माई फ़ादर इज़ अ फ़ार्मर।"
+    },
+    {
+     "en": "We are a joint family.",
+     "hi": "हम संयुक्त परिवार हैं।",
+     "pron": "वी आर अ जॉइंट फ़ैमिली।"
+    },
+    {
+     "en": "My grandmother tells us stories.",
+     "hi": "मेरी दादी हमें कहानियाँ सुनाती हैं।",
+     "pron": "माई ग्रैंडमदर टेल्स अस स्टोरीज़।"
+    }
+   ],
+   "grammar": {
+    "point": "This is...",
+    "explain_hi": "किसी से परिचय कराते समय 'This is...' कहें — 'He is my brother' परिचय में नहीं, जानकारी में कहते हैं। दोस्तों से 'Meet my friend Amit' भी कह सकते हैं।"
+   },
+   "quiz": [
+    {
+     "q": "परिचय कराने का सही तरीका?",
+     "choices": [
+      "This is my mother.",
+      "She is mother.",
+      "Mother is this."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'joint family' का मतलब?",
+     "choices": [
+      "संयुक्त परिवार",
+      "छोटा परिवार",
+      "दो परिवार"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'My grandmother tells us stories' में 'us' किसके लिए?",
+     "choices": [
+      "हमें",
+      "मुझे",
+      "उन्हें"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "unit": "basics",
+   "title": "Daily routine",
+   "phrases": [
+    {
+     "en": "I wake up at 6 am.",
+     "hi": "मैं सुबह 6 बजे उठता हूँ।",
+     "pron": "आई वेक अप ऐट 6 एएम।"
+    },
+    {
+     "en": "I go to office by metro.",
+     "hi": "मैं मेट्रो से ऑफिस जाता हूँ।",
+     "pron": "आई गो टू ऑफिस बाई मेट्रो।"
+    },
+    {
+     "en": "I have lunch at 1 pm.",
+     "hi": "मैं दोपहर 1 बजे खाना खाता हूँ।",
+     "pron": "आई हैव लंच ऐट 1 पीएम।"
+    },
+    {
+     "en": "I come back home by 7.",
+     "hi": "मैं 7 बजे तक घर लौट आता हूँ।",
+     "pron": "आई कम बैक होम बाई 7।"
+    },
+    {
+     "en": "I sleep early on weekdays.",
+     "hi": "मैं कार्यदिवसों पर जल्दी सोता हूँ।",
+     "pron": "आई स्लीप अर्ली ऑन वीकडेज़।"
+    }
+   ],
+   "grammar": {
+    "point": "Present simple for routine",
+    "explain_hi": "दिनचर्या के लिए present simple: 'I wake up'। तीसरे पुरुष एकवचन के साथ -s लगाएं: 'He wakes up', 'She goes'।"
+   },
+   "quiz": [
+    {
+     "q": "दिनचर्या किस tense में कहते हैं?",
+     "choices": [
+      "Present simple",
+      "Past simple",
+      "Future"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "सही वाक्य कौन सा?",
+     "choices": [
+      "She goes to office daily.",
+      "She go to office daily.",
+      "She going office."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'by metro' का मतलब?",
+     "choices": [
+      "मेट्रो से",
+      "मेट्रो में",
+      "मेट्रो के पास"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "unit": "basics",
+   "title": "Weather & seasons",
+   "phrases": [
+    {
+     "en": "It is very hot today.",
+     "hi": "आज बहुत गर्मी है।",
+     "pron": "इट इज़ वैरी हॉट टुडे।"
+    },
+    {
+     "en": "It is raining outside.",
+     "hi": "बाहर बारिश हो रही है।",
+     "pron": "इट इज़ रेनिंग आउटसाइड।"
+    },
+    {
+     "en": "The weather is pleasant.",
+     "hi": "मौसम सुहावना है।",
+     "pron": "द वेदर इज़ प्लेज़ेंट।"
+    },
+    {
+     "en": "It will be cold tomorrow.",
+     "hi": "कल ठंड होगी।",
+     "pron": "इट विल बी कोल्ड टुमॉरो।"
+    },
+    {
+     "en": "I love the monsoon season.",
+     "hi": "मुझे बरसात का मौसम पसंद है।",
+     "pron": "आई लव द मॉन्सून सीज़न।"
+    }
+   ],
+   "grammar": {
+    "point": "It for weather",
+    "explain_hi": "मौसम के लिए 'It' कर्ता बनता है: 'It is hot', 'It is raining'। हिंदी की तरह 'Today is hot' न कहें; 'It is hot today' कहें।"
+   },
+   "quiz": [
+    {
+     "q": "मौसम बताने के लिए कर्ता क्या होता है?",
+     "choices": [
+      "It",
+      "He",
+      "Today"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'It is raining' का मतलब?",
+     "choices": [
+      "बारिश हो रही है",
+      "बारिश हुई थी",
+      "बारिश होगी"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'pleasant weather' का मतलब?",
+     "choices": [
+      "सुहावना मौसम",
+      "गर्म मौसम",
+      "ठंडा मौसम"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "unit": "basics",
+   "title": "Asking directions",
+   "phrases": [
+    {
+     "en": "Excuse me, how can I reach the bus stand?",
+     "hi": "माफ़ कीजिए, बस स्टैंड कैसे पहुँचूँ?",
+     "pron": "एक्सक्यूज़ मी, हाउ कैन आई रीच द बस स्टैंड?"
+    },
+    {
+     "en": "Go straight and turn left.",
+     "hi": "सीधे जाइए और बाएँ मुड़िए।",
+     "pron": "गो स्ट्रेट ऐंड टर्न लेफ़्ट।"
+    },
+    {
+     "en": "Is it far from here?",
+     "hi": "क्या यह यहाँ से दूर है?",
+     "pron": "इज़ इट फ़ार फ्रॉम हियर?"
+    },
+    {
+     "en": "It is near the post office.",
+     "hi": "यह डाकघर के पास है।",
+     "pron": "इट इज़ नियर द पोस्ट ऑफिस।"
+    },
+    {
+     "en": "You can take an auto from here.",
+     "hi": "आप यहाँ से ऑटो ले सकते हैं।",
+     "pron": "यू कैन टेक ऑन ऑटो फ्रॉम हियर।"
+    }
+   ],
+   "grammar": {
+    "point": "Asking politely",
+    "explain_hi": "रास्ता पूछते समय 'Excuse me' से शुरू करें और सवाल को indirect बनाएं: 'How can I reach...?' सीधा 'Where is...?' भी ठीक है मगर indirect ज़्यादा विनम्र है।"
+   },
+   "quiz": [
+    {
+     "q": "सही विनम्र सवाल?",
+     "choices": [
+      "How can I reach the station?",
+      "Station where?",
+      "Tell station."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'turn left' का मतलब?",
+     "choices": [
+      "बाएँ मुड़िए",
+      "बाएँ जाइए",
+      "रुकिए"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'near the post office' का मतलब?",
+     "choices": [
+      "डाकघर के पास",
+      "डाकघर में",
+      "डाकघर से दूर"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "unit": "basics",
+   "title": "Shopping English",
+   "phrases": [
+    {
+     "en": "How much is this shirt?",
+     "hi": "यह कमीज़ कितने की है?",
+     "pron": "हाउ मच इज़ दिस शर्ट?"
+    },
+    {
+     "en": "It is too expensive.",
+     "hi": "यह बहुत महंगी है।",
+     "pron": "इट इज़ टू एक्सपेंसिव।"
+    },
+    {
+     "en": "Can you give a discount?",
+     "hi": "क्या आप छूट दे सकते हैं?",
+     "pron": "कैन यू गिव अ डिस्काउंट?"
+    },
+    {
+     "en": "Do you have a bigger size?",
+     "hi": "क्या बड़ा साइज़ है?",
+     "pron": "डू यू हैव अ बिगर साइज़?"
+    },
+    {
+     "en": "I will take it.",
+     "hi": "मैं इसे ले लूँगा।",
+     "pron": "आई विल टेक इट।"
+    }
+   ],
+   "grammar": {
+    "point": "How much",
+    "explain_hi": "कीमत पूछने के लिए 'How much is this...?'। 'How much' अगणनीय चीज़ों के लिए भी: 'How much rice?' गिनी जाने वाली चीज़ों के लिए 'How many?'"
+   },
+   "quiz": [
+    {
+     "q": "कीमत पूछने का सही तरीका?",
+     "choices": [
+      "How much is this?",
+      "What price this?",
+      "How many this?"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'discount' का मतलब?",
+     "choices": [
+      "छूट",
+      "बढ़ोतरी",
+      "मुफ्त"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'I will take it' का मतलब?",
+     "choices": [
+      "मैं इसे खरीदूँगा",
+      "मैं इसे ले जाऊँगा चुपके",
+      "मैं इसे देखूँगा"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "unit": "basics",
+   "title": "Food & eating out",
+   "phrases": [
+    {
+     "en": "A table for two, please.",
+     "hi": "दो लोगों के लिए टेबल, कृपया।",
+     "pron": "अ टेबल फ़ॉर टू, प्लीज़।"
+    },
+    {
+     "en": "Can I see the menu?",
+     "hi": "क्या मैं मेनू देख सकता हूँ?",
+     "pron": "कैन आई सी द मेन्यू?"
+    },
+    {
+     "en": "I would like some water.",
+     "hi": "मुझे थोड़ा पानी चाहिए।",
+     "pron": "आई वुड लाइक सम वॉटर।"
+    },
+    {
+     "en": "The food was delicious.",
+     "hi": "खाना बहुत स्वादिष्ट था।",
+     "pron": "द फ़ूड वाज़ डिलिशस।"
+    },
+    {
+     "en": "Can we have the bill, please?",
+     "hi": "क्या हमें बिल मिल सकता है?",
+     "pron": "कैन वी हैव द बिल, प्लीज़?"
+    }
+   ],
+   "grammar": {
+    "point": "I would like",
+    "explain_hi": "मंगवाते समय 'I would like...' सबसे विनम्र तरीका है; 'I want' थोड़ा रूखा लगता है। बिल माँगने के लिए 'Can we have the bill?' कहें।"
+   },
+   "quiz": [
+    {
+     "q": "खाना मँगाने का विनम्र तरीका?",
+     "choices": [
+      "I would like a dosa.",
+      "Give dosa.",
+      "I want dosa now."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'the bill, please' कब कहते हैं?",
+     "choices": [
+      "खाने के बाद",
+      "खाने से पहले",
+      "ऑर्डर करते समय"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'delicious' का मतलब?",
+     "choices": [
+      "स्वादिष्ट",
+      "ताज़ा",
+      "गर्म"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "unit": "grammar",
+   "title": "Be verbs: am, is, are",
+   "phrases": [
+    {
+     "en": "I am happy today.",
+     "hi": "मैं आज खुश हूँ।",
+     "pron": "आई ऐम हैपी टुडे।"
+    },
+    {
+     "en": "She is a doctor.",
+     "hi": "वह डॉक्टर है।",
+     "pron": "शी इज़ अ डॉक्टर।"
+    },
+    {
+     "en": "They are my friends.",
+     "hi": "वे मेरे दोस्त हैं।",
+     "pron": "दे आर माई फ्रेंड्स।"
+    },
+    {
+     "en": "Are you ready?",
+     "hi": "क्या आप तैयार हैं?",
+     "pron": "आर यू रेडी?"
+    },
+    {
+     "en": "We are not late.",
+     "hi": "हम देर से नहीं हैं।",
+     "pron": "वी आर नॉट लेट।"
+    }
+   ],
+   "grammar": {
+    "point": "am / is / are",
+    "explain_hi": "I के साथ am, he/she/it के साथ is, you/we/they के साथ are। सवाल में verb पहले: 'Are you ready?' नकार में not: 'She is not busy.'"
+   },
+   "quiz": [
+    {
+     "q": "सही वाक्य?",
+     "choices": [
+      "They are friends.",
+      "They is friends.",
+      "They am friends."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'वह डॉक्टर है' का अंग्रेज़ी?",
+     "choices": [
+      "She is a doctor.",
+      "She are a doctor.",
+      "She am a doctor."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "सवाल कैसे बनता है?",
+     "choices": [
+      "Are you ready?",
+      "You are ready?",
+      "Ready you are?"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "unit": "grammar",
+   "title": "Present simple",
+   "phrases": [
+    {
+     "en": "He plays cricket every Sunday.",
+     "hi": "वह हर रविवार क्रिकेट खेलता है।",
+     "pron": "ही प्लेज़ क्रिकेट एवरी संडे।"
+    },
+    {
+     "en": "She teaches in a school.",
+     "hi": "वह स्कूल में पढ़ाती है।",
+     "pron": "शी टीचिज़ इन अ स्कूल।"
+    },
+    {
+     "en": "We drink tea in the morning.",
+     "hi": "हम सुबह चाय पीते हैं।",
+     "pron": "वी ड्रिंक टी इन द मॉर्निंग।"
+    },
+    {
+     "en": "The train leaves at 8.",
+     "hi": "ट्रेन 8 बजे छूटती है।",
+     "pron": "द ट्रेन लीव्स ऐट 8।"
+    },
+    {
+     "en": "My father reads the newspaper daily.",
+     "hi": "मेरे पिता रोज़ अखबार पढ़ते हैं।",
+     "pron": "माई फ़ादर रीड्स द न्यूज़पेपर डेली।"
+    }
+   ],
+   "grammar": {
+    "point": "Third person -s",
+    "explain_hi": "He/she/it के साथ क्रिया में -s या -es जोड़ें: plays, goes, watches। I/you/we/they के साथ साधारण रूप: 'I play'। नियमित आदत और तथ्य present simple में।"
+   },
+   "quiz": [
+    {
+     "q": "सही वाक्य?",
+     "choices": [
+      "He plays cricket.",
+      "He play cricket.",
+      "He playing cricket."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'She ___ in a school.'",
+     "choices": [
+      "teaches",
+      "teach",
+      "teaching"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Present simple कब लगाते हैं?",
+     "choices": [
+      "नियमित आदतों के लिए",
+      "अभी चल रहे काम के लिए",
+      "भविष्य के लिए"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "unit": "grammar",
+   "title": "Present continuous",
+   "phrases": [
+    {
+     "en": "I am studying right now.",
+     "hi": "मैं अभी पढ़ रहा हूँ।",
+     "pron": "आई ऐम स्टडीइंग राइट नाउ।"
+    },
+    {
+     "en": "She is cooking dinner.",
+     "hi": "वह खाना बना रही है।",
+     "pron": "शी इज़ कुकिंग डिनर।"
+    },
+    {
+     "en": "They are playing in the park.",
+     "hi": "वे पार्क में खेल रहे हैं।",
+     "pron": "दे आर प्लेइंग इन द पार्क।"
+    },
+    {
+     "en": "It is raining heavily.",
+     "hi": "मूसलाधार बारिश हो रही है।",
+     "pron": "इट इज़ रेनिंग हैविली।"
+    },
+    {
+     "en": "Are you listening to me?",
+     "hi": "क्या आप मेरी बात सुन रहे हैं?",
+     "pron": "आर यू लिसनिंग टू मी?"
+    }
+   ],
+   "grammar": {
+    "point": "am/is/are + -ing",
+    "explain_hi": "अभी चल रहे काम के लिए: be + verb-ing। 'right now', 'now', 'these days' संकेत शब्द हैं। 'I am agree' जैसा प्रयोग गलत — agree जैसे stative verbs continuous में नहीं आते।"
+   },
+   "quiz": [
+    {
+     "q": "सही वाक्य?",
+     "choices": [
+      "I am studying now.",
+      "I studying now.",
+      "I am study now."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'वह खाना बना रही है'",
+     "choices": [
+      "She is cooking dinner.",
+      "She cooking dinner.",
+      "She is cook dinner."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Continuous में कौन सा verb नहीं आता?",
+     "choices": [
+      "agree",
+      "run",
+      "eat"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "unit": "grammar",
+   "title": "Past simple",
+   "phrases": [
+    {
+     "en": "I went to Jaipur last week.",
+     "hi": "मैं पिछले हफ्ते जयपुर गया।",
+     "pron": "आई वेंट टू जयपुर लास्ट वीक।"
+    },
+    {
+     "en": "She bought a new phone.",
+     "hi": "उसने नया फोन खरीदा।",
+     "pron": "शी बॉट अ न्यू फोन।"
+    },
+    {
+     "en": "We watched a movie yesterday.",
+     "hi": "हमने कल फिल्म देखी।",
+     "pron": "वी वॉच्ड अ मूवी यस्टरडे।"
+    },
+    {
+     "en": "He did not come to office.",
+     "hi": "वह ऑफिस नहीं आया।",
+     "pron": "ही डिड नॉट कम टू ऑफिस।"
+    },
+    {
+     "en": "Did you enjoy the trip?",
+     "hi": "क्या आपने यात्रा का आनंद लिया?",
+     "pron": "डिड यू एंजॉय द ट्रिप?"
+    }
+   ],
+   "grammar": {
+    "point": "Past forms",
+    "explain_hi": "बीता काम past simple में: go→went, buy→bought, watch→watched। सवाल और नकार में 'did' आता है और मुख्य क्रिया मूल रूप में: 'Did you go?' — 'Did you went?' गलत है।"
+   },
+   "quiz": [
+    {
+     "q": "सही सवाल?",
+     "choices": [
+      "Did you go?",
+      "Did you went?",
+      "You did went?"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'went' किसका past है?",
+     "choices": [
+      "go",
+      "get",
+      "give"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "नकारात्मक वाक्य?",
+     "choices": [
+      "He did not come.",
+      "He did not came.",
+      "He not came."
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "unit": "grammar",
+   "title": "Future: will & going to",
+   "phrases": [
+    {
+     "en": "I will call you tomorrow.",
+     "hi": "मैं कल आपको फोन करूँगा।",
+     "pron": "आई विल कॉल यू टुमॉरो।"
+    },
+    {
+     "en": "It will rain tonight.",
+     "hi": "आज रात बारिश होगी।",
+     "pron": "इट विल रेन टुनाइट।"
+    },
+    {
+     "en": "We are going to visit Agra.",
+     "hi": "हम आगरा जाने वाले हैं।",
+     "pron": "वी आर गोइंग टू विज़िट आगरा।"
+    },
+    {
+     "en": "She is going to buy a car.",
+     "hi": "वह गाड़ी खरीदने वाली है।",
+     "pron": "शी इज़ गोइंग टू बाई अ कार।"
+    },
+    {
+     "en": "I will help you, don't worry.",
+     "hi": "मैं आपकी मदद करूँगा, चिंता न करें।",
+     "pron": "आई विल हेल्प यू, डोंट वरी।"
+    }
+   ],
+   "grammar": {
+    "point": "will vs going to",
+    "explain_hi": "तुरंत लिया फैसला या वादा: 'will'। पहले से बनी योजना: 'going to'। भविष्यवाणी दोनों में हो सकती है: 'It will rain' / 'It is going to rain'।"
+   },
+   "quiz": [
+    {
+     "q": "पहले से बनी योजना किसमें कहें?",
+     "choices": [
+      "going to",
+      "shall",
+      "must"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "तुरंत का वादा?",
+     "choices": [
+      "I will help you.",
+      "I am going to help you yesterday.",
+      "I help you will."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'going to' के बाद verb का रूप?",
+     "choices": [
+      "मूल रूप (visit)",
+      "-ing रूप",
+      "past रूप"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "unit": "grammar",
+   "title": "Present perfect",
+   "phrases": [
+    {
+     "en": "I have finished my work.",
+     "hi": "मैंने अपना काम पूरा कर लिया है।",
+     "pron": "आई हैव फ़िनिश्ड माई वर्क।"
+    },
+    {
+     "en": "She has lived here since 2015.",
+     "hi": "वह 2015 से यहाँ रहती है।",
+     "pron": "शी हैज़ लिव्ड हियर सिन्स 2015।"
+    },
+    {
+     "en": "Have you eaten lunch?",
+     "hi": "क्या आपने खाना खा लिया?",
+     "pron": "हैव यू ईटन लंच?"
+    },
+    {
+     "en": "I have never seen the Taj Mahal.",
+     "hi": "मैंने कभी ताजमहल नहीं देखा।",
+     "pron": "आई हैव नेवर सीन द ताज महल।"
+    },
+    {
+     "en": "He has just left.",
+     "hi": "वह अभी-अभी गया है।",
+     "pron": "ही हैज़ जस्ट लेफ़्ट।"
+    }
+   ],
+   "grammar": {
+    "point": "have/has + past participle",
+    "explain_hi": "अनुभव या अभी पूरा हुआ काम (समय न बताएँ): 'I have finished'। 'yesterday' जैसे तय समय के साथ past simple लगाएं, present perfect नहीं। since = बिंदु से, for = अवधि।"
+   },
+   "quiz": [
+    {
+     "q": "सही वाक्य?",
+     "choices": [
+      "I have finished my work.",
+      "I have finish my work.",
+      "I has finished my work."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'2015 से' के लिए क्या लगेगा?",
+     "choices": [
+      "since 2015",
+      "for 2015",
+      "from 2015"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "तय बीते समय (yesterday) के साथ क्या?",
+     "choices": [
+      "past simple",
+      "present perfect",
+      "future"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "unit": "grammar",
+   "title": "Articles: a, an, the",
+   "phrases": [
+    {
+     "en": "I saw a dog in the street.",
+     "hi": "मैंने सड़क पर एक कुत्ता देखा।",
+     "pron": "आई सॉ अ डॉग इन द स्ट्रीट।"
+    },
+    {
+     "en": "She ate an apple.",
+     "hi": "उसने एक सेब खाया।",
+     "pron": "शी ऐट ऐन ऐपल।"
+    },
+    {
+     "en": "The sun rises in the east.",
+     "hi": "सूर्य पूर्व में उगता है।",
+     "pron": "द सन राइज़ेज़ इन द ईस्ट।"
+    },
+    {
+     "en": "He is an honest man.",
+     "hi": "वह ईमानदार आदमी है।",
+     "pron": "ही इज़ ऐन ऑनेस्ट मैन।"
+    },
+    {
+     "en": "Please close the door.",
+     "hi": "कृपया दरवाज़ा बंद कीजिए।",
+     "pron": "प्लीज़ क्लोज़ द डोर।"
+    }
+   ],
+   "grammar": {
+    "point": "a / an / the",
+    "explain_hi": "पहली बार/कोई एक: a (व्यंजन ध्वनि) या an (स्वर ध्वनि — 'an hour', 'an honest man')। खास/जानी-पहचानी चीज़: the। सूर्य-चाँद जैसी अद्वितीय चीज़ों के साथ the।"
+   },
+   "quiz": [
+    {
+     "q": "सही जोड़ी?",
+     "choices": [
+      "an honest man",
+      "a honest man",
+      "the honest man"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'एक कुत्ता' पहली बार कहें तो?",
+     "choices": [
+      "a dog",
+      "an dog",
+      "the dog"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'सूर्य' के साथ?",
+     "choices": [
+      "the sun",
+      "a sun",
+      "an sun"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "unit": "grammar",
+   "title": "Prepositions of time & place",
+   "phrases": [
+    {
+     "en": "The class starts at 9 am.",
+     "hi": "क्लास सुबह 9 बजे शुरू होती है।",
+     "pron": "द क्लास स्टार्ट्स ऐट 9 एएम।"
+    },
+    {
+     "en": "We meet on Monday.",
+     "hi": "हम सोमवार को मिलते हैं।",
+     "pron": "वी मीट ऑन मंडे।"
+    },
+    {
+     "en": "I was born in 1991.",
+     "hi": "मेरा जन्म 1991 में हुआ।",
+     "pron": "आई वाज़ बॉर्न इन 1991।"
+    },
+    {
+     "en": "The cat is under the table.",
+     "hi": "बिल्ली मेज़ के नीचे है।",
+     "pron": "द कैट इज़ अंडर द टेबल।"
+    },
+    {
+     "en": "He lives near the market.",
+     "hi": "वह बाज़ार के पास रहता है।",
+     "pron": "ही लिव्स नियर द मार्केट।"
+    }
+   ],
+   "grammar": {
+    "point": "at / on / in",
+    "explain_hi": "समय: at (ठीक बजे), on (दिन/तारीख), in (महीना/साल/सीज़न)। जगह: at (बिंदु), on (सतह), in (अंदर/शहर)। 'in the morning' लेकिन 'at night'।"
+   },
+   "quiz": [
+    {
+     "q": "'सोमवार को' के लिए?",
+     "choices": [
+      "on Monday",
+      "in Monday",
+      "at Monday"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'सुबह 9 बजे' के लिए?",
+     "choices": [
+      "at 9 am",
+      "on 9 am",
+      "in 9 am"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'मेज़ के नीचे'?",
+     "choices": [
+      "under the table",
+      "below from table",
+      "down the table"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l19",
+   "unit": "grammar",
+   "title": "Modals: can, could, should, must",
+   "phrases": [
+    {
+     "en": "I can swim very well.",
+     "hi": "मैं अच्छी तरह तैर सकता हूँ।",
+     "pron": "आई कैन स्विम वैरी वेल।"
+    },
+    {
+     "en": "Could you please open the window?",
+     "hi": "क्या आप कृपया खिड़की खोल सकते हैं?",
+     "pron": "कुड यू प्लीज़ ओपन द विंडो?"
+    },
+    {
+     "en": "You should see a doctor.",
+     "hi": "आपको डॉक्टर को दिखाना चाहिए।",
+     "pron": "यू शुड सी अ डॉक्टर।"
+    },
+    {
+     "en": "We must follow the rules.",
+     "hi": "हमें नियमों का पालन करना चाहिए।",
+     "pron": "वी मस्ट फ़ॉलो द रूल्स।"
+    },
+    {
+     "en": "May I come in, sir?",
+     "hi": "क्या मैं अंदर आ सकता हूँ, सर?",
+     "pron": "मे आई कम इन, सर?"
+    }
+   ],
+   "grammar": {
+    "point": "Modals",
+    "explain_hi": "क्षमता: can; विनम्र अनुरोध: could/may; सलाह: should; आवश्यकता: must। Modals के बाद verb मूल रूप में: 'should go' — 'should to go' गलत।"
+   },
+   "quiz": [
+    {
+     "q": "सलाह देने के लिए?",
+     "choices": [
+      "should",
+      "can",
+      "may"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "विनम्र अनुरोध?",
+     "choices": [
+      "Could you please...?",
+      "Must you please...?",
+      "Can to you...?"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "सही वाक्य?",
+     "choices": [
+      "You should go.",
+      "You should to go.",
+      "You should going."
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "unit": "grammar",
+   "title": "Question words",
+   "phrases": [
+    {
+     "en": "What is your name?",
+     "hi": "आपका नाम क्या है?",
+     "pron": "व्हाट इज़ योर नेम?"
+    },
+    {
+     "en": "Where do you live?",
+     "hi": "आप कहाँ रहते हैं?",
+     "pron": "व्हेयर डू यू लिव?"
+    },
+    {
+     "en": "When will you come?",
+     "hi": "आप कब आएँगे?",
+     "pron": "व्हेन विल यू कम?"
+    },
+    {
+     "en": "Why are you late?",
+     "hi": "आप देर से क्यों आए?",
+     "pron": "व्हाई आर यू लेट?"
+    },
+    {
+     "en": "How much does this cost?",
+     "hi": "इसकी कीमत कितनी है?",
+     "pron": "हाउ मच डज़ दिस कॉस्ट?"
+    }
+   ],
+   "grammar": {
+    "point": "Wh- questions",
+    "explain_hi": "क्रम: Wh-word + सहायक क्रिया + कर्ता + मुख्य क्रिया। 'Where do you live?' — 'Where you live?' गलत। उत्तर पूर्ण वाक्य में देना सीखें, सिर्फ एक शब्द नहीं।"
+   },
+   "quiz": [
+    {
+     "q": "सही सवाल?",
+     "choices": [
+      "Where do you live?",
+      "Where you live?",
+      "Where live you?"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'क्यों' के लिए?",
+     "choices": [
+      "Why",
+      "When",
+      "How"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "कीमत पूछने के लिए?",
+     "choices": [
+      "How much",
+      "How many",
+      "How long"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "unit": "conversation",
+   "title": "At the bank",
+   "phrases": [
+    {
+     "en": "I want to open a savings account.",
+     "hi": "मैं बचत खाता खुलवाना चाहता हूँ।",
+     "pron": "आई वांट टू ओपन अ सेविंग्स अकाउंट।"
+    },
+    {
+     "en": "What documents do I need?",
+     "hi": "मुझे कौन से दस्तावेज़ चाहिए?",
+     "pron": "व्हाट डॉक्यूमेंट्स डू आई नीड?"
+    },
+    {
+     "en": "I would like to deposit this cheque.",
+     "hi": "मैं यह चेक जमा करना चाहूँगा।",
+     "pron": "आई वुड लाइक टू डिपॉज़िट दिस चेक।"
+    },
+    {
+     "en": "What is the current interest rate?",
+     "hi": "वर्तमान ब्याज दर क्या है?",
+     "pron": "व्हाट इज़ द करेंट इंटरेस्ट रेट?"
+    },
+    {
+     "en": "Please update my passbook.",
+     "hi": "कृपया मेरी पासबुक अपडेट कीजिए।",
+     "pron": "प्लीज़ अपडेट माई पासबुक।"
+    }
+   ],
+   "grammar": {
+    "point": "I would like to",
+    "explain_hi": "बैंक जैसे औपचारिक स्थानों पर 'I want' की जगह 'I would like to...' कहें — ज़्यादा विनम्र लगता है।"
+   },
+   "quiz": [
+    {
+     "q": "खाता खुलवाने का विनम्र तरीका?",
+     "choices": [
+      "I would like to open an account.",
+      "Give me account.",
+      "Open account now."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'interest rate' का मतलब?",
+     "choices": [
+      "ब्याज दर",
+      "ऋण राशि",
+      "खाता संख्या"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'deposit a cheque' का मतलब?",
+     "choices": [
+      "चेक जमा करना",
+      "चेक निकालना",
+      "चेक बनाना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "unit": "conversation",
+   "title": "At the doctor's",
+   "phrases": [
+    {
+     "en": "I have a fever since yesterday.",
+     "hi": "मुझे कल से बुखार है।",
+     "pron": "आई हैव अ फ़ीवर सिन्स यस्टरडे।"
+    },
+    {
+     "en": "I have a severe headache.",
+     "hi": "मुझे तेज़ सिरदर्द है।",
+     "pron": "आई हैव अ सिवियर हेडेक।"
+    },
+    {
+     "en": "How many times a day should I take this medicine?",
+     "hi": "यह दवा दिन में कितनी बार लेनी चाहिए?",
+     "pron": "हाउ मेनी टाइम्स अ डे शुड आई टेक दिस मेडिसिन?"
+    },
+    {
+     "en": "Do I need any tests?",
+     "hi": "क्या मुझे कोई जाँच करानी होगी?",
+     "pron": "डू आई नीड एनी टेस्ट्स?"
+    },
+    {
+     "en": "I am allergic to penicillin.",
+     "hi": "मुझे पेनिसिलिन से एलर्जी है।",
+     "pron": "आई ऐम एलर्जिक टू पेनिसिलिन।"
+    }
+   ],
+   "grammar": {
+    "point": "have + illness",
+    "explain_hi": "बीमारी के लिए 'have': 'I have a fever/cold/headache'। अवधि बताने के लिए since/for: 'since yesterday', 'for two days'।"
+   },
+   "quiz": [
+    {
+     "q": "बुखार बताने का सही तरीका?",
+     "choices": [
+      "I have a fever.",
+      "I am fever.",
+      "Fever is to me."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'कल से' के लिए?",
+     "choices": [
+      "since yesterday",
+      "from yesterday",
+      "for yesterday"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'allergic' का मतलब?",
+     "choices": [
+      "एलर्जी होना",
+      "दवा खाना",
+      "ठीक होना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l23",
+   "unit": "conversation",
+   "title": "Phone calls",
+   "phrases": [
+    {
+     "en": "Hello, may I speak to Mr Sharma?",
+     "hi": "नमस्ते, क्या मैं श्री शर्मा से बात कर सकता हूँ?",
+     "pron": "हैलो, मे आई स्पीक टू मिस्टर शर्मा?"
+    },
+    {
+     "en": "Who is calling, please?",
+     "hi": "कृपया बताइए, कौन बोल रहा है?",
+     "pron": "हू इज़ कॉलिंग, प्लीज़?"
+    },
+    {
+     "en": "Please hold the line.",
+     "hi": "कृपया लाइन पर रहिए।",
+     "pron": "प्लीज़ होल्ड द लाइन।"
+    },
+    {
+     "en": "He is not available right now.",
+     "hi": "वह अभी उपलब्ध नहीं है।",
+     "pron": "ही इज़ नॉट अवेलेबल राइट नाउ।"
+    },
+    {
+     "en": "Can I take a message?",
+     "hi": "क्या मैं कोई संदेश ले सकता हूँ?",
+     "pron": "कैन आई टेक अ मैसेज?"
+    }
+   ],
+   "grammar": {
+    "point": "Phone phrases",
+    "explain_hi": "फोन पर 'I am Ravi' की जगह 'This is Ravi' कहते हैं। किसी को बुलवाने के लिए 'May I speak to...?' — यह सबसे विनम्र तरीका है।"
+   },
+   "quiz": [
+    {
+     "q": "फोन पर अपना नाम कैसे बताएं?",
+     "choices": [
+      "This is Ravi speaking.",
+      "I am Ravi.",
+      "Myself Ravi."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'hold the line' का मतलब?",
+     "choices": [
+      "लाइन पर रहिए",
+      "फोन काटिए",
+      "लौटकर कॉल कीजिए"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "किसी से बात करने का विनम्र तरीका?",
+     "choices": [
+      "May I speak to...?",
+      "Give...",
+      "Call... to phone."
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l24",
+   "unit": "conversation",
+   "title": "At the railway station",
+   "phrases": [
+    {
+     "en": "Where is the ticket counter?",
+     "hi": "टिकट काउंटर कहाँ है?",
+     "pron": "व्हेयर इज़ द टिकट काउंटर?"
+    },
+    {
+     "en": "Two tickets to Mumbai, please.",
+     "hi": "मुंबई के दो टिकट, कृपया।",
+     "pron": "टू टिकट्स टू मुंबई, प्लीज़।"
+    },
+    {
+     "en": "Which platform does the train leave from?",
+     "hi": "ट्रेन किस प्लेटफॉर्म से छूटेगी?",
+     "pron": "व्हिच प्लेटफॉर्म डज़ द ट्रेन लीव फ्रॉम?"
+    },
+    {
+     "en": "Is the train on time?",
+     "hi": "क्या ट्रेन समय पर है?",
+     "pron": "इज़ द ट्रेन ऑन टाइम?"
+    },
+    {
+     "en": "The train is delayed by two hours.",
+     "hi": "ट्रेन दो घंटे देर से है।",
+     "pron": "द ट्रेन इज़ डिलेड बाई टू आवर्स।"
+    }
+   ],
+   "grammar": {
+    "point": "by + duration",
+    "explain_hi": "देरी बताने के लिए 'by': 'delayed by two hours'। समय पर होने के लिए 'on time' कहें, 'in time' का मतलब है किसी काम के लिए समय रहते।"
+   },
+   "quiz": [
+    {
+     "q": "'ट्रेन दो घंटे लेट है'",
+     "choices": [
+      "The train is delayed by two hours.",
+      "The train is two hours late by.",
+      "Train late two hours going."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'platform' का मतलब?",
+     "choices": [
+      "प्लेटफॉर्म",
+      "टिकट",
+      "स्टेशन मास्टर"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'on time' का मतलब?",
+     "choices": [
+      "समय पर",
+      "देर से",
+      "जल्दी"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l25",
+   "unit": "conversation",
+   "title": "At the market & bargaining",
+   "phrases": [
+    {
+     "en": "What is the price of these mangoes?",
+     "hi": "इन आमों का भाव क्या है?",
+     "pron": "व्हाट इज़ द प्राइस ऑफ़ दीज़ मैंगोज़?"
+    },
+    {
+     "en": "That is too costly.",
+     "hi": "यह बहुत महंगा है।",
+     "pron": "दैट इज़ टू कॉस्टली।"
+    },
+    {
+     "en": "Can you lower the price a bit?",
+     "hi": "क्या आप दाम थोड़ा कम कर सकते हैं?",
+     "pron": "कैन यू लोअर द प्राइस अ बिट?"
+    },
+    {
+     "en": "Give me one kilo of onions.",
+     "hi": "मुझे एक किलो प्याज़ दीजिए।",
+     "pron": "गिव मी वन किलो ऑफ़ अनियन्स।"
+    },
+    {
+     "en": "Do you accept cards?",
+     "hi": "क्या आप कार्ड लेते हैं?",
+     "pron": "डू यू एक्सेप्ट कार्ड्स?"
+    }
+   ],
+   "grammar": {
+    "point": "Quantities",
+    "explain_hi": "मात्रा: 'one kilo of onions', 'a dozen bananas', '250 grams of paneer'। सब्जियाँ अक्सर अगणनीय मानी जाती हैं बाज़ार में: 'some coriander'।"
+   },
+   "quiz": [
+    {
+     "q": "मोलभाव का सही वाक्य?",
+     "choices": [
+      "Can you lower the price?",
+      "Price down do.",
+      "Lessen money please."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'one kilo of onions' में 'of' क्यों?",
+     "choices": [
+      "मात्रा बताने के लिए",
+      "समय बताने के लिए",
+      "जगह बताने के लिए"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'Do you accept cards?' का मतलब?",
+     "choices": [
+      "क्या कार्ड से भुगतान होगा?",
+      "क्या कार्ड बिकते हैं?",
+      "क्या कार्ड बनवा सकते हैं?"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l26",
+   "unit": "conversation",
+   "title": "Talking about hobbies",
+   "phrases": [
+    {
+     "en": "What do you do in your free time?",
+     "hi": "आप खाली समय में क्या करते हैं?",
+     "pron": "व्हाट डू यू डू इन योर फ्री टाइम?"
+    },
+    {
+     "en": "I love reading books.",
+     "hi": "मुझे किताबें पढ़ना पसंद है।",
+     "pron": "आई लव रीडिंग बुक्स।"
+    },
+    {
+     "en": "I enjoy playing cricket with friends.",
+     "hi": "मुझे दोस्तों के साथ क्रिकेट खेलना अच्छा लगता है।",
+     "pron": "आई एंजॉय प्लेइंग क्रिकेट विद फ्रेंड्स।"
+    },
+    {
+     "en": "My hobby is photography.",
+     "hi": "मेरा शौक फोटोग्राफी है।",
+     "pron": "माई हॉबी इज़ फोटोग्राफी।"
+    },
+    {
+     "en": "I am fond of old Hindi songs.",
+     "hi": "मुझे पुराने हिंदी गाने पसंद हैं।",
+     "pron": "आई ऐम फॉंड ऑफ़ ओल्ड हिंदी सॉन्ग्स।"
+    }
+   ],
+   "grammar": {
+    "point": "like / love / enjoy + -ing",
+    "explain_hi": "पसंद बताने के लिए like/love/enjoy के बाद verb का -ing रूप: 'I enjoy playing'। 'fond of' भी -ing लेता है: 'fond of singing'।"
+   },
+   "quiz": [
+    {
+     "q": "सही वाक्य?",
+     "choices": [
+      "I enjoy playing cricket.",
+      "I enjoy to play cricket.",
+      "I enjoy play cricket."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'fond of' का मतलब?",
+     "choices": [
+      "पसंद होना",
+      "डर लगना",
+      "आदत होना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'hobby' का हिंदी अर्थ?",
+     "choices": [
+      "शौक",
+      "काम",
+      "पढ़ाई"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l27",
+   "unit": "conversation",
+   "title": "Invitations & plans",
+   "phrases": [
+    {
+     "en": "Would you like to come to my birthday party?",
+     "hi": "क्या आप मेरी जन्मदिन की पार्टी में आना चाहेंगे?",
+     "pron": "वुड यू लाइक टू कम टू माई बर्थडे पार्टी?"
+    },
+    {
+     "en": "I would love to.",
+     "hi": "मुझे बहुत खुशी होगी।",
+     "pron": "आई वुड लव टू।"
+    },
+    {
+     "en": "I am sorry, I have another plan.",
+     "hi": "माफ़ कीजिए, मेरा दूसरा कार्यक्रम है।",
+     "pron": "आई ऐम सॉरी, आई हैव अनदर प्लान।"
+    },
+    {
+     "en": "Let us meet this weekend.",
+     "hi": "चलिए इस सप्ताहांत मिलते हैं।",
+     "pron": "लेट अस मीट दिस वीकेंड।"
+    },
+    {
+     "en": "What time should I come?",
+     "hi": "मुझे कितने बजे आना चाहिए?",
+     "pron": "व्हाट टाइम शुड आई कम?"
+    }
+   ],
+   "grammar": {
+    "point": "Would you like to",
+    "explain_hi": "न्यौता देने का विनम्र तरीका: 'Would you like to...?' स्वीकार: 'I would love to'। अस्वीकार नरमी से: 'I am sorry, but...' + कारण।"
+   },
+   "quiz": [
+    {
+     "q": "न्यौता स्वीकारने का तरीका?",
+     "choices": [
+      "I would love to.",
+      "Yes I will come definitely sure.",
+      "Okay fine yes."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "न्यौता देने का सही वाक्य?",
+     "choices": [
+      "Would you like to come?",
+      "You come like?",
+      "Like to come you?"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "मना करने का विनम्र तरीका?",
+     "choices": [
+      "I am sorry, I have another plan.",
+      "No, I cannot.",
+      "I will not come."
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l28",
+   "unit": "conversation",
+   "title": "At a restaurant (advanced)",
+   "phrases": [
+    {
+     "en": "Could we have a table by the window?",
+     "hi": "क्या हमें खिड़की के पास टेबल मिल सकती है?",
+     "pron": "कुड वी हैव अ टेबल बाई द विंडो?"
+    },
+    {
+     "en": "What do you recommend?",
+     "hi": "आप क्या सुझाएँगे?",
+     "pron": "व्हाट डू यू रेकमेंड?"
+    },
+    {
+     "en": "Is this dish very spicy?",
+     "hi": "क्या यह व्यंजन बहुत तीखा है?",
+     "pron": "इज़ दिस डिश वैरी स्पाइसी?"
+    },
+    {
+     "en": "Could you make it less spicy, please?",
+     "hi": "क्या इसे कम तीखा बनवा सकते हैं, कृपया?",
+     "pron": "कुड यू मेक इट लेस स्पाइसी, प्लीज़?"
+    },
+    {
+     "en": "Everything was wonderful, thank you.",
+     "hi": "सब कुछ बहुत अच्छा था, धन्यवाद।",
+     "pron": "एवरीथिंग वाज़ वंडरफुल, थैंक यू।"
+    }
+   ],
+   "grammar": {
+    "point": "Could we...?",
+    "explain_hi": "रेस्तरां में अनुरोध 'Could we have...?' से करें। सुझाव पूछने के लिए 'What do you recommend?' बहुत प्राकृतिक है।"
+   },
+   "quiz": [
+    {
+     "q": "सुझाव पूछने का सही तरीका?",
+     "choices": [
+      "What do you recommend?",
+      "What you suggest say?",
+      "Tell best food."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'less spicy' का मतलब?",
+     "choices": [
+      "कम तीखा",
+      "ज़्यादा तीखा",
+      "बिना मसाला"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "टेबल माँगने का विनम्र तरीका?",
+     "choices": [
+      "Could we have a table?",
+      "Table give.",
+      "Want table window."
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l29",
+   "unit": "conversation",
+   "title": "Talking about family & news",
+   "phrases": [
+    {
+     "en": "How is your family?",
+     "hi": "आपका परिवार कैसा है?",
+     "pron": "हाउ इज़ योर फ़ैमिली?"
+    },
+    {
+     "en": "Everyone is doing well, thanks.",
+     "hi": "सब ठीक-ठाक हैं, धन्यवाद।",
+     "pron": "एवरीवन इज़ डूइंग वेल, थैंक्स।"
+    },
+    {
+     "en": "My son got admission in a good college.",
+     "hi": "मेरे बेटे का अच्छे कॉलेज में दाखिला हो गया।",
+     "pron": "माई सन गॉट एडमिशन इन अ गुड कॉलेज।"
+    },
+    {
+     "en": "Congratulations! That is great news.",
+     "hi": "बधाई हो! यह तो बहुत अच्छी खबर है।",
+     "pron": "कॉन्ग्रैचुलेशन्स! दैट इज़ ग्रेट न्यूज़।"
+    },
+    {
+     "en": "Please give my regards to your parents.",
+     "hi": "कृपया अपने माता-पिता को मेरा नमस्कार कहिएगा।",
+     "pron": "प्लीज़ गिव माई रिगार्ड्स टू योर पैरेंट्स।"
+    }
+   ],
+   "grammar": {
+    "point": "News responses",
+    "explain_hi": "अच्छी खबर पर: 'Congratulations!', 'That is great news!' बुरी खबर पर: 'I am sorry to hear that.' विदा लेते समय: 'Give my regards to your family.'"
+   },
+   "quiz": [
+    {
+     "q": "बधाई देने का सही वाक्य?",
+     "choices": [
+      "Congratulations!",
+      "Congratulation to you!",
+      "I congratulate!"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'regards' का मतलब यहाँ?",
+     "choices": [
+      "नमस्कार/शुभकामनाएँ",
+      "सम्मान देना",
+      "पैसे देना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'How is your family?' का उत्तर?",
+     "choices": [
+      "Everyone is doing well.",
+      "My family is five.",
+      "Family in village."
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l30",
+   "unit": "conversation",
+   "title": "Making requests & favours",
+   "phrases": [
+    {
+     "en": "Could you do me a favour?",
+     "hi": "क्या आप मेरा एक काम कर सकते हैं?",
+     "pron": "कुड यू डू मी अ फ़ेवर?"
+    },
+    {
+     "en": "Could you please lend me your pen?",
+     "hi": "क्या आप कृपया मुझे अपना पेन उधार दे सकते हैं?",
+     "pron": "कुड यू प्लीज़ लेंड मी योर पेन?"
+    },
+    {
+     "en": "Would you mind opening the window?",
+     "hi": "क्या आपको खिड़की खोलने में आपत्ति होगी?",
+     "pron": "वुड यू माइंड ओपनिंग द विंडो?"
+    },
+    {
+     "en": "Sure, no problem.",
+     "hi": "ज़रूर, कोई बात नहीं।",
+     "pron": "श्योर, नो प्रॉब्लम।"
+    },
+    {
+     "en": "Thanks a lot, I really appreciate it.",
+     "hi": "बहुत धन्यवाद, मैं सच में आभारी हूँ।",
+     "pron": "थैंक्स अ लॉट, आई रियली एप्रीशिएट इट।"
+    }
+   ],
+   "grammar": {
+    "point": "Would you mind + -ing",
+    "explain_hi": "बहुत विनम्र अनुरोध: 'Would you mind + verb-ing?' उत्तर 'No, not at all' का मतलब है आपत्ति नहीं — यानी हाँ, कर सकते हैं।"
+   },
+   "quiz": [
+    {
+     "q": "'Would you mind opening...?' का सही उत्तर?",
+     "choices": [
+      "No, not at all.",
+      "Yes, I mind.",
+      "Mind is open."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'lend' का मतलब?",
+     "choices": [
+      "उधार देना",
+      "उधार लेना",
+      "खरीदना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'I really appreciate it' का मतलब?",
+     "choices": [
+      "मैं आभारी हूँ",
+      "मुझे पसंद नहीं",
+      "मैं माफी चाहता हूँ"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l31",
+   "unit": "work",
+   "title": "Office small talk",
+   "phrases": [
+    {
+     "en": "Good morning! How was your weekend?",
+     "hi": "सुप्रभात! आपका सप्ताहांत कैसा रहा?",
+     "pron": "गुड मॉर्निंग! हाउ वाज़ योर वीकेंड?"
+    },
+    {
+     "en": "It was great, I visited my hometown.",
+     "hi": "बहुत अच्छा, मैं अपने गृहनगर गया था।",
+     "pron": "इट वाज़ ग्रेट, आई विज़िटेड माई होमटाउन।"
+    },
+    {
+     "en": "Did you watch the match last night?",
+     "hi": "क्या आपने कल रात मैच देखा?",
+     "pron": "डिड यू वॉच द मैच लास्ट नाइट?"
+    },
+    {
+     "en": "The weather is lovely today, isn't it?",
+     "hi": "आज मौसम बढ़िया है, है ना?",
+     "pron": "द वेदर इज़ लवली टुडे, इज़ेंट इट?"
+    },
+    {
+     "en": "Let us grab a coffee after lunch.",
+     "hi": "चलिए लंच के बाद कॉफी पीते हैं।",
+     "pron": "लेट अस ग्रैब अ कॉफ़ी आफ़्टर लंच।"
+    }
+   ],
+   "grammar": {
+    "point": "Question tags",
+    "explain_hi": "बातचीत चलाने के लिए tag questions: 'It is hot, isn't it?' सकारात्मक वाक्य के साथ नकारात्मक tag, और इसका उल्टा।"
+   },
+   "quiz": [
+    {
+     "q": "सही tag question?",
+     "choices": [
+      "It is hot, isn't it?",
+      "It is hot, is it?",
+      "It is hot, isn't hot?"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'grab a coffee' का मतलब?",
+     "choices": [
+      "कॉफ़ी पीने चलना",
+      "कॉफ़ी पकड़ना",
+      "कॉफ़ी गिराना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'hometown' का मतलब?",
+     "choices": [
+      "गृहनगर",
+      "घर का शहर बड़ा",
+      "महानगर"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l32",
+   "unit": "work",
+   "title": "Meetings: giving opinions",
+   "phrases": [
+    {
+     "en": "In my opinion, this plan will work.",
+     "hi": "मेरी राय में, यह योजना काम करेगी।",
+     "pron": "इन माई ओपिनियन, दिस प्लान विल वर्क।"
+    },
+    {
+     "en": "I agree with you completely.",
+     "hi": "मैं आपसे पूरी तरह सहमत हूँ।",
+     "pron": "आई एग्री विद यू कम्पलीटली।"
+    },
+    {
+     "en": "I see your point, but I have a different view.",
+     "hi": "मैं आपकी बात समझता हूँ, पर मेरा नज़रिया अलग है।",
+     "pron": "आई सी योर पॉइंट, बट आई हैव अ डिफरेंट व्यू।"
+    },
+    {
+     "en": "Could you explain that in detail?",
+     "hi": "क्या आप इसे विस्तार से समझा सकते हैं?",
+     "pron": "कुड यू एक्सप्लेन दैट इन डिटेल?"
+    },
+    {
+     "en": "Let us move to the next point.",
+     "hi": "चलिए अगले बिंदु पर चलते हैं।",
+     "pron": "लेट अस मूव टू द नेक्स्ट पॉइंट।"
+    }
+   ],
+   "grammar": {
+    "point": "Agreeing & disagreeing politely",
+    "explain_hi": "असहमति नरमी से: 'I see your point, but...' सीधा 'You are wrong' कहना अशिष्ट माना जाता है। राय शुरू करें: 'In my opinion', 'I think', 'I believe'।"
+   },
+   "quiz": [
+    {
+     "q": "विनम्र असहमति का तरीका?",
+     "choices": [
+      "I see your point, but...",
+      "You are wrong.",
+      "No, this is bad."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'in detail' का मतलब?",
+     "choices": [
+      "विस्तार से",
+      "जल्दी से",
+      "संक्षेप में"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "राय शुरू करने का वाक्यांश?",
+     "choices": [
+      "In my opinion",
+      "According to me only",
+      "My side"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l33",
+   "unit": "work",
+   "title": "Email & message language",
+   "phrases": [
+    {
+     "en": "Please find the report attached.",
+     "hi": "कृपया रिपोर्ट संलग्न पाइए।",
+     "pron": "प्लीज़ फ़ाइंड द रिपोर्ट अटैच्ड।"
+    },
+    {
+     "en": "I am writing to follow up on our meeting.",
+     "hi": "मैं हमारी बैठक के संबंध में लिख रहा हूँ।",
+     "pron": "आई ऐम राइटिंग टू फ़ॉलो अप ऑन आवर मीटिंग।"
+    },
+    {
+     "en": "Kindly revert at the earliest.",
+     "hi": "कृपया शीघ्र उत्तर दें।",
+     "pron": "काइंडली रिवर्ट ऐट द अर्लिएस्ट।"
+    },
+    {
+     "en": "Thank you for your prompt response.",
+     "hi": "आपके शीघ्र उत्तर के लिए धन्यवाद।",
+     "pron": "थैंक यू फ़ॉर योर प्रॉम्प्ट रिस्पॉन्स।"
+    },
+    {
+     "en": "Please let me know if you have any questions.",
+     "hi": "कोई प्रश्न हो तो कृपया बताइए।",
+     "pron": "प्लीज़ लेट मी नो इफ़ यू हैव एनी क्वेश्चन्स।"
+    }
+   ],
+   "grammar": {
+    "point": "Formal email phrases",
+    "explain_hi": "ईमेल में औपचारिक वाक्यांश: 'I am writing to...', 'Please find attached', 'Looking forward to your reply'। शुरुआत 'Dear Mr X' से, अंत 'Best regards' से।"
+   },
+   "quiz": [
+    {
+     "q": "संलग्नक बताने का वाक्य?",
+     "choices": [
+      "Please find the report attached.",
+      "Report is in mail.",
+      "See my report only."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'follow up on' का मतलब?",
+     "choices": [
+      "संबंध में पुनः संपर्क",
+      "पीछा करना",
+      "खत्म करना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "ईमेल समाप्त करने का औपचारिक तरीका?",
+     "choices": [
+      "Best regards",
+      "Bye bye",
+      "Yours only"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l34",
+   "unit": "work",
+   "title": "Talking to your manager",
+   "phrases": [
+    {
+     "en": "May I come in, sir?",
+     "hi": "क्या मैं अंदर आ सकता हूँ, सर?",
+     "pron": "मे आई कम इन, सर?"
+    },
+    {
+     "en": "I wanted to discuss my leave application.",
+     "hi": "मैं अपने अवकाश आवेदन पर चर्चा करना चाहता था।",
+     "pron": "आई वांटेड टू डिस्कस माई लीव एप्लिकेशन।"
+    },
+    {
+     "en": "I have completed the task you assigned.",
+     "hi": "मैंने आपका सौंपा काम पूरा कर लिया है।",
+     "pron": "आई हैव कम्प्लीटेड द टास्क यू असाइंड।"
+    },
+    {
+     "en": "Could I get two days off next week?",
+     "hi": "क्या मुझे अगले हफ्ते दो दिन की छुट्टी मिल सकती है?",
+     "pron": "कुड आई गेट टू डेज़ ऑफ़ नेक्स्ट वीक?"
+    },
+    {
+     "en": "I will finish it by Friday, I assure you.",
+     "hi": "मैं इसे शुक्रवार तक पूरा कर दूँगा, विश्वास रखिए।",
+     "pron": "आई विल फ़िनिश इट बाई फ्राइडे, आई अश्योर यू।"
+    }
+   ],
+   "grammar": {
+    "point": "Polite requests to seniors",
+    "explain_hi": "वरिष्ठों से अनुरोध: 'Could I...?' / 'May I...?'। समय-सीमा का वादा: 'by Friday' — 'by' का मतलब उस समय तक या पहले।"
+   },
+   "quiz": [
+    {
+     "q": "छुट्टी माँगने का विनम्र तरीका?",
+     "choices": [
+      "Could I get two days off?",
+      "Give two days leave.",
+      "I want leave now."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'by Friday' का मतलब?",
+     "choices": [
+      "शुक्रवार तक या पहले",
+      "शुक्रवार को ही",
+      "शुक्रवार के बाद"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'I assure you' का मतलब?",
+     "choices": [
+      "मैं आश्वासन देता हूँ",
+      "मुझे यकीन नहीं",
+      "मैं पूछ रहा हूँ"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l35",
+   "unit": "work",
+   "title": "Teamwork & help",
+   "phrases": [
+    {
+     "en": "Could you help me with this file?",
+     "hi": "क्या आप इस फाइल में मेरी मदद कर सकते हैं?",
+     "pron": "कुड यू हेल्प मी विद दिस फ़ाइल?"
+    },
+    {
+     "en": "Sure, what do you need?",
+     "hi": "ज़रूर, क्या चाहिए?",
+     "pron": "श्योर, व्हाट डू यू नीड?"
+    },
+    {
+     "en": "I am stuck on this problem.",
+     "hi": "मैं इस समस्या में फँसा हूँ।",
+     "pron": "आई ऐम स्टक ऑन दिस प्रॉब्लम।"
+    },
+    {
+     "en": "Let us divide the work between us.",
+     "hi": "चलिए काम आपस में बाँट लेते हैं।",
+     "pron": "लेट अस डिवाइड द वर्क बिटवीन अस।"
+    },
+    {
+     "en": "Good job, the client loved it.",
+     "hi": "बहुत बढ़िया, क्लाइंट को बहुत पसंद आया।",
+     "pron": "गुड जॉब, द क्लाइंट लव्ड इट।"
+    }
+   ],
+   "grammar": {
+    "point": "help + with",
+    "explain_hi": "मदद माँगने की संरचना: 'help me with + काम' या 'help me (to) finish'। फँसे होने के लिए 'I am stuck' बोलचाल का शब्द है।"
+   },
+   "quiz": [
+    {
+     "q": "मदद माँगने का सही वाक्य?",
+     "choices": [
+      "Could you help me with this?",
+      "Help me this.",
+      "You helping me?"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'I am stuck' का मतलब?",
+     "choices": [
+      "मैं फँसा हूँ",
+      "मैं चिपका हूँ",
+      "मैं खड़ा हूँ"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'divide the work' का मतलब?",
+     "choices": [
+      "काम बाँटना",
+      "काम खत्म करना",
+      "काम छोड़ना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l36",
+   "unit": "work",
+   "title": "Presentations",
+   "phrases": [
+    {
+     "en": "Good morning everyone, thank you for coming.",
+     "hi": "सुप्रभात सभी को, आने के लिए धन्यवाद।",
+     "pron": "गुड मॉर्निंग एवरीवन, थैंक यू फ़ॉर कमिंग।"
+    },
+    {
+     "en": "Today I will talk about our sales targets.",
+     "hi": "आज मैं हमारे बिक्री लक्ष्यों पर बात करूँगा।",
+     "pron": "टुडे आई विल टॉक अबाउट आवर सेल्स टारगेट्स।"
+    },
+    {
+     "en": "As you can see on this slide...",
+     "hi": "जैसा कि आप इस स्लाइड पर देख सकते हैं...",
+     "pron": "ऐज़ यू कैन सी ऑन दिस स्लाइड..."
+    },
+    {
+     "en": "To sum up, we grew by 20 percent.",
+     "hi": "सारांश में, हम 20 प्रतिशत बढ़े।",
+     "pron": "टू सम अप, वी ग्रू बाई 20 परसेंट।"
+    },
+    {
+     "en": "Are there any questions?",
+     "hi": "क्या कोई प्रश्न है?",
+     "pron": "आर देयर एनी क्वेश्चन्स?"
+    }
+   ],
+   "grammar": {
+    "point": "Presentation phrases",
+    "explain_hi": "संरचना: शुरुआत ('Today I will talk about...'), संकेत ('As you can see...', 'Moving on...'), सारांश ('To sum up...'), और अंत में प्रश्न।"
+   },
+   "quiz": [
+    {
+     "q": "प्रस्तुति शुरू करने का वाक्य?",
+     "choices": [
+      "Today I will talk about...",
+      "Today talking I am.",
+      "I talk today about."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'To sum up' का मतलब?",
+     "choices": [
+      "सारांश में",
+      "योग करने के लिए",
+      "शुरू करने के लिए"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "अंत में प्रश्न पूछने का वाक्य?",
+     "choices": [
+      "Are there any questions?",
+      "Questions you have?",
+      "Ask me now."
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l37",
+   "unit": "work",
+   "title": "Phone & video calls at work",
+   "phrases": [
+    {
+     "en": "Can you hear me clearly?",
+     "hi": "क्या आप मेरी आवाज़ साफ़ सुन सकते हैं?",
+     "pron": "कैन यू हियर मी क्लियरली?"
+    },
+    {
+     "en": "You are on mute.",
+     "hi": "आप म्यूट पर हैं।",
+     "pron": "यू आर ऑन म्यूट।"
+    },
+    {
+     "en": "The network is weak, I will call you back.",
+     "hi": "नेटवर्क कमज़ोर है, मैं वापस कॉल करता हूँ।",
+     "pron": "द नेटवर्क इज़ वीक, आई विल कॉल यू बैक।"
+    },
+    {
+     "en": "Let me share my screen.",
+     "hi": "मुझे अपनी स्क्रीन साझा करने दीजिए।",
+     "pron": "लेट मी शेयर माई स्क्रीन।"
+    },
+    {
+     "en": "Shall we schedule the next call?",
+     "hi": "क्या हम अगली कॉल तय करें?",
+     "pron": "शैल वी शेड्यूल द नेक्स्ट कॉल?"
+    }
+   ],
+   "grammar": {
+    "point": "Video call phrases",
+    "explain_hi": "कॉल की समस्याएँ: 'You are breaking up' (आवाज़ कट रही है), 'I lost you' (कनेक्शन कटा)। कॉल समाप्त करते समय 'Talk to you soon'।"
+   },
+   "quiz": [
+    {
+     "q": "'You are on mute' का मतलब?",
+     "choices": [
+      "आप म्यूट पर हैं",
+      "आपकी आवाज़ तेज़ है",
+      "आप कॉल पर नहीं हैं"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "कनेक्शन कटने पर क्या कहें?",
+     "choices": [
+      "I lost you.",
+      "I found you.",
+      "You are gone."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'call you back' का मतलब?",
+     "choices": [
+      "वापस कॉल करना",
+      "कॉल काटना",
+      "कॉल रोकना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l38",
+   "unit": "work",
+   "title": "Deadlines & delays",
+   "phrases": [
+    {
+     "en": "The deadline is tomorrow evening.",
+     "hi": "समय-सीमा कल शाम तक है।",
+     "pron": "द डेडलाइन इज़ टुमॉरो ईवनिंग।"
+    },
+    {
+     "en": "I need one more day to finish this.",
+     "hi": "इसे पूरा करने के लिए मुझे एक दिन और चाहिए।",
+     "pron": "आई नीड वन मोर डे टू फ़िनिश दिस।"
+    },
+    {
+     "en": "The project is running behind schedule.",
+     "hi": "परियोजना समय से पीछे चल रही है।",
+     "pron": "द प्रोजेक्ट इज़ रनिंग बिहाइंड शेड्यूल।"
+    },
+    {
+     "en": "Can we extend the deadline by a week?",
+     "hi": "क्या हम समय-सीमा एक हफ्ते बढ़ा सकते हैं?",
+     "pron": "कैन वी एक्सटेंड द डेडलाइन बाई अ वीक?"
+    },
+    {
+     "en": "I will prioritize this task today.",
+     "hi": "मैं आज इस काम को प्राथमिकता दूँगा।",
+     "pron": "आई विल प्रायोरिटाइज़ दिस टास्क टुडे।"
+    }
+   ],
+   "grammar": {
+    "point": "Time expressions at work",
+    "explain_hi": "'behind schedule' = समय से पीछे, 'ahead of schedule' = समय से आगे। 'deadline' समाप्ति तिथि। 'prioritize' = प्राथमिकता देना।"
+   },
+   "quiz": [
+    {
+     "q": "'behind schedule' का मतलब?",
+     "choices": [
+      "समय से पीछे",
+      "समय से आगे",
+      "समय पर"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "समय-सीमा बढ़ाने का विनम्र अनुरोध?",
+     "choices": [
+      "Can we extend the deadline?",
+      "Deadline increase do.",
+      "More time give."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'prioritize' का मतलब?",
+     "choices": [
+      "प्राथमिकता देना",
+      "टालना",
+      "रद्द करना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l39",
+   "unit": "work",
+   "title": "Apologizing & fixing mistakes",
+   "phrases": [
+    {
+     "en": "I am sorry, that was my mistake.",
+     "hi": "मुझे खेद है, वह मेरी गलती थी।",
+     "pron": "आई ऐम सॉरी, दैट वाज़ माई मिस्टेक।"
+    },
+    {
+     "en": "I apologize for the inconvenience.",
+     "hi": "असुविधा के लिए मैं क्षमा चाहता हूँ।",
+     "pron": "आई अपोलोजाइज़ फ़ॉर द इनकन्वीनियंस।"
+    },
+    {
+     "en": "I will fix it right away.",
+     "hi": "मैं इसे तुरंत ठीक कर दूँगा।",
+     "pron": "आई विल फ़िक्स इट राइट अवे।"
+    },
+    {
+     "en": "It will not happen again.",
+     "hi": "ऐसा दोबारा नहीं होगा।",
+     "pron": "इट विल नॉट हैपन अगेन।"
+    },
+    {
+     "en": "Thank you for your patience.",
+     "hi": "आपके धैर्य के लिए धन्यवाद।",
+     "pron": "थैंक यू फ़ॉर योर पेशेंस।"
+    }
+   ],
+   "grammar": {
+    "point": "Apology + fix",
+    "explain_hi": "ऑफिस में माफी का सूत्र: माफी + जिम्मेदारी + सुधार। 'I am sorry, that was my mistake. I will fix it right away.' केवल 'sorry' काफी नहीं।"
+   },
+   "quiz": [
+    {
+     "q": "गलती स्वीकारने का सही वाक्य?",
+     "choices": [
+      "That was my mistake.",
+      "Mistake happened itself.",
+      "I am no mistake."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'right away' का मतलब?",
+     "choices": [
+      "तुरंत",
+      "दाईं ओर",
+      "सही तरीके से"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'inconvenience' का मतलब?",
+     "choices": [
+      "असुविधा",
+      "सुविधा",
+      "देरी"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l40",
+   "unit": "work",
+   "title": "Salary & leave talk",
+   "phrases": [
+    {
+     "en": "I would like to apply for earned leave.",
+     "hi": "मैं अर्जित अवकाश के लिए आवेदन करना चाहूँगा।",
+     "pron": "आई वुड लाइक टू अप्लाई फ़ॉर अर्न्ड लीव।"
+    },
+    {
+     "en": "When is the salary credited?",
+     "hi": "वेतन कब जमा होता है?",
+     "pron": "व्हेन इज़ द सैलरी क्रेडिटेड?"
+    },
+    {
+     "en": "Could we discuss my appraisal?",
+     "hi": "क्या हम मेरे मूल्यांकन पर चर्चा कर सकते हैं?",
+     "pron": "कुड वी डिस्कस माई अप्रेज़ल?"
+    },
+    {
+     "en": "I have completed one year in this company.",
+     "hi": "मैंने इस कंपनी में एक वर्ष पूरा कर लिया है।",
+     "pron": "आई हैव कम्प्लीटेड वन ईयर इन दिस कंपनी।"
+    },
+    {
+     "en": "Thank you for considering my request.",
+     "hi": "मेरे अनुरोध पर विचार करने के लिए धन्यवाद।",
+     "pron": "थैंक यू फ़ॉर कंसिडरिंग माई रिक्वेस्ट।"
+    }
+   ],
+   "grammar": {
+    "point": "HR vocabulary",
+    "explain_hi": "'earned leave' (अर्जित अवकाश), 'appraisal' (वार्षिक मूल्यांकन), 'credited' (खाते में जमा)। ऐसी बातचीत औपचारिक रखें: 'I would like to...', 'Could we discuss...?'"
+   },
+   "quiz": [
+    {
+     "q": "'appraisal' का मतलब?",
+     "choices": [
+      "वार्षिक मूल्यांकन",
+      "वेतन वृद्धि",
+      "पदोन्नति"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "वेतन पूछने का औपचारिक वाक्य?",
+     "choices": [
+      "When is the salary credited?",
+      "Salary when comes?",
+      "Give salary date."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'consider my request' का मतलब?",
+     "choices": [
+      "मेरे अनुरोध पर विचार करना",
+      "मेरा अनुरोध स्वीकारना",
+      "मेरा अनुरोध रद्द करना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l41",
+   "unit": "interview",
+   "title": "Tell me about yourself",
+   "phrases": [
+    {
+     "en": "Good morning, thank you for this opportunity.",
+     "hi": "सुप्रभात, इस अवसर के लिए धन्यवाद।",
+     "pron": "गुड मॉर्निंग, थैंक यू फ़ॉर दिस ऑपरच्यूनिटी।"
+    },
+    {
+     "en": "My name is Priya, and I am from Pune.",
+     "hi": "मेरा नाम प्रिया है और मैं पुणे से हूँ।",
+     "pron": "माई नेम इज़ प्रिया, ऐंड आई ऐम फ्रॉम पुणे।"
+    },
+    {
+     "en": "I have completed my graduation in commerce.",
+     "hi": "मैंने वाणिज्य में स्नातक किया है।",
+     "pron": "आई हैव कम्प्लीटेड माई ग्रैजुएशन इन कॉमर्स।"
+    },
+    {
+     "en": "I have two years of experience in sales.",
+     "hi": "मुझे बिक्री में दो वर्ष का अनुभव है।",
+     "pron": "आई हैव टू ईयर्स ऑफ़ एक्सपीरियंस इन सेल्स।"
+    },
+    {
+     "en": "I am a quick learner and a team player.",
+     "hi": "मैं जल्दी सीखने वाली और टीम में काम करने वाली हूँ।",
+     "pron": "आई ऐम अ क्विक लर्नर ऐंड अ टीम प्लेयर।"
+    }
+   ],
+   "grammar": {
+    "point": "Self-introduction structure",
+    "explain_hi": "क्रम: नाम → शहर → शिक्षा → अनुभव → एक-दो गुण। 60-90 सेकंड में खत्म करें। 'Myself Priya' गलत है; 'My name is Priya' या 'I am Priya' कहें।"
+   },
+   "quiz": [
+    {
+     "q": "परिचय का सही क्रम?",
+     "choices": [
+      "नाम → शिक्षा → अनुभव → गुण",
+      "गुण → नाम → शहर → शिक्षा",
+      "अनुभव → नाम → गुण → शहर"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "सही वाक्य?",
+     "choices": [
+      "My name is Priya.",
+      "Myself Priya.",
+      "Me name Priya."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'team player' का मतलब?",
+     "choices": [
+      "टीम में अच्छा काम करने वाला",
+      "खिलाड़ी",
+      "नेता"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l42",
+   "unit": "interview",
+   "title": "Strengths & weaknesses",
+   "phrases": [
+    {
+     "en": "My biggest strength is my dedication.",
+     "hi": "मेरी सबसे बड़ी ताकत मेरा समर्पण है।",
+     "pron": "माई बिगेस्ट स्ट्रेंथ इज़ माई डेडिकेशन।"
+    },
+    {
+     "en": "I handle pressure well.",
+     "hi": "मैं दबाव अच्छे से संभालता हूँ।",
+     "pron": "आई हैंडल प्रेशर वेल।"
+    },
+    {
+     "en": "Sometimes I take extra time to double-check my work.",
+     "hi": "कभी-कभी मैं काम दोबारा जाँचने में अतिरिक्त समय लेता हूँ।",
+     "pron": "समटाइम्स आई टेक एक्स्ट्रा टाइम टू डबल-चेक माई वर्क।"
+    },
+    {
+     "en": "I am working on improving my public speaking.",
+     "hi": "मैं अपनी सार्वजनिक बोलने की क्षमता सुधार रहा हूँ।",
+     "pron": "आई ऐम वर्किंग ऑन इम्प्रूविंग माई पब्लिक स्पीकिंग।"
+    },
+    {
+     "en": "I always meet my deadlines.",
+     "hi": "मैं हमेशा अपनी समय-सीमा पूरी करता हूँ।",
+     "pron": "आई ऑलवेज़ मीट माई डेडलाइन्स।"
+    }
+   ],
+   "grammar": {
+    "point": "Weakness formula",
+    "explain_hi": "कमजोरी बताते समय सूत्र: कमजोरी + आप उसे कैसे सुधार रहे हैं। कभी न कहें 'I am lazy' या 'I have no weakness' — दोनों नकारात्मक असर डालते हैं।"
+   },
+   "quiz": [
+    {
+     "q": "कमजोरी बताने का सही तरीका?",
+     "choices": [
+      "कमजोरी + सुधार का प्रयास",
+      "कोई कमजोरी नहीं बताना",
+      "बहुत बड़ी कमजोरी बताना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'dedication' का मतलब?",
+     "choices": [
+      "समर्पण",
+      "ताकत",
+      "धैर्य"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'handle pressure' का मतलब?",
+     "choices": [
+      "दबाव संभालना",
+      "दबाव बढ़ाना",
+      "दबाव से बचना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l43",
+   "unit": "interview",
+   "title": "Why should we hire you?",
+   "phrases": [
+    {
+     "en": "I believe my skills match this role well.",
+     "hi": "मेरा मानना है कि मेरे कौशल इस भूमिका के अनुकूल हैं।",
+     "pron": "आई बिलीव माई स्किल्स मैच दिस रोल वेल।"
+    },
+    {
+     "en": "I can start contributing from day one.",
+     "hi": "मैं पहले दिन से योगदान देना शुरू कर सकता हूँ।",
+     "pron": "आई कैन स्टार्ट कंट्रिब्यूटिंग फ्रॉम डे वन।"
+    },
+    {
+     "en": "I am passionate about customer service.",
+     "hi": "मुझे ग्राहक सेवा का जुनून है।",
+     "pron": "आई ऐम पैशनेट अबाउट कस्टमर सर्विस।"
+    },
+    {
+     "en": "I bring fresh ideas and energy to a team.",
+     "hi": "मैं टीम में नए विचार और ऊर्जा लाता हूँ।",
+     "pron": "आई ब्रिंग फ्रेश आइडियाज़ ऐंड एनर्जी टू अ टीम।"
+    },
+    {
+     "en": "This role fits my career goals perfectly.",
+     "hi": "यह भूमिका मेरे करियर लक्ष्यों के लिए एकदम उपयुक्त है।",
+     "pron": "दिस रोल फ़िट्स माई करियर गोल्स परफ़ेक्टली।"
+    }
+   ],
+   "grammar": {
+    "point": "Match skills to role",
+    "explain_hi": "जवाब का सूत्र: कौशल + उदाहरण + कंपनी को लाभ। 'I need a job' जैसा जवाब न दें; यह आपकी ज़रूरत दिखाता है, कंपनी का लाभ नहीं।"
+   },
+   "quiz": [
+    {
+     "q": "सही जवाब का सूत्र?",
+     "choices": [
+      "कौशल + उदाहरण + कंपनी को लाभ",
+      "सिर्फ अपनी ज़रूरत",
+      "सिर्फ वेतन की बात"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'passionate about' का मतलब?",
+     "choices": [
+      "जुनून होना",
+      "घृणा करना",
+      "डर लगना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'from day one' का मतलब?",
+     "choices": [
+      "पहले दिन से",
+      "एक दिन में",
+      "किसी दिन"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l44",
+   "unit": "interview",
+   "title": "Answering experience questions",
+   "phrases": [
+    {
+     "en": "In my previous job, I handled customer complaints.",
+     "hi": "अपनी पिछली नौकरी में मैंने ग्राहक शिकायतें संभालीं।",
+     "pron": "इन माई प्रीवियस जॉब, आई हैंडल्ड कस्टमर कम्प्लेंट्स।"
+    },
+    {
+     "en": "I increased sales by 15 percent in one year.",
+     "hi": "मैंने एक वर्ष में बिक्री 15 प्रतिशत बढ़ाई।",
+     "pron": "आई इनक्रीज़्ड सेल्स बाई 15 परसेंट इन वन ईयर।"
+    },
+    {
+     "en": "My responsibility was to train new staff.",
+     "hi": "मेरी जिम्मेदारी नए कर्मचारियों को प्रशिक्षित करना थी।",
+     "pron": "माई रिस्पॉन्सिबिलिटी वाज़ टू ट्रेन न्यू स्टाफ़।"
+    },
+    {
+     "en": "I worked there for three years.",
+     "hi": "मैंने वहाँ तीन वर्ष काम किया।",
+     "pron": "आई वर्क्ड देयर फ़ॉर थ्री ईयर्स।"
+    },
+    {
+     "en": "That experience taught me time management.",
+     "hi": "उस अनुभव ने मुझे समय प्रबंधन सिखाया।",
+     "pron": "दैट एक्सपीरियंस टॉट मी टाइम मैनेजमेंट।"
+    }
+   ],
+   "grammar": {
+    "point": "Past simple for experience",
+    "explain_hi": "अनुभव के जवाब past simple में दें क्योंकि वह काम खत्म हो चुका है। संख्याएँ जोड़ें: 'increased sales by 15 percent' — यह विश्वसनीय बनाता है।"
+   },
+   "quiz": [
+    {
+     "q": "अनुभव किस tense में बताएं?",
+     "choices": [
+      "past simple",
+      "present continuous",
+      "future"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'My responsibility was to...' का प्रयोग?",
+     "choices": [
+      "जिम्मेदारी बताने के लिए",
+      "वेतन बताने के लिए",
+      "छुट्टी बताने के लिए"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "जवाब को मजबूत क्या बनाता है?",
+     "choices": [
+      "संख्या और उदाहरण",
+      "लंबी कहानी",
+      "शिकायत"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l45",
+   "unit": "interview",
+   "title": "Talking about education",
+   "phrases": [
+    {
+     "en": "I did my schooling from Kendriya Vidyalaya.",
+     "hi": "मैंने अपनी स्कूली शिक्षा केंद्रीय विद्यालय से की।",
+     "pron": "आई डिड माई स्कूलिंग फ्रॉम केंद्रिय विद्यालय।"
+    },
+    {
+     "en": "I graduated from Delhi University in 2020.",
+     "hi": "मैं 2020 में दिल्ली विश्वविद्यालय से स्नातक हुआ।",
+     "pron": "आई ग्रैजुएटेड फ्रॉम दिल्ली यूनिवर्सिटी इन 2020।"
+    },
+    {
+     "en": "I secured first division in my final year.",
+     "hi": "मैंने अंतिम वर्ष में प्रथम श्रेणी प्राप्त की।",
+     "pron": "आई सिक्योर्ड फ़र्स्ट डिवीज़न इन माई फ़ाइनल ईयर।"
+    },
+    {
+     "en": "I also completed a diploma in computer applications.",
+     "hi": "मैंने कंप्यूटर एप्लिकेशन में डिप्लोमा भी किया।",
+     "pron": "आई ऑल्सो कम्प्लीटेड अ डिप्लोमा इन कंप्यूटर एप्लिकेशन्स।"
+    },
+    {
+     "en": "I was the topper of my batch.",
+     "hi": "मैं अपने बैच का टॉपर था।",
+     "pron": "आई वाज़ द टॉपर ऑफ़ माई बैच।"
+    }
+   ],
+   "grammar": {
+    "point": "Education verbs",
+    "explain_hi": "'graduate from' (स्नातक होना), 'secure/obtain marks' (अंक प्राप्त करना), 'complete a course/diploma'। 'pass out' भारतीय बोलचाल है; औपचारिक रूप में 'graduate' कहें।"
+   },
+   "quiz": [
+    {
+     "q": "'स्नातक होना' का सही अंग्रेज़ी?",
+     "choices": [
+      "graduate from",
+      "pass out from",
+      "complete out"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'secured first division' का मतलब?",
+     "choices": [
+      "प्रथम श्रेणी प्राप्त की",
+      "पहली बार पास हुआ",
+      "पहले स्थान पर रहा"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'topper' का मतलब?",
+     "choices": [
+      "सर्वश्रेष्ठ छात्र",
+      "शिक्षक",
+      "कक्षा मॉनिटर"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l46",
+   "unit": "interview",
+   "title": "Career goals",
+   "phrases": [
+    {
+     "en": "Where do you see yourself in five years?",
+     "hi": "आप खुद को पाँच साल बाद कहाँ देखते हैं?",
+     "pron": "व्हेयर डू यू सी योरसेल्फ़ इन फ़ाइव ईयर्स?"
+    },
+    {
+     "en": "I see myself in a senior position in this field.",
+     "hi": "मैं खुद को इस क्षेत्र में वरिष्ठ पद पर देखता हूँ।",
+     "pron": "आई सी माईसेल्फ़ इन अ सीनियर पोज़िशन इन दिस फ़ील्ड।"
+    },
+    {
+     "en": "I want to grow with this company.",
+     "hi": "मैं इस कंपनी के साथ आगे बढ़ना चाहता हूँ।",
+     "pron": "आई वांट टू ग्रो विद दिस कंपनी।"
+    },
+    {
+     "en": "My long-term goal is to lead a team.",
+     "hi": "मेरा दीर्घकालिक लक्ष्य एक टीम का नेतृत्व करना है।",
+     "pron": "माई लॉन्ग-टर्म गोल इज़ टू लीड अ टीम।"
+    },
+    {
+     "en": "I want to become an expert in this domain.",
+     "hi": "मैं इस क्षेत्र का विशेषज्ञ बनना चाहता हूँ।",
+     "pron": "आई वांट टू बिकम ऐन एक्सपर्ट इन दिस डोमेन।"
+    }
+   ],
+   "grammar": {
+    "point": "Goals answers",
+    "explain_hi": "लक्ष्य बताते समय वर्तमान भूमिका से जोड़ें: 'grow with this company'। बहुत महत्वाकांक्षी ('I want your job') या उदासीन ('I don't know') जवाब दोनों से बचें।"
+   },
+   "quiz": [
+    {
+     "q": "लक्ष्य का अच्छा जवाब?",
+     "choices": [
+      "I want to grow with this company.",
+      "I want to become CEO next year.",
+      "I have not thought about it."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'long-term goal' का मतलब?",
+     "choices": [
+      "दीर्घकालिक लक्ष्य",
+      "लंबा लक्ष्य",
+      "दूर का सफर"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'expert in this domain' का मतलब?",
+     "choices": [
+      "इस क्षेत्र का विशेषज्ञ",
+      "इस शहर का मालिक",
+      "इस पद का बॉस"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l47",
+   "unit": "interview",
+   "title": "Salary discussion",
+   "phrases": [
+    {
+     "en": "What is the salary range for this position?",
+     "hi": "इस पद के लिए वेतन सीमा क्या है?",
+     "pron": "व्हाट इज़ द सैलरी रेंज फ़ॉर दिस पोज़िशन?"
+    },
+    {
+     "en": "I am expecting around five lakhs per annum.",
+     "hi": "मुझे लगभग पाँच लाख वार्षिक की उम्मीद है।",
+     "pron": "आई ऐम एक्सपेक्टिंग अराउंड फ़ाइव लाख्स पर ऐनम।"
+    },
+    {
+     "en": "I am open to negotiation.",
+     "hi": "मैं बातचीत के लिए तैयार हूँ।",
+     "pron": "आई ऐम ओपन टू नेगोशिएशन।"
+    },
+    {
+     "en": "My current package is four lakhs per year.",
+     "hi": "मेरा वर्तमान पैकेज चार लाख वार्षिक है।",
+     "pron": "माई करेंट पैकेज इज़ फ़ोर लाख्स पर ईयर।"
+    },
+    {
+     "en": "I would like to know about the benefits as well.",
+     "hi": "मैं अन्य सुविधाओं के बारे में भी जानना चाहूँगा।",
+     "pron": "आई वुड लाइक टू नो अबाउट द बेनेफिट्स ऐज़ वेल।"
+    }
+   ],
+   "grammar": {
+    "point": "Salary phrases",
+    "explain_hi": "'per annum' = वार्षिक, 'package' = कुल वेतन, 'CTC' = cost to company। वेतन पूछने का विनम्र तरीका: 'What is the salary range?' — 'How much will you pay?' रूखा लगता है।"
+   },
+   "quiz": [
+    {
+     "q": "वेतन पूछने का विनम्र तरीका?",
+     "choices": [
+      "What is the salary range?",
+      "How much money you give?",
+      "Tell salary now."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'per annum' का मतलब?",
+     "choices": [
+      "वार्षिक",
+      "मासिक",
+      "दैनिक"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'open to negotiation' का मतलब?",
+     "choices": [
+      "बातचीत के लिए तैयार",
+      "बातचीत से इनकार",
+      "पूरी सहमति"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l48",
+   "unit": "interview",
+   "title": "Tricky questions",
+   "phrases": [
+    {
+     "en": "I left my last job to look for better growth.",
+     "hi": "मैंने बेहतर विकास के लिए पिछली नौकरी छोड़ी।",
+     "pron": "आई लेफ़्ट माई लास्ट जॉब टू लुक फ़ॉर बेटर ग्रोथ।"
+    },
+    {
+     "en": "I do not mind working extra hours when needed.",
+     "hi": "ज़रूरत पड़ने पर मुझे अतिरिक्त घंटे काम करने में आपत्ति नहीं।",
+     "pron": "आई डू नॉट माइंड वर्किंग एक्स्ट्रा आवर्स व्हेन नीडेड।"
+    },
+    {
+     "en": "I handle criticism positively and learn from it.",
+     "hi": "मैं आलोचना को सकारात्मक रूप से लेता हूँ और उससे सीखता हूँ।",
+     "pron": "आई हैंडल क्रिटिसिज़्म पॉज़िटिवली ऐंड लर्न फ्रॉम इट।"
+    },
+    {
+     "en": "I prefer to finish today's work today.",
+     "hi": "मैं आज का काम आज ही खत्म करना पसंद करता हूँ।",
+     "pron": "आई प्रिफ़र टू फ़िनिश टुडेज़ वर्क टुडे।"
+    },
+    {
+     "en": "Every job has pressure; I see it as a challenge.",
+     "hi": "हर नौकरी में दबाव होता है; मैं इसे चुनौती की तरह देखता हूँ।",
+     "pron": "एवरी जॉब हैज़ प्रेशर; आई सी इट ऐज़ अ चैलेंज।"
+    }
+   ],
+   "grammar": {
+    "point": "Positive framing",
+    "explain_hi": "कठिन सवालों का जवाब सकारात्मक रूपरेखा में दें। पिछले नियोक्ता की बुराई कभी न करें; 'better growth' या 'new challenges' कहें।"
+   },
+   "quiz": [
+    {
+     "q": "पिछली नौकरी छोड़ने का सही कारण?",
+     "choices": [
+      "better growth",
+      "पिछला बॉस बुरा था",
+      "काम कठिन था"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'I do not mind' का मतलब?",
+     "choices": [
+      "मुझे आपत्ति नहीं",
+      "मुझे पता नहीं",
+      "मैं नहीं करूँगा"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'handle criticism' का मतलब?",
+     "choices": [
+      "आलोचना संभालना",
+      "आलोचना करना",
+      "आलोचना से डरना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l49",
+   "unit": "interview",
+   "title": "Asking questions to the interviewer",
+   "phrases": [
+    {
+     "en": "What would my day-to-day responsibilities be?",
+     "hi": "मेरी दैनिक जिम्मेदारियाँ क्या होंगी?",
+     "pron": "व्हाट वुड माई डे-टू-डे रिस्पॉन्सिबिलिटीज़ बी?"
+    },
+    {
+     "en": "What is the work culture like here?",
+     "hi": "यहाँ का कार्य-परिवेश कैसा है?",
+     "pron": "व्हाट इज़ द वर्क कल्चर लाइक हियर?"
+    },
+    {
+     "en": "Is there any training program for new employees?",
+     "hi": "क्या नए कर्मचारियों के लिए कोई प्रशिक्षण कार्यक्रम है?",
+     "pron": "इज़ देयर एनी ट्रेनिंग प्रोग्राम फ़ॉर न्यू एम्प्लॉयीज़?"
+    },
+    {
+     "en": "What are the growth opportunities in this role?",
+     "hi": "इस भूमिका में विकास के क्या अवसर हैं?",
+     "pron": "व्हाट आर द ग्रोथ ऑपरच्यूनिटीज़ इन दिस रोल?"
+    },
+    {
+     "en": "When can I expect to hear from you?",
+     "hi": "मुझे आपसे कब तक उत्तर की उम्मीद कर सकता हूँ?",
+     "pron": "व्हेन कैन आई एक्सपेक्ट टू हियर फ्रॉम यू?"
+    }
+   ],
+   "grammar": {
+    "point": "Ask questions at the end",
+    "explain_hi": "इंटरव्यूअर 'Any questions?' पूछे तो 1-2 सवाल ज़रूर पूछें — यह रुचि दिखाता है। वेतन/छुट्टी पहले दौर में पूछने से बचें; भूमिका और विकास पर पूछें।"
+   },
+   "quiz": [
+    {
+     "q": "इंटरव्यू के अंत में क्या करें?",
+     "choices": [
+      "1-2 सवाल पूछें",
+      "चुप रहें",
+      "वेतन की माँग करें"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'work culture' का मतलब?",
+     "choices": [
+      "कार्य-परिवेश",
+      "काम का दबाव",
+      "ऑफिस का पता"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'hear from you' का मतलब?",
+     "choices": [
+      "आपसे उत्तर मिलना",
+      "आपसे मिलना",
+      "आपकी आवाज़ सुनना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l50",
+   "unit": "interview",
+   "title": "Closing the interview",
+   "phrases": [
+    {
+     "en": "Thank you for your time, sir.",
+     "hi": "आपके समय के लिए धन्यवाद, सर।",
+     "pron": "थैंक यू फ़ॉर योर टाइम, सर।"
+    },
+    {
+     "en": "It was a pleasure meeting you.",
+     "hi": "आपसे मिलकर बहुत अच्छा लगा।",
+     "pron": "इट वाज़ अ प्लेज़र मीटिंग यू।"
+    },
+    {
+     "en": "I look forward to hearing from you.",
+     "hi": "मुझे आपके उत्तर की प्रतीक्षा रहेगी।",
+     "pron": "आई लुक फ़ॉरवर्ड टू हियरिंग फ्रॉम यू।"
+    },
+    {
+     "en": "I am very interested in this opportunity.",
+     "hi": "मुझे इस अवसर में बहुत रुचि है।",
+     "pron": "आई ऐम वैरी इंटरेस्टेड इन दिस ऑपरच्यूनिटी।"
+    },
+    {
+     "en": "Have a great day!",
+     "hi": "आपका दिन शुभ हो!",
+     "pron": "हैव अ ग्रेट डे!"
+    }
+   ],
+   "grammar": {
+    "point": "Closing phrases",
+    "explain_hi": "समापन: धन्यवाद + रुचि दर्शाना + 'look forward to hearing from you'। 'look forward to' के बाद verb का -ing रूप आता है।"
+   },
+   "quiz": [
+    {
+     "q": "'look forward to' के बाद verb का रूप?",
+     "choices": [
+      "hearing (-ing)",
+      "hear (मूल)",
+      "heard (past)"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "समापन का सही वाक्य?",
+     "choices": [
+      "It was a pleasure meeting you.",
+      "Meeting finished bye.",
+      "Okay I go now."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'opportunity' का मतलब?",
+     "choices": [
+      "अवसर",
+      "नौकरी",
+      "परीक्षा"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l51",
+   "unit": "fluency",
+   "title": "Common idioms 1",
+   "phrases": [
+    {
+     "en": "It is raining cats and dogs.",
+     "hi": "मूसलाधार बारिश हो रही है।",
+     "pron": "इट इज़ रेनिंग कैट्स ऐंड डॉग्स।"
+    },
+    {
+     "en": "This task is a piece of cake.",
+     "hi": "यह काम बहुत आसान है।",
+     "pron": "दिस टास्क इज़ अ पीस ऑफ़ केक।"
+    },
+    {
+     "en": "Do not give up, keep trying.",
+     "hi": "हार मत मानो, कोशिश करते रहो।",
+     "pron": "डू नॉट गिव अप, कीप ट्राइंग।"
+    },
+    {
+     "en": "He is feeling under the weather today.",
+     "hi": "वह आज अस्वस्थ महसूस कर रहा है।",
+     "pron": "ही इज़ फ़ीलिंग अंडर द वेदर टुडे।"
+    },
+    {
+     "en": "Let us break the ice with a game.",
+     "hi": "चलिए एक खेल से शुरुआत करते हैं।",
+     "pron": "लेट अस ब्रेक द आइस विद अ गेम।"
+    }
+   ],
+   "grammar": {
+    "point": "Idioms",
+    "explain_hi": "मुहावरे शाब्दिक अर्थ नहीं देते: 'piece of cake' = बहुत आसान, 'under the weather' = अस्वस्थ, 'break the ice' = बातचीत शुरू करना।"
+   },
+   "quiz": [
+    {
+     "q": "'piece of cake' का मतलब?",
+     "choices": [
+      "बहुत आसान",
+      "केक का टुकड़ा",
+      "जन्मदिन"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'under the weather' का मतलब?",
+     "choices": [
+      "अस्वस्थ",
+      "बारिश में भीगना",
+      "मौसम देखना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'give up' का मतलब?",
+     "choices": [
+      "हार मानना",
+      "ऊपर देना",
+      "उपहार देना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l52",
+   "unit": "fluency",
+   "title": "Common idioms 2",
+   "phrases": [
+    {
+     "en": "The exam was a blessing in disguise.",
+     "hi": "परीक्षा छिपी हुई बरकत साबित हुई।",
+     "pron": "द एग्ज़ाम वाज़ अ ब्लेसिंग इन डिस्गाइज़।"
+    },
+    {
+     "en": "Do not judge a book by its cover.",
+     "hi": "दिखावे पर किसी का फैसला मत करो।",
+     "pron": "डू नॉट जज अ बुक बाई इट्स कवर।"
+    },
+    {
+     "en": "We are in the same boat.",
+     "hi": "हम सब एक ही हालत में हैं।",
+     "pron": "वी आर इन द सेम बोट।"
+    },
+    {
+     "en": "He promised, but his words do not hold water.",
+     "hi": "उसने वादा किया, पर उसकी बात में दम नहीं।",
+     "pron": "ही प्रॉमिस्ड, बट हिज़ वर्ड्स डू नॉट होल्ड वॉटर।"
+    },
+    {
+     "en": "Hit the books before the test.",
+     "hi": "परीक्षा से पहले खूब पढ़ाई करो।",
+     "pron": "हिट द बुक्स बिफोर द टेस्ट।"
+    }
+   ],
+   "grammar": {
+    "point": "Using idioms naturally",
+    "explain_hi": "मुहावरे बोलचाल में प्रभाव छोड़ते हैं, मगर औपचारिक लेखन में सीमित रखें। एक वाक्य में एक मुहावरा काफी है।"
+   },
+   "quiz": [
+    {
+     "q": "'blessing in disguise' का मतलब?",
+     "choices": [
+      "छिपी हुई बरकत",
+      "भेष में भगवान",
+      "अचानक खुशी"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'in the same boat' का मतलब?",
+     "choices": [
+      "एक ही हालत में",
+      "नाव में साथ",
+      "यात्रा पर"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'hit the books' का मतलब?",
+     "choices": [
+      "खूब पढ़ाई करना",
+      "किताबों को मारना",
+      "किताबें फेंकना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l53",
+   "unit": "fluency",
+   "title": "Phrasal verbs 1",
+   "phrases": [
+    {
+     "en": "Please turn on the fan.",
+     "hi": "कृपया पंखा चालू कीजिए।",
+     "pron": "प्लीज़ टर्न ऑन द फ़ैन।"
+    },
+    {
+     "en": "The meeting was put off until Monday.",
+     "hi": "बैठक सोमवार तक टाल दी गई।",
+     "pron": "द मीटिंग वाज़ पुट ऑफ़ अंटिल मंडे।"
+    },
+    {
+     "en": "I ran into an old friend yesterday.",
+     "hi": "कल मेरी मुलाकात एक पुराने दोस्त से हो गई।",
+     "pron": "आई रैन इंटू ऐन ओल्ड फ्रेंड यस्टरडे।"
+    },
+    {
+     "en": "Please fill in this form.",
+     "hi": "कृपया यह फॉर्म भरिए।",
+     "pron": "प्लीज़ फ़िल इन दिस फ़ॉर्म।"
+    },
+    {
+     "en": "The flight took off on time.",
+     "hi": "उड़ान समय पर उड़ान भरी।",
+     "pron": "द फ्लाइट टूक ऑफ़ ऑन टाइम।"
+    }
+   ],
+   "grammar": {
+    "point": "Phrasal verbs",
+    "explain_hi": "verb + कण (on/off/up/in) मिलकर नया अर्थ बनाते हैं: 'turn on' = चालू करना, 'put off' = टालना, 'run into' = संयोग से मिलना।"
+   },
+   "quiz": [
+    {
+     "q": "'put off' का मतलब?",
+     "choices": [
+      "टालना",
+      "बंद करना",
+      "रखना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'ran into a friend' का मतलब?",
+     "choices": [
+      "संयोग से मिलना",
+      "दोस्त से टकराना",
+      "दोस्त के पीछे भागना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'fill in a form' का मतलब?",
+     "choices": [
+      "फॉर्म भरना",
+      "फॉर्म में घुसना",
+      "फॉर्म खोलना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l54",
+   "unit": "fluency",
+   "title": "Phrasal verbs 2",
+   "phrases": [
+    {
+     "en": "I look after my grandparents.",
+     "hi": "मैं अपने दादा-दादी की देखभाल करता हूँ।",
+     "pron": "आई लुक आफ़्टर माई ग्रैंडपैरेंट्स।"
+    },
+    {
+     "en": "She takes after her mother.",
+     "hi": "वह अपनी माँ पर गई है।",
+     "pron": "शी टेक्स आफ़्टर हर मदर।"
+    },
+    {
+     "en": "The car broke down on the highway.",
+     "hi": "गाड़ी राजमार्ग पर खराब हो गई।",
+     "pron": "द कार ब्रोक डाउन ऑन द हाईवे।"
+    },
+    {
+     "en": "We set out early in the morning.",
+     "hi": "हम सुबह जल्दी निकल पड़े।",
+     "pron": "वी सेट आउट अर्ली इन द मॉर्निंग।"
+    },
+    {
+     "en": "Could you look up this word in the dictionary?",
+     "hi": "क्या आप यह शब्द शब्दकोश में खोज सकते हैं?",
+     "pron": "कुड यू लुक अप दिस वर्ड इन द डिक्शनरी?"
+    }
+   ],
+   "grammar": {
+    "point": "look/take/break phrasals",
+    "explain_hi": "'look after' = देखभाल करना, 'take after' = नक्श-कदम पर जाना, 'break down' = खराब होना, 'set out' = निकल पड़ना, 'look up' = खोजना।"
+   },
+   "quiz": [
+    {
+     "q": "'look after' का मतलब?",
+     "choices": [
+      "देखभाल करना",
+      "पीछे देखना",
+      "खोजना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'takes after her mother' का मतलब?",
+     "choices": [
+      "माँ पर गई है",
+      "माँ के पीछे जाती है",
+      "माँ को ले जाती है"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'broke down' का मतलब?",
+     "choices": [
+      "खराब होना",
+      "टूट कर गिरना",
+      "तोड़ देना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l55",
+   "unit": "fluency",
+   "title": "Expressing opinions",
+   "phrases": [
+    {
+     "en": "As far as I know, the plan is approved.",
+     "hi": "जहाँ तक मुझे पता है, योजना मंज़ूर है।",
+     "pron": "ऐज़ फ़ार ऐज़ आई नो, द प्लान इज़ अप्रूव्ड।"
+    },
+    {
+     "en": "I strongly believe that education changes lives.",
+     "hi": "मेरा दृढ़ विश्वास है कि शिक्षा जीवन बदलती है।",
+     "pron": "आई स्ट्रॉन्गली बिलीव दैट एजुकेशन चेंजेज़ लाइव्स।"
+    },
+    {
+     "en": "To be honest, I did not like the movie.",
+     "hi": "सच कहूँ तो, मुझे फिल्म पसंद नहीं आई।",
+     "pron": "टू बी ऑनेस्ट, आई डिड नॉट लाइक द मूवी।"
+    },
+    {
+     "en": "It seems to me that prices are rising.",
+     "hi": "मुझे लगता है कि कीमतें बढ़ रही हैं।",
+     "pron": "इट सीम्स टू मी दैट प्राइसेज़ आर राइज़िंग।"
+    },
+    {
+     "en": "I could not agree more.",
+     "hi": "मैं पूरी तरह सहमत हूँ।",
+     "pron": "आई कुड नॉट एग्री मोर।"
+    }
+   ],
+   "grammar": {
+    "point": "Opinion starters",
+    "explain_hi": "राय के शुरुआती वाक्यांश: 'As far as I know', 'To be honest', 'It seems to me', 'I strongly believe'। 'I could not agree more' = पूर्ण सहमति, नकारात्मक नहीं।"
+   },
+   "quiz": [
+    {
+     "q": "'I could not agree more' का मतलब?",
+     "choices": [
+      "पूरी तरह सहमत",
+      "बिल्कुल असहमत",
+      "थोड़ा सहमत"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'To be honest' का प्रयोग?",
+     "choices": [
+      "सच्चाई कहने से पहले",
+      "झूठ बोलने से पहले",
+      "मज़ाक करने से पहले"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'As far as I know' का मतलब?",
+     "choices": [
+      "जहाँ तक मुझे पता है",
+      "जितना दूर मैं जानता हूँ",
+      "मुझे पता नहीं"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l56",
+   "unit": "fluency",
+   "title": "Comparing & describing",
+   "phrases": [
+    {
+     "en": "This phone is better than that one.",
+     "hi": "यह फोन उससे बेहतर है।",
+     "pron": "दिस फोन इज़ बेटर दैन दैट वन।"
+    },
+    {
+     "en": "Delhi is more crowded than Jaipur.",
+     "hi": "दिल्ली जयपुर से ज़्यादा भीड़भाड़ वाली है।",
+     "pron": "दिल्ली इज़ मोर क्राउडेड दैन जयपुर।"
+    },
+    {
+     "en": "This is the best movie I have ever seen.",
+     "hi": "यह अब तक की सबसे अच्छी फिल्म है जो मैंने देखी।",
+     "pron": "दिस इज़ द बेस्ट मूवी आई हैव एवर सीन।"
+    },
+    {
+     "en": "The food here is as good as homemade food.",
+     "hi": "यहाँ का खाना घर जैसा अच्छा है।",
+     "pron": "द फ़ूड हियर इज़ ऐज़ गुड ऐज़ होममेड फ़ूड।"
+    },
+    {
+     "en": "Mumbai is one of the busiest cities in India.",
+     "hi": "मुंबई भारत के सबसे व्यस्त शहरों में से एक है।",
+     "pron": "मुंबई इज़ वन ऑफ़ द बिज़िएस्ट सिटीज़ इन इंडिया।"
+    }
+   ],
+   "grammar": {
+    "point": "Comparatives & superlatives",
+    "explain_hi": "तुलना: छोटे शब्दों में -er + than (better than), लंबे में more + than। श्रेष्ठ: the best, the busiest। बराबरी: 'as good as'।"
+   },
+   "quiz": [
+    {
+     "q": "तुलना के लिए सही वाक्य?",
+     "choices": [
+      "Delhi is more crowded than Jaipur.",
+      "Delhi is crowded more Jaipur.",
+      "Delhi more crowded Jaipur than."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'as good as' का मतलब?",
+     "choices": [
+      "उतना ही अच्छा",
+      "और अच्छा",
+      "कम अच्छा"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'one of the busiest cities' का मतलब?",
+     "choices": [
+      "सबसे व्यस्त शहरों में एक",
+      "एक व्यस्त शहर",
+      "केवल व्यस्त शहर"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l57",
+   "unit": "fluency",
+   "title": "Storytelling in English",
+   "phrases": [
+    {
+     "en": "You will not believe what happened yesterday.",
+     "hi": "तुम यकीन नहीं करोगे कल क्या हुआ।",
+     "pron": "यू विल नॉट बिलीव व्हाट हैपेंड यस्टरडे।"
+    },
+    {
+     "en": "I was walking home when it started raining.",
+     "hi": "मैं घर जा रहा था कि बारिश शुरू हो गई।",
+     "pron": "आई वाज़ वॉकिंग होम व्हेन इट स्टार्टेड रेनिंग।"
+    },
+    {
+     "en": "Suddenly, I heard a loud noise.",
+     "hi": "अचानक, मैंने एक तेज़ आवाज़ सुनी।",
+     "pron": "सडनली, आई हर्ड अ लाउड नॉइज़।"
+    },
+    {
+     "en": "Luckily, a stranger helped me.",
+     "hi": "सौभाग्य से, एक अनजान व्यक्ति ने मेरी मदद की।",
+     "pron": "लकिली, अ स्ट्रेंजर हेल्प्ड मी।"
+    },
+    {
+     "en": "In the end, everything turned out fine.",
+     "hi": "अंत में, सब कुछ ठीक हो गया।",
+     "pron": "इन द एंड, एवरीथिंग टर्न्ड आउट फ़ाइन।"
+    }
+   ],
+   "grammar": {
+    "point": "Narrative tenses",
+    "explain_hi": "कहानी: चल रहा पृष्ठभूमि past continuous ('I was walking'), बीच की घटना past simple ('it started')। जोड़ने के शब्द: 'suddenly', 'luckily', 'in the end'।"
+   },
+   "quiz": [
+    {
+     "q": "पृष्ठभूमि के लिए कौन सा tense?",
+     "choices": [
+      "past continuous",
+      "past simple",
+      "present"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'turned out fine' का मतलब?",
+     "choices": [
+      "परिणाम अच्छा निकला",
+      "बाहर निकलना",
+      "बंद होना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "कहानी जोड़ने का शब्द?",
+     "choices": [
+      "Suddenly",
+      "Quickly only",
+      "Never"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l58",
+   "unit": "fluency",
+   "title": "Agreeing, disagreeing & hedging",
+   "phrases": [
+    {
+     "en": "That is exactly what I think.",
+     "hi": "यही मैं भी सोचता हूँ।",
+     "pron": "दैट इज़ एक्ज़ैक्टली व्हाट आई थिंक।"
+    },
+    {
+     "en": "I am not so sure about that.",
+     "hi": "मुझे इस बारे में पूरा यकीन नहीं।",
+     "pron": "आई ऐम नॉट सो श्योर अबाउट दैट।"
+    },
+    {
+     "en": "That depends on the situation.",
+     "hi": "यह परिस्थिति पर निर्भर करता है।",
+     "pron": "दैट डिपेंड्स ऑन द सिचुएशन।"
+    },
+    {
+     "en": "You have a point there.",
+     "hi": "आपकी बात में दम है।",
+     "pron": "यू हैव अ पॉइंट देयर।"
+    },
+    {
+     "en": "I see it differently, to be honest.",
+     "hi": "सच कहूँ तो मैं इसे अलग तरह से देखता हूँ।",
+     "pron": "आई सी इट डिफरेंटली, टू बी ऑनेस्ट।"
+    }
+   ],
+   "grammar": {
+    "point": "Softening disagreement",
+    "explain_hi": "असहमति को नरम करने के वाक्यांश: 'I am not so sure', 'That depends', 'I see it differently'। सहमति: 'Exactly', 'You have a point'।"
+   },
+   "quiz": [
+    {
+     "q": "नरम असहमति का वाक्यांश?",
+     "choices": [
+      "I am not so sure about that.",
+      "You are totally wrong.",
+      "Shut up."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'You have a point' का मतलब?",
+     "choices": [
+      "आपकी बात में दम है",
+      "आपके पास पेन है",
+      "आपको अंक मिला"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'That depends on' का मतलब?",
+     "choices": [
+      "निर्भर करता है",
+      "निश्चित है",
+      "असंभव है"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l59",
+   "unit": "fluency",
+   "title": "Social English: parties & small events",
+   "phrases": [
+    {
+     "en": "It is lovely to see you again.",
+     "hi": "आपसे फिर मिलकर खुशी हुई।",
+     "pron": "इट इज़ लवली टू सी यू अगेन।"
+    },
+    {
+     "en": "How have you been?",
+     "hi": "आप कैसे रहे हैं?",
+     "pron": "हाउ हैव यू बीन?"
+    },
+    {
+     "en": "Let me introduce you to my cousin.",
+     "hi": "मुझे आपका परिचय अपने चचेरे भाई से कराने दीजिए।",
+     "pron": "लेट मी इंट्रोड्यूस यू टू माई कज़न।"
+    },
+    {
+     "en": "Thank you for having us over.",
+     "hi": "हमें बुलाने के लिए धन्यवाद।",
+     "pron": "थैंक यू फ़ॉर हैविंग अस ओवर।"
+    },
+    {
+     "en": "We should catch up soon.",
+     "hi": "हमें जल्दी मिलना चाहिए।",
+     "pron": "वी शुड कैच अप सून।"
+    }
+   ],
+   "grammar": {
+    "point": "Social phrases",
+    "explain_hi": "मिलनसार वाक्यांश: 'How have you been?' (लंबे समय बाद), 'Thank you for having us' (मेज़बान को), 'catch up' = हालचाल जानने को मिलना।"
+   },
+   "quiz": [
+    {
+     "q": "'catch up' का मतलब?",
+     "choices": [
+      "हालचाल जानने मिलना",
+      "पकड़ लेना",
+      "ऊपर चढ़ना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "मेज़बान को धन्यवाद?",
+     "choices": [
+      "Thank you for having us over.",
+      "Thanks for food only.",
+      "We came here happily."
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'introduce you to' का मतलब?",
+     "choices": [
+      "परिचय कराना",
+      "आपसे मिलना",
+      "आपको बुलाना"
+     ],
+     "ans": 0
+    }
+   ]
+  },
+  {
+   "id": "l60",
+   "unit": "fluency",
+   "title": "Confident English: final practice",
+   "phrases": [
+    {
+     "en": "Practice makes perfect.",
+     "hi": "अभ्यास से पूर्णता आती है।",
+     "pron": "प्रैक्टिस मेक्स परफ़ेक्ट।"
+    },
+    {
+     "en": "I am not afraid of making mistakes anymore.",
+     "hi": "अब मुझे गलतियाँ करने से डर नहीं लगता।",
+     "pron": "आई ऐम नॉट अफ्रेड ऑफ़ मेकिंग मिस्टेक्स एनिमोर।"
+    },
+    {
+     "en": "Speaking daily has improved my fluency a lot.",
+     "hi": "रोज़ बोलने से मेरी प्रवाह बहुत सुधरी है।",
+     "pron": "स्पीकिंग डेली हैज़ इम्प्रूव्ड माई फ्लूएंसी अ लॉट।"
+    },
+    {
+     "en": "I can now talk to anyone in English.",
+     "hi": "अब मैं किसी से भी अंग्रेज़ी में बात कर सकता हूँ।",
+     "pron": "आई कैन नाउ टॉक टू एनीवन इन इंग्लिश।"
+    },
+    {
+     "en": "Thank you for learning with us!",
+     "hi": "हमारे साथ सीखने के लिए धन्यवाद!",
+     "pron": "थैंक यू फ़ॉर लर्निंग विद अस!"
+    }
+   ],
+   "grammar": {
+    "point": "Keep practicing",
+    "explain_hi": "सीखने का सूत्र: रोज़ थोड़ा बोलें, गलतियों से न डरें, नए शब्द वाक्य में इस्तेमाल करें। प्रवाह सुनने और दोहराने से आती है।"
+   },
+   "quiz": [
+    {
+     "q": "प्रवाह सुधारने का सबसे अच्छा तरीका?",
+     "choices": [
+      "रोज़ बोलने का अभ्यास",
+      "सिर्फ किताब पढ़ना",
+      "सिर्फ व्याकरण रटना"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'fluency' का मतलब?",
+     "choices": [
+      "प्रवाह/धाराप्रवाह बोलना",
+      "तेज़ बोलना",
+      "ऊँची आवाज़"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "'Practice makes perfect' का मतलब?",
+     "choices": [
+      "अभ्यास से पूर्णता आती है",
+      "अभ्यास कठिन है",
+      "पूर्णता असंभव है"
+     ],
+     "ans": 0
+    }
+   ]
+  }
+ ]
+}

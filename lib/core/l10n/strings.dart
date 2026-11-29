@@ -1,0 +1,206 @@
+import 'package:material_ui/material_ui.dart';
+
+/// String table. All user-facing text goes through here so a locale
+/// can be added later by adding one more map.
+class Strings {
+  Strings(this.code);
+  final String code;
+
+  static Strings of(BuildContext context) =>
+      Strings(Localizations.localeOf(context).languageCode);
+
+  String t(String key, [Map<String, String> args = const {}]) {
+    var value =
+        (_table[code] ?? _table['en']!)[key] ?? _table['en']![key] ?? key;
+    args.forEach((k, v) => value = value.replaceAll('{$k}', v));
+    return value;
+  }
+
+  static const Map<String, Map<String, String>> _table = {
+    'en': {
+      'appName': 'Spoken English',
+      'tabHome': 'Lessons',
+      'tabSaved': 'Saved',
+      'tabSettings': 'Settings',
+      'pressBackAgain': 'Press back again to exit',
+      'back': 'Back',
+      'continue': 'Continue',
+      'cancel': 'Cancel',
+      'close': 'Close',
+      'ok': 'OK',
+      'retry': 'Retry',
+      // onboarding
+      'welcomeTitle': 'Speak English with confidence',
+      'welcomeSub': '60 offline lessons for Hindi speakers: daily phrases with Hindi meaning and pronunciation, grammar tips, quizzes and interview practice.',
+      'welcomeB1': '300+ useful phrases with Hindi translation',
+      'welcomeB2': 'Pronunciation written in Devanagari',
+      'welcomeB3': 'Quiz after every lesson to test yourself',
+      'onboardingDone': 'Start learning',
+      'settingsLanguage': 'Language',
+      'langSystem': 'Device language',
+      // home
+      'homeGreeting': 'What will you learn today?',
+      'homeOfBank': '{total} lessons from basics to fluent English',
+      'lessonDone': 'Done',
+      'quizScore': 'Quiz: {n}/3',
+      'quizStart': 'Lesson quiz',
+      'lessonN': 'Lesson {n}',
+      'streakDays': '{n} day streak',
+      'phrasesTitle': 'Phrases',
+      'pronShow': 'Show pronunciation',
+      'pronHide': 'Hide pronunciation',
+      'grammarTitle': 'Grammar tip',
+      'nextLesson': 'Next lesson',
+      'lessonComplete': 'Well done! Lesson complete',
+      'markDone': 'Mark lesson as done',
+      'quizResult': 'You got {n} of 3',
+      'quizRetry': 'Try again',
+      'quizGood': 'Great! You know this lesson well',
+      'quizTry': 'Read the lesson again and retry',
+      'lockedTitle': 'Pro lesson',
+      'lockedBody': 'The first 10 lessons are free. Unlock all 60 lessons with Pro.',
+      'viewPro': 'Unlock all lessons',
+      'freeTag': 'Free',
+      // saved
+      'savedEmpty': 'No saved lessons yet. Tap the bookmark on any lesson to keep it here.',
+      // disclaimer
+      'disclaimerTitle': 'Before we start',
+      'disclaimerBody': 'This app teaches spoken English to Hindi speakers with 60 original lessons written for RoidNet. Every lesson has English phrases with Hindi translation, a Devanagari pronunciation guide, a grammar tip and a 3-question quiz.\n\nThe pronunciation guide is an aid, not a perfect copy of native speech. Keep listening to English every day and practise speaking out loud.\n\nQuiz results in the app are for self-assessment only. Lesson text is in English and Hindi; app screens are available in English and Hindi.',
+      'disclaimerAccept': 'I understand',
+      // settings
+      'settingsTitle': 'Settings',
+      'settingsTheme': 'Theme',
+      'themeSystem': 'System',
+      'themeLight': 'Light',
+      'themeDark': 'Dark',
+      'settingsAbout': 'About this course',
+      'settingsRate': 'Rate the app',
+      'settingsShare': 'Share the app',
+      'settingsPrivacy': 'Privacy',
+      'settingsPrivacyBody': 'The app works fully offline. Your progress, streak and saved lessons stay on this device only. No account is needed.',
+      'settingsReset': 'Reset everything',
+      'settingsResetConfirm': 'This clears your progress, streak, saved lessons and settings on this device. Continue?',
+      'settingsResetYes': 'Reset',
+      'developedBy': 'Developed by RoidNet',
+      'website': 'Website',
+      'contactWhatsapp': 'Contact us on WhatsApp',
+      // paywall
+      'paywallTitle': 'Unlock all 60 lessons',
+      'paywallLimitTitle': 'Free lessons finished',
+      'paywallResultTitle': 'Keep your streak going',
+      'paywallSub': 'Pro opens all 60 lessons and quizzes, removes ads, one-time or subscription.',
+      'welcomeOffer': 'Welcome offer for new learners',
+      'plansUnavailable': 'Plans are unavailable right now. Check your connection and try again.',
+      'planRenewsMonthly': 'Renews every month until you cancel',
+      'perMonth': 'About {price} per month, renews every year until you cancel',
+      'planLifetimeNote': 'One payment, forever',
+      'legalSub': 'Monthly and yearly plans renew automatically at the price shown by the store until you cancel. Payment is charged to your store account. Manage or cancel any time in your store account settings, at least 24 hours before the renewal date.',
+      'legalOneOff': 'The lifetime option is a one-time purchase with no renewal.',
+      'ctaContinue': 'Continue',
+      'purchaseFailed': 'Purchase did not complete. You were not charged.',
+      'restorePurchases': 'Restore purchases',
+      'proActive': 'Pro is active. Happy learning!',
+      'proUpgrade': 'Upgrade to Pro',
+      'sampleTag': 'Free',
+      'customAppPitch': 'All 60 lessons, no ads.',
+      'plan_monthly': 'Monthly',
+      'plan_yearly': 'Yearly',
+      'plan_lifetime': 'Lifetime',
+    },
+    'hi': {
+      'appName': 'स्पोकन इंग्लिश',
+      'tabHome': 'पाठ',
+      'tabSaved': 'सहेजे हुए',
+      'tabSettings': 'सेटिंग्स',
+      'pressBackAgain': 'बाहर निकलने के लिए फिर से बैक दबाएँ',
+      'back': 'वापस',
+      'continue': 'जारी रखें',
+      'cancel': 'रद्द करें',
+      'close': 'बंद करें',
+      'ok': 'ठीक है',
+      'retry': 'फिर कोशिश करें',
+      // onboarding
+      'welcomeTitle': 'आत्मविश्वास से अंग्रेज़ी बोलें',
+      'welcomeSub': 'हिंदी भाषियों के लिए 60 ऑफ़लाइन पाठ: हिंदी अर्थ और उच्चारण के साथ रोज़मर्रा के वाक्य, व्याकरण टिप्स, क्विज़ और इंटरव्यू अभ्यास।',
+      'welcomeB1': 'हिंदी अनुवाद के साथ 300+ उपयोगी वाक्य',
+      'welcomeB2': 'देवनागरी में लिखा उच्चारण',
+      'welcomeB3': 'हर पाठ के बाद खुद को परखने के लिए क्विज़',
+      'onboardingDone': 'सीखना शुरू करें',
+      'settingsLanguage': 'भाषा',
+      'langSystem': 'डिवाइस की भाषा',
+      // home
+      'homeGreeting': 'आज क्या सीखेंगे?',
+      'homeOfBank': 'बुनियाद से धाराप्रवाह अंग्रेज़ी तक {total} पाठ',
+      'lessonDone': 'पूरा हुआ',
+      'quizScore': 'क्विज़: {n}/3',
+      'quizStart': 'पाठ की क्विज़',
+      'lessonN': 'पाठ {n}',
+      'streakDays': '{n} दिन की लगातार सीरीज़',
+      'phrasesTitle': 'वाक्य',
+      'pronShow': 'उच्चारण दिखाएँ',
+      'pronHide': 'उच्चारण छिपाएँ',
+      'grammarTitle': 'व्याकरण टिप',
+      'nextLesson': 'अगला पाठ',
+      'lessonComplete': 'बहुत बढ़िया! पाठ पूरा हुआ',
+      'markDone': 'पाठ पूरा करें',
+      'quizResult': 'आपने 3 में से {n} सही किए',
+      'quizRetry': 'फिर कोशिश करें',
+      'quizGood': 'शाबाश! आपको यह पाठ अच्छे से आता है',
+      'quizTry': 'पाठ फिर पढ़ें और दोबारा कोशिश करें',
+      'lockedTitle': 'प्रो पाठ',
+      'lockedBody': 'पहले 10 पाठ मुफ़्त हैं। प्रो के साथ सभी 60 पाठ खोलें।',
+      'viewPro': 'सभी पाठ खोलें',
+      'freeTag': 'मुफ़्त',
+      // saved
+      'savedEmpty': 'अभी कोई पाठ सहेजा नहीं गया। किसी भी पाठ पर बुकमार्क दबाकर उसे यहाँ रखें।',
+      // disclaimer
+      'disclaimerTitle': 'शुरू करने से पहले',
+      'disclaimerBody': 'यह ऐप हिंदी भाषियों को अंग्रेज़ी बोलना सिखाता है। इसमें RoidNet के लिए लिखे गए 60 मौलिक पाठ हैं। हर पाठ में हिंदी अनुवाद के साथ अंग्रेज़ी वाक्य, देवनागरी में उच्चारण, एक व्याकरण टिप और 3 प्रश्नों की क्विज़ है।\n\nउच्चारण-सहायता केवल मार्गदर्शन है, मूल भाषियों की बोली की सटीक नकल नहीं। रोज़ अंग्रेज़ी सुनते रहें और ज़ोर से बोलकर अभ्यास करें।\n\nऐप में क्विज़ के परिणाम केवल स्व-मूल्यांकन के लिए हैं। पाठ अंग्रेज़ी और हिंदी में हैं; ऐप की स्क्रीनें भी अंग्रेज़ी और हिंदी में उपलब्ध हैं।',
+      'disclaimerAccept': 'मैं समझ गया',
+      // settings
+      'settingsTitle': 'सेटिंग्स',
+      'settingsTheme': 'थीम',
+      'themeSystem': 'सिस्टम',
+      'themeLight': 'लाइट',
+      'themeDark': 'डार्क',
+      'settingsAbout': 'इस कोर्स के बारे में',
+      'settingsRate': 'ऐप को रेट करें',
+      'settingsShare': 'ऐप शेयर करें',
+      'settingsPrivacy': 'गोपनीयता',
+      'settingsPrivacyBody': 'ऐप पूरी तरह ऑफ़लाइन काम करता है। आपकी प्रगति, स्ट्रीक और सहेजे पाठ केवल इसी डिवाइस पर रहते हैं। किसी खाते की ज़रूरत नहीं।',
+      'settingsReset': 'सब कुछ रीसेट करें',
+      'settingsResetConfirm': 'इससे इस डिवाइस पर आपकी प्रगति, स्ट्रीक, सहेजे पाठ और सेटिंग्स मिट जाएँगी। जारी रखें?',
+      'settingsResetYes': 'रीसेट करें',
+      'developedBy': 'RoidNet द्वारा विकसित',
+      'website': 'वेबसाइट',
+      'contactWhatsapp': 'व्हाट्सऐप पर संपर्क करें',
+      // paywall
+      'paywallTitle': 'सभी 60 पाठ खोलें',
+      'paywallLimitTitle': 'मुफ़्त पाठ समाप्त हुए',
+      'paywallResultTitle': 'अपनी स्ट्रीक जारी रखें',
+      'paywallSub': 'प्रो सभी 60 पाठ और क्विज़ खोलता है, विज्ञापन हटाता है — एक बार का भुगतान या सब्सक्रिप्शन।',
+      'welcomeOffer': 'नए सीखने वालों के लिए स्वागत ऑफ़र',
+      'plansUnavailable': 'अभी प्लान उपलब्ध नहीं हैं। अपना कनेक्शन जाँचें और फिर कोशिश करें।',
+      'planRenewsMonthly': 'रद्द करने तक हर महीने रिन्यू होता है',
+      'perMonth': 'लगभग {price} प्रति माह, रद्द करने तक हर साल रिन्यू होता है',
+      'planLifetimeNote': 'एक बार का भुगतान, हमेशा के लिए',
+      'legalSub': 'मासिक और वार्षिक प्लान स्टोर में दिखाई गई कीमत पर अपने आप रिन्यू होते हैं, जब तक आप रद्द न करें। भुगतान आपके स्टोर खाते से काटा जाता है। रिन्युअल तिथि से कम से कम 24 घंटे पहले तक अपने स्टोर खाते की सेटिंग में कभी भी प्रबंधन या रद्द कर सकते हैं।',
+      'legalOneOff': 'लाइफ़टाइम विकल्प एक बार की खरीद है, बिना रिन्युअल।',
+      'ctaContinue': 'जारी रखें',
+      'purchaseFailed': 'खरीद पूरी नहीं हुई। कोई राशि नहीं कटी।',
+      'restorePurchases': 'खरीद वापस लाएँ',
+      'proActive': 'प्रो सक्रिय है। शुभ सीख!',
+      'proUpgrade': 'प्रो में अपग्रेड करें',
+      'sampleTag': 'मुफ़्त',
+      'customAppPitch': 'सभी 60 पाठ, बिना विज्ञापन।',
+      'plan_monthly': 'मासिक',
+      'plan_yearly': 'वार्षिक',
+      'plan_lifetime': 'लाइफ़टाइम',
+    },
+  };
+}
+
+extension Tr on BuildContext {
+  String tr(String key, [Map<String, String> args = const {}]) =>
+      Strings.of(this).t(key, args);
+}
