@@ -73,11 +73,11 @@
     {
      "q": "How are you? का सही जवाब क्या है?",
      "choices": [
-      "I am fine, thank you.",
       "I am 25 years old.",
-      "Yes, I am."
+      "Yes, I am.",
+      "I am fine, thank you."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'Nice to meet you' कब कहते हैं?",
@@ -91,11 +91,11 @@
     {
      "q": "'See you later' का मतलब?",
      "choices": [
-      "फिर मिलेंगे",
       "मुझे देखो",
+      "फिर मिलेंगे",
       "बाद में आओ"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -147,20 +147,20 @@
     {
      "q": "'What do you do?' का मतलब?",
      "choices": [
-      "आप क्या काम करते हैं?",
       "आप क्या कर रहे हैं?",
+      "आप क्या काम करते हैं?",
       "आप कहाँ जाते हैं?"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'I work as a teacher' में 'as' का काम?",
      "choices": [
-      "पद/भूमिका बताना",
       "समय बताना",
-      "जगह बताना"
+      "जगह बताना",
+      "पद/भूमिका बताना"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -203,20 +203,20 @@
     {
      "q": "किसी अजनबी से पूछने से पहले क्या कहेंगे?",
      "choices": [
-      "Excuse me",
       "Sorry",
+      "Excuse me",
       "Thanks"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'You are welcome' कब कहते हैं?",
      "choices": [
-      "Thank you के जवाब में",
       "गलती पर",
-      "मिलने पर"
+      "मिलने पर",
+      "Thank you के जवाब में"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'I am sorry for the delay' का मतलब?",
@@ -277,20 +277,20 @@
     {
      "q": "'quarter to nine' का समय?",
      "choices": [
-      "8:45",
       "9:15",
+      "8:45",
       "9:45"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'I will come in five minutes' में 'in' का मतलब?",
      "choices": [
-      "पाँच मिनट बाद",
       "पाँच मिनट के अंदर ही",
-      "हमेशा पाँच"
+      "हमेशा पाँच",
+      "पाँच मिनट बाद"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -333,20 +333,20 @@
     {
      "q": "परिचय कराने का सही तरीका?",
      "choices": [
-      "This is my mother.",
       "She is mother.",
+      "This is my mother.",
       "Mother is this."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'joint family' का मतलब?",
      "choices": [
-      "संयुक्त परिवार",
       "छोटा परिवार",
-      "दो परिवार"
+      "दो परिवार",
+      "संयुक्त परिवार"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'My grandmother tells us stories' में 'us' किसके लिए?",
@@ -398,20 +398,20 @@
     {
      "q": "दिनचर्या किस tense में कहते हैं?",
      "choices": [
-      "Present simple",
       "Past simple",
+      "Present simple",
       "Future"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "सही वाक्य कौन सा?",
      "choices": [
-      "She goes to office daily.",
       "She go to office daily.",
-      "She going office."
+      "She going office.",
+      "She goes to office daily."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'by metro' का मतलब?",
@@ -463,11 +463,11 @@
     {
      "q": "मौसम बताने के लिए कर्ता क्या होता है?",
      "choices": [
-      "It",
       "He",
-      "Today"
+      "Today",
+      "It"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'It is raining' का मतलब?",
@@ -481,11 +481,11 @@
     {
      "q": "'pleasant weather' का मतलब?",
      "choices": [
-      "सुहावना मौसम",
       "गर्म मौसम",
+      "सुहावना मौसम",
       "ठंडा मौसम"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -528,11 +528,11 @@
     {
      "q": "सही विनम्र सवाल?",
      "choices": [
-      "How can I reach the station?",
       "Station where?",
+      "How can I reach the station?",
       "Tell station."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'turn left' का मतलब?",
@@ -546,11 +546,11 @@
     {
      "q": "'near the post office' का मतलब?",
      "choices": [
-      "डाकघर के पास",
       "डाकघर में",
-      "डाकघर से दूर"
+      "डाकघर से दूर",
+      "डाकघर के पास"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -593,20 +593,20 @@
     {
      "q": "कीमत पूछने का सही तरीका?",
      "choices": [
-      "How much is this?",
       "What price this?",
-      "How many this?"
+      "How many this?",
+      "How much is this?"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'discount' का मतलब?",
      "choices": [
-      "छूट",
       "बढ़ोतरी",
+      "छूट",
       "मुफ्त"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'I will take it' का मतलब?",
@@ -658,20 +658,20 @@
     {
      "q": "खाना मँगाने का विनम्र तरीका?",
      "choices": [
-      "I would like a dosa.",
       "Give dosa.",
+      "I would like a dosa.",
       "I want dosa now."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'the bill, please' कब कहते हैं?",
      "choices": [
-      "खाने के बाद",
       "खाने से पहले",
-      "ऑर्डर करते समय"
+      "ऑर्डर करते समय",
+      "खाने के बाद"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'delicious' का मतलब?",
@@ -723,11 +723,11 @@
     {
      "q": "सही वाक्य?",
      "choices": [
-      "They are friends.",
       "They is friends.",
+      "They are friends.",
       "They am friends."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'वह डॉक्टर है' का अंग्रेज़ी?",
@@ -741,11 +741,11 @@
     {
      "q": "सवाल कैसे बनता है?",
      "choices": [
-      "Are you ready?",
       "You are ready?",
-      "Ready you are?"
+      "Ready you are?",
+      "Are you ready?"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -788,11 +788,11 @@
     {
      "q": "सही वाक्य?",
      "choices": [
-      "He plays cricket.",
       "He play cricket.",
-      "He playing cricket."
+      "He playing cricket.",
+      "He plays cricket."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'She ___ in a school.'",
@@ -806,11 +806,11 @@
     {
      "q": "Present simple कब लगाते हैं?",
      "choices": [
-      "नियमित आदतों के लिए",
       "अभी चल रहे काम के लिए",
+      "नियमित आदतों के लिए",
       "भविष्य के लिए"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -853,20 +853,20 @@
     {
      "q": "सही वाक्य?",
      "choices": [
-      "I am studying now.",
       "I studying now.",
+      "I am studying now.",
       "I am study now."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'वह खाना बना रही है'",
      "choices": [
-      "She is cooking dinner.",
       "She cooking dinner.",
-      "She is cook dinner."
+      "She is cook dinner.",
+      "She is cooking dinner."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "Continuous में कौन सा verb नहीं आता?",
@@ -918,11 +918,11 @@
     {
      "q": "सही सवाल?",
      "choices": [
-      "Did you go?",
       "Did you went?",
-      "You did went?"
+      "You did went?",
+      "Did you go?"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'went' किसका past है?",
@@ -936,11 +936,11 @@
     {
      "q": "नकारात्मक वाक्य?",
      "choices": [
-      "He did not come.",
       "He did not came.",
+      "He did not come.",
       "He not came."
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -983,11 +983,11 @@
     {
      "q": "पहले से बनी योजना किसमें कहें?",
      "choices": [
-      "going to",
       "shall",
+      "going to",
       "must"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "तुरंत का वादा?",
@@ -1001,11 +1001,11 @@
     {
      "q": "'going to' के बाद verb का रूप?",
      "choices": [
-      "मूल रूप (visit)",
       "-ing रूप",
-      "past रूप"
+      "past रूप",
+      "मूल रूप (visit)"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -1057,20 +1057,20 @@
     {
      "q": "'2015 से' के लिए क्या लगेगा?",
      "choices": [
-      "since 2015",
       "for 2015",
+      "since 2015",
       "from 2015"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "तय बीते समय (yesterday) के साथ क्या?",
      "choices": [
-      "past simple",
       "present perfect",
-      "future"
+      "future",
+      "past simple"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -1113,20 +1113,20 @@
     {
      "q": "सही जोड़ी?",
      "choices": [
-      "an honest man",
       "a honest man",
+      "an honest man",
       "the honest man"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'एक कुत्ता' पहली बार कहें तो?",
      "choices": [
-      "a dog",
       "an dog",
-      "the dog"
+      "the dog",
+      "a dog"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'सूर्य' के साथ?",
@@ -1187,20 +1187,20 @@
     {
      "q": "'सुबह 9 बजे' के लिए?",
      "choices": [
-      "at 9 am",
       "on 9 am",
+      "at 9 am",
       "in 9 am"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'मेज़ के नीचे'?",
      "choices": [
-      "under the table",
       "below from table",
-      "down the table"
+      "down the table",
+      "under the table"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -1243,20 +1243,20 @@
     {
      "q": "सलाह देने के लिए?",
      "choices": [
-      "should",
       "can",
+      "should",
       "may"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "विनम्र अनुरोध?",
      "choices": [
-      "Could you please...?",
       "Must you please...?",
-      "Can to you...?"
+      "Can to you...?",
+      "Could you please...?"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "सही वाक्य?",
@@ -1317,20 +1317,20 @@
     {
      "q": "'क्यों' के लिए?",
      "choices": [
-      "Why",
       "When",
-      "How"
+      "How",
+      "Why"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "कीमत पूछने के लिए?",
      "choices": [
-      "How much",
       "How many",
+      "How much",
       "How long"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -1373,11 +1373,11 @@
     {
      "q": "खाता खुलवाने का विनम्र तरीका?",
      "choices": [
-      "I would like to open an account.",
       "Give me account.",
+      "I would like to open an account.",
       "Open account now."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'interest rate' का मतलब?",
@@ -1391,11 +1391,11 @@
     {
      "q": "'deposit a cheque' का मतलब?",
      "choices": [
-      "चेक जमा करना",
       "चेक निकालना",
-      "चेक बनाना"
+      "चेक बनाना",
+      "चेक जमा करना"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -1447,20 +1447,20 @@
     {
      "q": "'कल से' के लिए?",
      "choices": [
-      "since yesterday",
       "from yesterday",
+      "since yesterday",
       "for yesterday"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'allergic' का मतलब?",
      "choices": [
-      "एलर्जी होना",
       "दवा खाना",
-      "ठीक होना"
+      "ठीक होना",
+      "एलर्जी होना"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -1503,11 +1503,11 @@
     {
      "q": "फोन पर अपना नाम कैसे बताएं?",
      "choices": [
-      "This is Ravi speaking.",
       "I am Ravi.",
+      "This is Ravi speaking.",
       "Myself Ravi."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'hold the line' का मतलब?",
@@ -1521,11 +1521,11 @@
     {
      "q": "किसी से बात करने का विनम्र तरीका?",
      "choices": [
-      "May I speak to...?",
       "Give...",
-      "Call... to phone."
+      "Call... to phone.",
+      "May I speak to...?"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -1568,11 +1568,11 @@
     {
      "q": "'ट्रेन दो घंटे लेट है'",
      "choices": [
-      "The train is delayed by two hours.",
       "The train is two hours late by.",
+      "The train is delayed by two hours.",
       "Train late two hours going."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'platform' का मतलब?",
@@ -1586,11 +1586,11 @@
     {
      "q": "'on time' का मतलब?",
      "choices": [
-      "समय पर",
       "देर से",
-      "जल्दी"
+      "जल्दी",
+      "समय पर"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -1642,20 +1642,20 @@
     {
      "q": "'one kilo of onions' में 'of' क्यों?",
      "choices": [
-      "मात्रा बताने के लिए",
       "समय बताने के लिए",
-      "जगह बताने के लिए"
+      "जगह बताने के लिए",
+      "मात्रा बताने के लिए"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'Do you accept cards?' का मतलब?",
      "choices": [
-      "क्या कार्ड से भुगतान होगा?",
       "क्या कार्ड बिकते हैं?",
+      "क्या कार्ड से भुगतान होगा?",
       "क्या कार्ड बनवा सकते हैं?"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -1698,20 +1698,20 @@
     {
      "q": "सही वाक्य?",
      "choices": [
-      "I enjoy playing cricket.",
       "I enjoy to play cricket.",
-      "I enjoy play cricket."
+      "I enjoy play cricket.",
+      "I enjoy playing cricket."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'fond of' का मतलब?",
      "choices": [
-      "पसंद होना",
       "डर लगना",
+      "पसंद होना",
       "आदत होना"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'hobby' का हिंदी अर्थ?",
@@ -1763,11 +1763,11 @@
     {
      "q": "न्यौता स्वीकारने का तरीका?",
      "choices": [
-      "I would love to.",
       "Yes I will come definitely sure.",
-      "Okay fine yes."
+      "Okay fine yes.",
+      "I would love to."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "न्यौता देने का सही वाक्य?",
@@ -1781,11 +1781,11 @@
     {
      "q": "मना करने का विनम्र तरीका?",
      "choices": [
-      "I am sorry, I have another plan.",
       "No, I cannot.",
+      "I am sorry, I have another plan.",
       "I will not come."
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -1828,11 +1828,11 @@
     {
      "q": "सुझाव पूछने का सही तरीका?",
      "choices": [
-      "What do you recommend?",
       "What you suggest say?",
+      "What do you recommend?",
       "Tell best food."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'less spicy' का मतलब?",
@@ -1846,11 +1846,11 @@
     {
      "q": "टेबल माँगने का विनम्र तरीका?",
      "choices": [
-      "Could we have a table?",
       "Table give.",
-      "Want table window."
+      "Want table window.",
+      "Could we have a table?"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -1893,11 +1893,11 @@
     {
      "q": "बधाई देने का सही वाक्य?",
      "choices": [
-      "Congratulations!",
       "Congratulation to you!",
-      "I congratulate!"
+      "I congratulate!",
+      "Congratulations!"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'regards' का मतलब यहाँ?",
@@ -1911,11 +1911,11 @@
     {
      "q": "'How is your family?' का उत्तर?",
      "choices": [
-      "Everyone is doing well.",
       "My family is five.",
+      "Everyone is doing well.",
       "Family in village."
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -1958,11 +1958,11 @@
     {
      "q": "'Would you mind opening...?' का सही उत्तर?",
      "choices": [
-      "No, not at all.",
       "Yes, I mind.",
-      "Mind is open."
+      "Mind is open.",
+      "No, not at all."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'lend' का मतलब?",
@@ -1976,11 +1976,11 @@
     {
      "q": "'I really appreciate it' का मतलब?",
      "choices": [
-      "मैं आभारी हूँ",
       "मुझे पसंद नहीं",
+      "मैं आभारी हूँ",
       "मैं माफी चाहता हूँ"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -2023,20 +2023,20 @@
     {
      "q": "सही tag question?",
      "choices": [
-      "It is hot, isn't it?",
       "It is hot, is it?",
-      "It is hot, isn't hot?"
+      "It is hot, isn't hot?",
+      "It is hot, isn't it?"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'grab a coffee' का मतलब?",
      "choices": [
-      "कॉफ़ी पीने चलना",
       "कॉफ़ी पकड़ना",
+      "कॉफ़ी पीने चलना",
       "कॉफ़ी गिराना"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'hometown' का मतलब?",
@@ -2097,20 +2097,20 @@
     {
      "q": "'in detail' का मतलब?",
      "choices": [
-      "विस्तार से",
       "जल्दी से",
-      "संक्षेप में"
+      "संक्षेप में",
+      "विस्तार से"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "राय शुरू करने का वाक्यांश?",
      "choices": [
-      "In my opinion",
       "According to me only",
+      "In my opinion",
       "My side"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -2153,11 +2153,11 @@
     {
      "q": "संलग्नक बताने का वाक्य?",
      "choices": [
-      "Please find the report attached.",
       "Report is in mail.",
-      "See my report only."
+      "See my report only.",
+      "Please find the report attached."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'follow up on' का मतलब?",
@@ -2171,11 +2171,11 @@
     {
      "q": "ईमेल समाप्त करने का औपचारिक तरीका?",
      "choices": [
-      "Best regards",
       "Bye bye",
+      "Best regards",
       "Yours only"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -2227,20 +2227,20 @@
     {
      "q": "'by Friday' का मतलब?",
      "choices": [
-      "शुक्रवार तक या पहले",
       "शुक्रवार को ही",
-      "शुक्रवार के बाद"
+      "शुक्रवार के बाद",
+      "शुक्रवार तक या पहले"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'I assure you' का मतलब?",
      "choices": [
-      "मैं आश्वासन देता हूँ",
       "मुझे यकीन नहीं",
+      "मैं आश्वासन देता हूँ",
       "मैं पूछ रहा हूँ"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -2292,20 +2292,20 @@
     {
      "q": "'I am stuck' का मतलब?",
      "choices": [
-      "मैं फँसा हूँ",
       "मैं चिपका हूँ",
+      "मैं फँसा हूँ",
       "मैं खड़ा हूँ"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'divide the work' का मतलब?",
      "choices": [
-      "काम बाँटना",
       "काम खत्म करना",
-      "काम छोड़ना"
+      "काम छोड़ना",
+      "काम बाँटना"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -2348,11 +2348,11 @@
     {
      "q": "प्रस्तुति शुरू करने का वाक्य?",
      "choices": [
-      "Today I will talk about...",
       "Today talking I am.",
-      "I talk today about."
+      "I talk today about.",
+      "Today I will talk about..."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'To sum up' का मतलब?",
@@ -2366,11 +2366,11 @@
     {
      "q": "अंत में प्रश्न पूछने का वाक्य?",
      "choices": [
-      "Are there any questions?",
       "Questions you have?",
+      "Are there any questions?",
       "Ask me now."
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -2413,11 +2413,11 @@
     {
      "q": "'You are on mute' का मतलब?",
      "choices": [
-      "आप म्यूट पर हैं",
       "आपकी आवाज़ तेज़ है",
-      "आप कॉल पर नहीं हैं"
+      "आप कॉल पर नहीं हैं",
+      "आप म्यूट पर हैं"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "कनेक्शन कटने पर क्या कहें?",
@@ -2431,11 +2431,11 @@
     {
      "q": "'call you back' का मतलब?",
      "choices": [
-      "वापस कॉल करना",
       "कॉल काटना",
+      "वापस कॉल करना",
       "कॉल रोकना"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -2487,20 +2487,20 @@
     {
      "q": "समय-सीमा बढ़ाने का विनम्र अनुरोध?",
      "choices": [
-      "Can we extend the deadline?",
       "Deadline increase do.",
-      "More time give."
+      "More time give.",
+      "Can we extend the deadline?"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'prioritize' का मतलब?",
      "choices": [
-      "प्राथमिकता देना",
       "टालना",
+      "प्राथमिकता देना",
       "रद्द करना"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -2543,11 +2543,11 @@
     {
      "q": "गलती स्वीकारने का सही वाक्य?",
      "choices": [
-      "That was my mistake.",
       "Mistake happened itself.",
+      "That was my mistake.",
       "I am no mistake."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'right away' का मतलब?",
@@ -2561,11 +2561,11 @@
     {
      "q": "'inconvenience' का मतलब?",
      "choices": [
-      "असुविधा",
       "सुविधा",
-      "देरी"
+      "देरी",
+      "असुविधा"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -2608,20 +2608,20 @@
     {
      "q": "'appraisal' का मतलब?",
      "choices": [
-      "वार्षिक मूल्यांकन",
       "वेतन वृद्धि",
-      "पदोन्नति"
+      "पदोन्नति",
+      "वार्षिक मूल्यांकन"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "वेतन पूछने का औपचारिक वाक्य?",
      "choices": [
-      "When is the salary credited?",
       "Salary when comes?",
+      "When is the salary credited?",
       "Give salary date."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'consider my request' का मतलब?",
@@ -2682,20 +2682,20 @@
     {
      "q": "सही वाक्य?",
      "choices": [
-      "My name is Priya.",
       "Myself Priya.",
+      "My name is Priya.",
       "Me name Priya."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'team player' का मतलब?",
      "choices": [
-      "टीम में अच्छा काम करने वाला",
       "खिलाड़ी",
-      "नेता"
+      "नेता",
+      "टीम में अच्छा काम करने वाला"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -2738,20 +2738,20 @@
     {
      "q": "कमजोरी बताने का सही तरीका?",
      "choices": [
-      "कमजोरी + सुधार का प्रयास",
       "कोई कमजोरी नहीं बताना",
+      "कमजोरी + सुधार का प्रयास",
       "बहुत बड़ी कमजोरी बताना"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'dedication' का मतलब?",
      "choices": [
-      "समर्पण",
       "ताकत",
-      "धैर्य"
+      "धैर्य",
+      "समर्पण"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'handle pressure' का मतलब?",
@@ -2812,20 +2812,20 @@
     {
      "q": "'passionate about' का मतलब?",
      "choices": [
-      "जुनून होना",
       "घृणा करना",
-      "डर लगना"
+      "डर लगना",
+      "जुनून होना"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'from day one' का मतलब?",
      "choices": [
-      "पहले दिन से",
       "एक दिन में",
+      "पहले दिन से",
       "किसी दिन"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -2868,20 +2868,20 @@
     {
      "q": "अनुभव किस tense में बताएं?",
      "choices": [
-      "past simple",
       "present continuous",
-      "future"
+      "future",
+      "past simple"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'My responsibility was to...' का प्रयोग?",
      "choices": [
-      "जिम्मेदारी बताने के लिए",
       "वेतन बताने के लिए",
+      "जिम्मेदारी बताने के लिए",
       "छुट्टी बताने के लिए"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "जवाब को मजबूत क्या बनाता है?",
@@ -2933,20 +2933,20 @@
     {
      "q": "'स्नातक होना' का सही अंग्रेज़ी?",
      "choices": [
-      "graduate from",
       "pass out from",
-      "complete out"
+      "complete out",
+      "graduate from"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'secured first division' का मतलब?",
      "choices": [
-      "प्रथम श्रेणी प्राप्त की",
       "पहली बार पास हुआ",
+      "प्रथम श्रेणी प्राप्त की",
       "पहले स्थान पर रहा"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'topper' का मतलब?",
@@ -3007,20 +3007,20 @@
     {
      "q": "'long-term goal' का मतलब?",
      "choices": [
-      "दीर्घकालिक लक्ष्य",
       "लंबा लक्ष्य",
+      "दीर्घकालिक लक्ष्य",
       "दूर का सफर"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'expert in this domain' का मतलब?",
      "choices": [
-      "इस क्षेत्र का विशेषज्ञ",
       "इस शहर का मालिक",
-      "इस पद का बॉस"
+      "इस पद का बॉस",
+      "इस क्षेत्र का विशेषज्ञ"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -3072,20 +3072,20 @@
     {
      "q": "'per annum' का मतलब?",
      "choices": [
-      "वार्षिक",
       "मासिक",
+      "वार्षिक",
       "दैनिक"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'open to negotiation' का मतलब?",
      "choices": [
-      "बातचीत के लिए तैयार",
       "बातचीत से इनकार",
-      "पूरी सहमति"
+      "पूरी सहमति",
+      "बातचीत के लिए तैयार"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -3128,20 +3128,20 @@
     {
      "q": "पिछली नौकरी छोड़ने का सही कारण?",
      "choices": [
-      "better growth",
       "पिछला बॉस बुरा था",
+      "better growth",
       "काम कठिन था"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'I do not mind' का मतलब?",
      "choices": [
-      "मुझे आपत्ति नहीं",
       "मुझे पता नहीं",
-      "मैं नहीं करूँगा"
+      "मैं नहीं करूँगा",
+      "मुझे आपत्ति नहीं"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'handle criticism' का मतलब?",
@@ -3193,11 +3193,11 @@
     {
      "q": "इंटरव्यू के अंत में क्या करें?",
      "choices": [
-      "1-2 सवाल पूछें",
       "चुप रहें",
-      "वेतन की माँग करें"
+      "वेतन की माँग करें",
+      "1-2 सवाल पूछें"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'work culture' का मतलब?",
@@ -3211,11 +3211,11 @@
     {
      "q": "'hear from you' का मतलब?",
      "choices": [
-      "आपसे उत्तर मिलना",
       "आपसे मिलना",
+      "आपसे उत्तर मिलना",
       "आपकी आवाज़ सुनना"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -3258,20 +3258,20 @@
     {
      "q": "'look forward to' के बाद verb का रूप?",
      "choices": [
-      "hearing (-ing)",
       "hear (मूल)",
-      "heard (past)"
+      "heard (past)",
+      "hearing (-ing)"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "समापन का सही वाक्य?",
      "choices": [
-      "It was a pleasure meeting you.",
       "Meeting finished bye.",
+      "It was a pleasure meeting you.",
       "Okay I go now."
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'opportunity' का मतलब?",
@@ -3323,11 +3323,11 @@
     {
      "q": "'piece of cake' का मतलब?",
      "choices": [
-      "बहुत आसान",
       "केक का टुकड़ा",
+      "बहुत आसान",
       "जन्मदिन"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'under the weather' का मतलब?",
@@ -3341,11 +3341,11 @@
     {
      "q": "'give up' का मतलब?",
      "choices": [
-      "हार मानना",
       "ऊपर देना",
-      "उपहार देना"
+      "उपहार देना",
+      "हार मानना"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -3388,11 +3388,11 @@
     {
      "q": "'blessing in disguise' का मतलब?",
      "choices": [
-      "छिपी हुई बरकत",
       "भेष में भगवान",
-      "अचानक खुशी"
+      "अचानक खुशी",
+      "छिपी हुई बरकत"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'in the same boat' का मतलब?",
@@ -3406,11 +3406,11 @@
     {
      "q": "'hit the books' का मतलब?",
      "choices": [
-      "खूब पढ़ाई करना",
       "किताबों को मारना",
+      "खूब पढ़ाई करना",
       "किताबें फेंकना"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -3453,11 +3453,11 @@
     {
      "q": "'put off' का मतलब?",
      "choices": [
-      "टालना",
       "बंद करना",
-      "रखना"
+      "रखना",
+      "टालना"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'ran into a friend' का मतलब?",
@@ -3471,11 +3471,11 @@
     {
      "q": "'fill in a form' का मतलब?",
      "choices": [
-      "फॉर्म भरना",
       "फॉर्म में घुसना",
+      "फॉर्म भरना",
       "फॉर्म खोलना"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -3527,20 +3527,20 @@
     {
      "q": "'takes after her mother' का मतलब?",
      "choices": [
-      "माँ पर गई है",
       "माँ के पीछे जाती है",
-      "माँ को ले जाती है"
+      "माँ को ले जाती है",
+      "माँ पर गई है"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'broke down' का मतलब?",
      "choices": [
-      "खराब होना",
       "टूट कर गिरना",
+      "खराब होना",
       "तोड़ देना"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -3583,11 +3583,11 @@
     {
      "q": "'I could not agree more' का मतलब?",
      "choices": [
-      "पूरी तरह सहमत",
       "बिल्कुल असहमत",
-      "थोड़ा सहमत"
+      "थोड़ा सहमत",
+      "पूरी तरह सहमत"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'To be honest' का प्रयोग?",
@@ -3601,11 +3601,11 @@
     {
      "q": "'As far as I know' का मतलब?",
      "choices": [
-      "जहाँ तक मुझे पता है",
       "जितना दूर मैं जानता हूँ",
+      "जहाँ तक मुझे पता है",
       "मुझे पता नहीं"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -3657,20 +3657,20 @@
     {
      "q": "'as good as' का मतलब?",
      "choices": [
-      "उतना ही अच्छा",
       "और अच्छा",
+      "उतना ही अच्छा",
       "कम अच्छा"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'one of the busiest cities' का मतलब?",
      "choices": [
-      "सबसे व्यस्त शहरों में एक",
       "एक व्यस्त शहर",
-      "केवल व्यस्त शहर"
+      "केवल व्यस्त शहर",
+      "सबसे व्यस्त शहरों में एक"
      ],
-     "ans": 0
+     "ans": 2
     }
    ]
   },
@@ -3713,20 +3713,20 @@
     {
      "q": "पृष्ठभूमि के लिए कौन सा tense?",
      "choices": [
-      "past continuous",
       "past simple",
+      "past continuous",
       "present"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'turned out fine' का मतलब?",
      "choices": [
-      "परिणाम अच्छा निकला",
       "बाहर निकलना",
-      "बंद होना"
+      "बंद होना",
+      "परिणाम अच्छा निकला"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "कहानी जोड़ने का शब्द?",
@@ -3787,20 +3787,20 @@
     {
      "q": "'You have a point' का मतलब?",
      "choices": [
-      "आपकी बात में दम है",
       "आपके पास पेन है",
-      "आपको अंक मिला"
+      "आपको अंक मिला",
+      "आपकी बात में दम है"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'That depends on' का मतलब?",
      "choices": [
-      "निर्भर करता है",
       "निश्चित है",
+      "निर्भर करता है",
       "असंभव है"
      ],
-     "ans": 0
+     "ans": 1
     }
    ]
   },
@@ -3843,20 +3843,20 @@
     {
      "q": "'catch up' का मतलब?",
      "choices": [
-      "हालचाल जानने मिलना",
       "पकड़ लेना",
+      "हालचाल जानने मिलना",
       "ऊपर चढ़ना"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "मेज़बान को धन्यवाद?",
      "choices": [
-      "Thank you for having us over.",
       "Thanks for food only.",
-      "We came here happily."
+      "We came here happily.",
+      "Thank you for having us over."
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'introduce you to' का मतलब?",
@@ -3908,20 +3908,20 @@
     {
      "q": "प्रवाह सुधारने का सबसे अच्छा तरीका?",
      "choices": [
-      "रोज़ बोलने का अभ्यास",
       "सिर्फ किताब पढ़ना",
-      "सिर्फ व्याकरण रटना"
+      "सिर्फ व्याकरण रटना",
+      "रोज़ बोलने का अभ्यास"
      ],
-     "ans": 0
+     "ans": 2
     },
     {
      "q": "'fluency' का मतलब?",
      "choices": [
-      "प्रवाह/धाराप्रवाह बोलना",
       "तेज़ बोलना",
+      "प्रवाह/धाराप्रवाह बोलना",
       "ऊँची आवाज़"
      ],
-     "ans": 0
+     "ans": 1
     },
     {
      "q": "'Practice makes perfect' का मतलब?",
