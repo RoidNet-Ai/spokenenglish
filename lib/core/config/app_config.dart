@@ -11,7 +11,7 @@ class AppConfig {
   static const String developerName = 'RoidNet';
 
   // Monetization: AdMob banner + RevenueCat Pro.
-  // Free: first 10 lessons (unit 1). Pro: all 60 lessons, no ads.
+  // Free: first 10 lessons (unit 1). Pro: all 60 lessons.
   static const bool adsEnabled = true;
   static const int freeLessons = 10;
 
