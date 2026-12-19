@@ -21,7 +21,7 @@ class AdConfig {
   static String get bannerUnitId {
     final prod = _ios ? _prodBannerIos : _prodBannerAndroid;
     if (prod.isNotEmpty) return prod;
-    return _testBannerIos;
+    return '';
   }
 
   /// True only when a real unit id is configured for this build.
