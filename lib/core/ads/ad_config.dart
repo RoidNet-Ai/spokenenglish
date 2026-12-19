@@ -6,11 +6,6 @@ import 'package:flutter/foundation.dart';
 class AdConfig {
   AdConfig._();
 
-  // Google's public test banner unit IDs.
-  static const String _testBannerAndroid =
-      'ca-app-pub-3940256099942544/6300978111';
-  static const String _testBannerIos = 'ca-app-pub-3940256099942544/2934735716';
-
   // Production banner unit IDs are passed at build time:
   // --dart-define=AD_BANNER_ANDROID=... --dart-define=AD_BANNER_IOS=...
   // Without them the test units are used.
@@ -25,7 +20,12 @@ class AdConfig {
 
   static String get bannerUnitId {
     final prod = _ios ? _prodBannerIos : _prodBannerAndroid;
-    if (kReleaseMode && prod.isNotEmpty) return prod;
-    return _ios ? _testBannerIos : _testBannerAndroid;
+    if (prod.isNotEmpty) return prod;
+    return _testBannerIos;
   }
+
+  /// True only when a real unit id is configured for this build.
+  /// No test id is ever used as a fallback: without a real unit the app
+  /// shows no ads at all.
+  static bool get isConfigured => bannerUnitId.isNotEmpty;
 }

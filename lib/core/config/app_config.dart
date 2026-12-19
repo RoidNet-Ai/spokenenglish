@@ -1,3 +1,5 @@
+import '../ads/ad_config.dart';
+
 /// Central app configuration. All app-wide values flow through here;
 /// nothing is hardcoded in widgets.
 class AppConfig {
@@ -12,7 +14,7 @@ class AppConfig {
 
   // Monetization: AdMob banner + RevenueCat Pro.
   // Free: first 10 lessons (unit 1). Pro: all 60 lessons.
-  static const bool adsEnabled = true;
+  static bool get adsEnabled => AdConfig.isConfigured;
   static const int freeLessons = 10;
 
   // Links (all external links carry UTM tracking).
