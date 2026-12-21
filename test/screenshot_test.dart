@@ -9,6 +9,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:spokenenglish/app.dart';
 import 'package:spokenenglish/core/models/lesson.dart';
 import 'package:spokenenglish/core/state/app_state.dart';
 import 'package:spokenenglish/core/theme/app_theme.dart';
@@ -58,7 +59,7 @@ Future<void> _pumpScreen(
         debugShowCheckedModeBanner: false,
         theme: _withDeva(AppTheme.build(Brightness.light)),
         locale: Locale(_lang),
-        supportedLocales: const [Locale('en'), Locale('hi')],
+        supportedLocales: kAppLocales,
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
         home: child,
       ),
@@ -112,7 +113,7 @@ void main() {
     await _pumpScreen(tester, const HomePage(), prefs);
     await _pumpScreen(tester, const HomePage(), prefs);
 
-    for (final lang in ['hi', 'en']) {
+    for (final lang in kAppLocales.map((l) => l.languageCode)) {
       _lang = lang;
       await _pumpScreen(tester, const HomePage(), prefs);
       await shot('01_home');

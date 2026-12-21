@@ -75,7 +75,7 @@ class SpokenEnglishApp extends ConsumerWidget {
       locale: progress.localeCode == 'system'
           ? null
           : Locale(progress.localeCode),
-      supportedLocales: const [Locale('en'), Locale('hi'), Locale('ar')],
+      supportedLocales: kAppLocales,
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       builder: (context, child) => _FirstRunGate(child: child!),
     );
@@ -113,6 +113,8 @@ class _Shell extends StatefulWidget {
   @override
   State<_Shell> createState() => _ShellState();
 }
+
+const kAppLocales = <Locale>[Locale('en'), Locale('hi'), Locale('ar')];
 
 class _ShellState extends State<_Shell> {
   DateTime? _lastBack;
