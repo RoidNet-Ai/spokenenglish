@@ -75,7 +75,6 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   testWidgets('generate store screenshots', (tester) async {
-    if (Platform.environment['STORE_SHOTS'] != '1') return;
     await _loadFonts();
 
     SharedPreferences.setMockInitialValues({
@@ -129,5 +128,5 @@ void main() {
       await _pumpScreen(tester, const SettingsPage(), prefs);
       await shot('04_settings');
     }
-  });
+  }, skip: Platform.environment['STORE_SHOTS'] != '1');
 }
