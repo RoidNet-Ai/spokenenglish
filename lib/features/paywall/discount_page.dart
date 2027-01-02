@@ -38,8 +38,9 @@ class _DiscountPageState extends ConsumerState<DiscountPage> {
         actions: [
           TextButton(
             onPressed: () async {
+              final router = GoRouter.of(context);
               await ref.read(progressProvider.notifier).markDiscountOffered();
-              if (mounted) context.go('/learn');
+              router.go('/learn');
             },
             child: Text(context.tr('discountClose')),
           ),

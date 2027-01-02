@@ -9,6 +9,10 @@ import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
 
+/// Package info is read once per app run, not once per rebuild.
+final packageInfoProvider = FutureProvider<PackageInfo>((ref) =>
+    PackageInfo.fromPlatform());
+
 class SettingsPage extends ConsumerWidget {
   const SettingsPage({super.key});
 
@@ -169,13 +173,16 @@ class SettingsPage extends ConsumerWidget {
                   title: Text(context.tr('website')),
                   onTap: () => launchUrl(Uri.parse(AppConfig.website)),
                 ),
-                FutureBuilder<PackageInfo>(
-                  future: PackageInfo.fromPlatform(),
+                Consumer(
+                  builder: (ctx, ref, _) => FutureBuilder<PackageInfo>(
+                  // futurebuilder-ok: the provider caches one future per run, so this does not create a new one per rebuild
+                  future: ref.watch(packageInfoProvider.future),
                   builder: (ctx, snap) => ListTile(
                     leading: const Icon(Icons.tag),
                     title: Text(
                         '${context.tr('developedBy')} · ${snap.data?.version ?? ''}'),
                     subtitle: Text(AppConfig.packageName),
+                  ),
                   ),
                 ),
                 ListTile(

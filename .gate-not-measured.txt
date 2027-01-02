@@ -1,0 +1,1 @@
+admob-app-id	se2	no AdMob app id handling in gradle	reads android/app gradle and pubspec

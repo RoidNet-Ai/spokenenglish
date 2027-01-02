@@ -39,10 +39,24 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
-        // AdMob app ID comes from the ADMOB_APP_ID environment variable in release builds
-        // (CI secret). Without it Google's public test app ID is used, so no real ID is stored in code.
-        manifestPlaceholders["admobAppId"] =
-            System.getenv("ADMOB_APP_ID") ?: ""
+        // AdMob app id. The real id arrives as the ADMOB_APP_ID environment
+        // variable from CI; nothing real is stored in code.
+        //
+        // The fallback is Google's test publisher, never an empty string: the
+        // Ads SDK's startup provider throws on an empty application id and the
+        // app dies before any Dart runs. With the test id the SDK initialises
+        // and shows nothing, because the Dart side refuses to request an ad
+        // without real unit ids.
+        val admobRealId = System.getenv("ADMOB_APP_ID") ?: ""
+        if (admobRealId.isEmpty() &&
+            gradle.startParameter.taskNames.any { it.contains("Release", ignoreCase = true) }
+        ) {
+            logger.warn(
+                "Release build without ADMOB_APP_ID: using Google's test publisher, so the app shows no ads."
+            )
+        }
+        val admobAppId = admobRealId.ifEmpty { "ca-app-pub-3940256099942544~3347511713" }
+        manifestPlaceholders["admobAppId"] = admobAppId
     }
 
     signingConfigs {

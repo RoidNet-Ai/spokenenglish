@@ -14,8 +14,24 @@ Numbers are Latin 0-9 everywhere, in both languages.
 """
 import json
 import os
+import re
 
 SECTIONS = []
+
+# An English sentence inside an Arabic paragraph drags its own question mark or
+# full stop into the Arabic direction run, where it renders at the wrong end of
+# the line. Wrapping the English run in LRI (U+2066) ... PDI (U+2069) isolates
+# it, so the mark stays with the sentence it belongs to.
+_LTR_RUN = re.compile(r"[A-Za-z][\x20-\x7E]*")
+
+
+def iso(text):
+    def repl(m):
+        run = m.group(0).rstrip()
+        tail = m.group(0)[len(run):]
+        return "\u2066" + run + "\u2069" + tail
+
+    return _LTR_RUN.sub(repl, text)
 
 
 def section(sid, title_en, title_ar, desc_ar, lessons):
@@ -984,15 +1000,15 @@ def build():
                 "id": l["id"],
                 "title_en": l["title_en"],
                 "title_ar": l["title_ar"],
-                "goal_ar": l["goal_ar"],
-                "tip_ar": l["tip_ar"],
+                "goal_ar": iso(l["goal_ar"]),
+                "tip_ar": iso(l["tip_ar"]),
                 "items": items,
             })
         sections.append({
             "id": s["id"],
             "title_en": s["title_en"],
             "title_ar": s["title_ar"],
-            "desc_ar": s["desc_ar"],
+            "desc_ar": iso(s["desc_ar"]),
             "lessons": lessons,
         })
     total_items = sum(len(l["items"]) for s in sections for l in s["lessons"])

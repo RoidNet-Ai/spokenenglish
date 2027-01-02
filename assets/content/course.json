@@ -85,7 +85,7 @@
      "title_en": "Introducing yourself",
      "title_ar": "التعريف بنفسك",
      "goal_ar": "تستطيع أن تقول اسمك وبلدك وعملك، وتسأل الشخص الآخر عن اسمه.",
-     "tip_ar": "نقول I am ثم الاسم. وللسؤال عن الاسم نقول What is your name? وليس How is your name?",
+     "tip_ar": "نقول ⁦I am⁩ ثم الاسم. وللسؤال عن الاسم نقول ⁦What is your name?⁩ وليس ⁦How is your name?⁩",
      "items": [
       {
        "id": "greetings-2-d1",
@@ -158,7 +158,7 @@
      "title_en": "Asking about someone",
      "title_ar": "السؤال عن الحال",
      "goal_ar": "تستطيع أن تسأل عن شخص وتفهم الجواب القصير وتكمل الحديث.",
-     "tip_ar": "بعد How are you? يأتي جواب قصير: I'm good أو I'm tired. لا نعيد السؤال بنفس الكلمات دائمًا.",
+     "tip_ar": "بعد ⁦How are you?⁩ يأتي جواب قصير: ⁦I'm good⁩ أو ⁦I'm tired.⁩ لا نعيد السؤال بنفس الكلمات دائمًا.",
      "items": [
       {
        "id": "greetings-3-d1",
@@ -231,7 +231,7 @@
      "title_en": "Saying goodbye",
      "title_ar": "الوداع",
      "goal_ar": "تستطيع أن تنهي حديثًا بلطف وتتفق على لقاء آخر.",
-     "tip_ar": "See you later تعني إلى لقاء قريب، ولا تحتاج وقتًا محددًا. أما See you tomorrow فتحتاج يومًا معروفًا.",
+     "tip_ar": "⁦See you later⁩ تعني إلى لقاء قريب، ولا تحتاج وقتًا محددًا. أما ⁦See you tomorrow⁩ فتحتاج يومًا معروفًا.",
      "items": [
       {
        "id": "greetings-4-d1",
@@ -312,7 +312,7 @@
      "title_en": "Where is the place?",
      "title_ar": "أين المكان؟",
      "goal_ar": "تستطيع أن تسأل عن أي مكان قريب بأدب وتفهم أول جواب.",
-     "tip_ar": "نبدأ السؤال بـ Excuse me لتجذب الانتباه، ثم Where is...? ونضع اسم المكان بعدها.",
+     "tip_ar": "نبدأ السؤال بـ ⁦Excuse me⁩ لتجذب الانتباه، ثم ⁦Where is...?⁩ ونضع اسم المكان بعدها.",
      "items": [
       {
        "id": "directions-1-d1",
@@ -385,7 +385,7 @@
      "title_en": "Understanding the answer",
      "title_ar": "فهم الجواب",
      "goal_ar": "تستطيع أن تفهم كلمات الاتجاه الأساسية وتطلب إعادة أو توضيحًا.",
-     "tip_ar": "أهم أربع كلمات: left يسار، right يمين، straight مستقيم، behind خلف. اطلب الإعادة بـ Could you repeat that?",
+     "tip_ar": "أهم أربع كلمات: ⁦left⁩ يسار، ⁦right⁩ يمين، ⁦straight⁩ مستقيم، ⁦behind⁩ خلف. اطلب الإعادة بـ ⁦Could you repeat that?⁩",
      "items": [
       {
        "id": "directions-2-d1",
@@ -458,7 +458,7 @@
      "title_en": "Public transport",
      "title_ar": "المواصلات العامة",
      "goal_ar": "تستطيع أن تسأل عن خط الباص أو المترو وتشتري تذكرة.",
-     "tip_ar": "نستخدم Which line للخط، وHow much للتذكرة، وWhere do I change للتبديل بين خطين.",
+     "tip_ar": "نستخدم ⁦Which line⁩ للخط، و⁦How much⁩ للتذكرة، و⁦Where do I change⁩ للتبديل بين خطين.",
      "items": [
       {
        "id": "directions-3-d1",
@@ -531,7 +531,7 @@
      "title_en": "Taxi and ride apps",
      "title_ar": "التاكسي وتطبيقات النقل",
      "goal_ar": "تستطيع أن تطلب سيارة وتحدد الوجهة وتتفق على السعر.",
-     "tip_ar": "قل الوجهة بعد To، مثال: To the airport, please. وللسؤال عن السعر: How much to the airport?",
+     "tip_ar": "قل الوجهة بعد ⁦To⁩، مثال: ⁦To the airport, please.⁩ وللسؤال عن السعر: ⁦How much to the airport?⁩",
      "items": [
       {
        "id": "directions-4-d1",
@@ -612,7 +612,7 @@
      "title_en": "Check-in",
      "title_ar": "تسجيل الوصول",
      "goal_ar": "تستطيع أن تسجل وصولك وتعطي حقيبتك وتختار مقعدك.",
-     "tip_ar": "في مكتب التسجيل يقولون passport جواز السفر وboarding pass بطاقة الصعود. اسمع الكلمتين دائمًا.",
+     "tip_ar": "في مكتب التسجيل يقولون ⁦passport⁩ جواز السفر و⁦boarding pass⁩ بطاقة الصعود. اسمع الكلمتين دائمًا.",
      "items": [
       {
        "id": "airport-1-d1",
@@ -685,7 +685,7 @@
      "title_en": "Security and boarding",
      "title_ar": "التفتيش والصعود",
      "goal_ar": "تستطيع أن تمر من التفتيش وتفهم تعليمات الصعود.",
-     "tip_ar": "في التفتيش يطلبون منك أن تضع الأشياء في الصندوق: put it in the tray. استخدم please دائمًا.",
+     "tip_ar": "في التفتيش يطلبون منك أن تضع الأشياء في الصندوق: ⁦put it in the tray.⁩ استخدم ⁦please⁩ دائمًا.",
      "items": [
       {
        "id": "airport-2-d1",
@@ -758,7 +758,7 @@
      "title_en": "Arrival and passport control",
      "title_ar": "الوصول ومراقبة الجوازات",
      "goal_ar": "تستطيع أن تجيب عن أسئلة ضابط الجوازات بجمل قصيرة واضحة.",
-     "tip_ar": "الأسئلة هنا قصيرة: purpose of your visit سبب الزيارة، how long مدة الإقامة، where are you staying مكان الإقامة. أجب بجملة واحدة.",
+     "tip_ar": "الأسئلة هنا قصيرة: ⁦purpose of your visit⁩ سبب الزيارة، ⁦how long⁩ مدة الإقامة، ⁦where are you staying⁩ مكان الإقامة. أجب بجملة واحدة.",
      "items": [
       {
        "id": "airport-3-d1",
@@ -831,7 +831,7 @@
      "title_en": "Lost luggage",
      "title_ar": "الحقيبة المفقودة",
      "goal_ar": "تستطيع أن تبلّغ عن حقيبة لم تصل وتصفها بدقة.",
-     "tip_ar": "لوصف الحقيبة استخدم كلمات بسيطة: colour، size، wheels. ورقم الرحلة مهم جدًا في الشكوى.",
+     "tip_ar": "لوصف الحقيبة استخدم كلمات بسيطة: ⁦colour⁩، ⁦size⁩، ⁦wheels.⁩ ورقم الرحلة مهم جدًا في الشكوى.",
      "items": [
       {
        "id": "airport-4-d1",
@@ -912,7 +912,7 @@
      "title_en": "Booking a room",
      "title_ar": "حجز غرفة",
      "goal_ar": "تستطيع أن تحجز غرفة وتحدد عدد الليالي ونوع السرير.",
-     "tip_ar": "نقول for two nights لمدة ليلتين. وa double room غرفة بسرير مزدوج، a twin room غرفة بسريرين.",
+     "tip_ar": "نقول ⁦for two nights⁩ لمدة ليلتين. و⁦a double room⁩ غرفة بسرير مزدوج، ⁦a twin room⁩ غرفة بسريرين.",
      "items": [
       {
        "id": "hotel-1-d1",
@@ -985,7 +985,7 @@
      "title_en": "Check-in",
      "title_ar": "تسجيل الوصول",
      "goal_ar": "تستطيع أن تسجل وصولك وتعرف وقت الفطور والواي فاي.",
-     "tip_ar": "عند الوصول قل I have a reservation باسمك. ثم اسأل عن Wi-Fi password وكلمة breakfast time.",
+     "tip_ar": "عند الوصول قل ⁦I have a reservation⁩ باسمك. ثم اسأل عن ⁦Wi-Fi password⁩ وكلمة ⁦breakfast time.⁩",
      "items": [
       {
        "id": "hotel-2-d1",
@@ -1058,7 +1058,7 @@
      "title_en": "Problems in the room",
      "title_ar": "مشاكل في الغرفة",
      "goal_ar": "تستطيع أن تشرح مشكلة في الغرفة وتطلب حلًا واضحًا.",
-     "tip_ar": "اذكر المشكلة ثم اطلب الحل: The air conditioner is not working. Could you send someone?",
+     "tip_ar": "اذكر المشكلة ثم اطلب الحل: ⁦The air conditioner is not working. Could you send someone?⁩",
      "items": [
       {
        "id": "hotel-3-d1",
@@ -1131,7 +1131,7 @@
      "title_en": "Check-out",
      "title_ar": "تسجيل المغادرة",
      "goal_ar": "تستطيع أن تسأل عن الفاتورة وتدفع وتطلب سيارة للمطار.",
-     "tip_ar": "اطلب الفاتورة: Could I have the bill? وتأكد من المبلغ قبل الدفع: Is everything included?",
+     "tip_ar": "اطلب الفاتورة: ⁦Could I have the bill?⁩ وتأكد من المبلغ قبل الدفع: ⁦Is everything included?⁩",
      "items": [
       {
        "id": "hotel-4-d1",
@@ -1212,7 +1212,7 @@
      "title_en": "Ordering food",
      "title_ar": "طلب الطعام",
      "goal_ar": "تستطيع أن تطلب طبقًا وتحدد الكمية وتطلب مشروبًا.",
-     "tip_ar": "نقول I'll have للطلب. وa table for two لطاولة لشخصين. الطلب دائمًا ينتهي بـ please.",
+     "tip_ar": "نقول ⁦I'll have⁩ للطلب. و⁦a table for two⁩ لطاولة لشخصين. الطلب دائمًا ينتهي بـ ⁦please.⁩",
      "items": [
       {
        "id": "restaurant-1-d1",
@@ -1285,7 +1285,7 @@
      "title_en": "Asking about the food",
      "title_ar": "السؤال عن الطعام",
      "goal_ar": "تستطيع أن تسأل عن المكونات والحساسية ودرجة الحرارة.",
-     "tip_ar": "للسؤال عن مكوّن: Does this contain...? وللحساسية: I'm allergic to... وهذه جملة مهمة جدًا.",
+     "tip_ar": "للسؤال عن مكوّن: ⁦Does this contain...?⁩ وللحساسية: ⁦I'm allergic to...⁩ وهذه جملة مهمة جدًا.",
      "items": [
       {
        "id": "restaurant-2-d1",
@@ -1358,7 +1358,7 @@
      "title_en": "At the café",
      "title_ar": "في المقهى",
      "goal_ar": "تستطيع أن تطلب قهوة أو شاي بالحجم والنوع الذي تريده.",
-     "tip_ar": "في المقهى الكلمات المهمة: small، medium، large، and takeaway للطلب الخارجي.",
+     "tip_ar": "في المقهى الكلمات المهمة: ⁦small⁩، ⁦medium⁩، ⁦large⁩، ⁦and takeaway⁩ للطلب الخارجي.",
      "items": [
       {
        "id": "restaurant-3-d1",
@@ -1431,7 +1431,7 @@
      "title_en": "Paying the bill",
      "title_ar": "دفع الفاتورة",
      "goal_ar": "تستطيع أن تطلب الفاتورة وتدفع بالبطاقة أو نقدًا وتترك البقشيش.",
-     "tip_ar": "Could we have the bill, please? هي الجملة المعتادة. وللدفع: Can I pay by card?",
+     "tip_ar": "⁦Could we have the bill, please?⁩ هي الجملة المعتادة. وللدفع: ⁦Can I pay by card?⁩",
      "items": [
       {
        "id": "restaurant-4-d1",
@@ -1512,7 +1512,7 @@
      "title_en": "Asking for a size",
      "title_ar": "السؤال عن المقاس",
      "goal_ar": "تستطيع أن تطلب مقاسًا معينًا أو لونًا آخر.",
-     "tip_ar": "نقول Do you have this in a medium? أي هل لديكم هذا بمقاس وسط؟ لا نقول size medium فقط.",
+     "tip_ar": "نقول ⁦Do you have this in a medium?⁩ أي هل لديكم هذا بمقاس وسط؟ لا نقول ⁦size medium⁩ فقط.",
      "items": [
       {
        "id": "shopping-1-d1",
@@ -1585,7 +1585,7 @@
      "title_en": "Asking the price",
      "title_ar": "السؤال عن السعر",
      "goal_ar": "تستطيع أن تسأل عن السعر والخصم وتفهم المبلغ النهائي.",
-     "tip_ar": "How much is this? للسعر. وIs there a discount? للخصم. لا تنسَ أن تسمع الرقم كاملًا قبل الدفع.",
+     "tip_ar": "⁦How much is this?⁩ للسعر. و⁦Is there a discount?⁩ للخصم. لا تنسَ أن تسمع الرقم كاملًا قبل الدفع.",
      "items": [
       {
        "id": "shopping-2-d1",
@@ -1658,7 +1658,7 @@
      "title_en": "Trying on clothes",
      "title_ar": "تجربة الملابس",
      "goal_ar": "تستطيع أن تسأل عن غرفة القياس وتصف المقاس المناسب.",
-     "tip_ar": "Fitting room غرفة القياس. وtoo tight ضيق جدًا، too loose واسع جدًا. هذه الكلمات تحل معظم الموقف.",
+     "tip_ar": "⁦Fitting room⁩ غرفة القياس. و⁦too tight⁩ ضيق جدًا، ⁦too loose⁩ واسع جدًا. هذه الكلمات تحل معظم الموقف.",
      "items": [
       {
        "id": "shopping-3-d1",
@@ -1731,7 +1731,7 @@
      "title_en": "Returns and exchanges",
      "title_ar": "الاسترجاع والتبديل",
      "goal_ar": "تستطيع أن ترجع منتجًا أو تبدله وتفهم سياسة المتجر.",
-     "tip_ar": "قبل الشراء اسأل: What is the return policy? وبعد الشراء: I'd like to return this.",
+     "tip_ar": "قبل الشراء اسأل: ⁦What is the return policy?⁩ وبعد الشراء: ⁦I'd like to return this.⁩",
      "items": [
       {
        "id": "shopping-4-d1",
@@ -1812,7 +1812,7 @@
      "title_en": "Making an appointment",
      "title_ar": "حجز موعد",
      "goal_ar": "تستطيع أن تحجز موعدًا عند الطبيب وتشرح سبب الزيارة بجملة واحدة.",
-     "tip_ar": "قل I'd like an appointment ثم الوقت المناسب لك. واذكر السبب باختصار: I have a sore throat.",
+     "tip_ar": "قل ⁦I'd like an appointment⁩ ثم الوقت المناسب لك. واذكر السبب باختصار: ⁦I have a sore throat.⁩",
      "items": [
       {
        "id": "doctor-1-d1",
@@ -1885,7 +1885,7 @@
      "title_en": "Describing symptoms",
      "title_ar": "وصف الأعراض",
      "goal_ar": "تستطيع أن تصف ألمك ومدة المرض بدقة قصيرة يفهمها الطبيب.",
-     "tip_ar": "استخدم I have مع العَرَض، وfor مع المدة: I have a headache for three days. والألم نقوله It hurts here.",
+     "tip_ar": "استخدم ⁦I have⁩ مع العَرَض، و⁦for⁩ مع المدة: ⁦I have a headache for three days.⁩ والألم نقوله ⁦It hurts here.⁩",
      "items": [
       {
        "id": "doctor-2-d1",
@@ -1958,7 +1958,7 @@
      "title_en": "At the pharmacy",
      "title_ar": "في الصيدلية",
      "goal_ar": "تستطيع أن تطلب دواءً بوصفة أو بدونها وتسأل عن طريقة الاستخدام.",
-     "tip_ar": "قل I need something for ثم العَرَض، مثل something for a cough. واسأل How many times a day?",
+     "tip_ar": "قل ⁦I need something for⁩ ثم العَرَض، مثل ⁦something for a cough.⁩ واسأل ⁦How many times a day?⁩",
      "items": [
       {
        "id": "doctor-3-d1",
@@ -2031,7 +2031,7 @@
      "title_en": "Emergencies",
      "title_ar": "الحالات الطارئة",
      "goal_ar": "تستطيع أن تطلب المساعدة العاجلة وتشرح الحالة بجملة قصيرة جدًا.",
-     "tip_ar": "في الطوارئ الجملة القصيرة أفضل: Call an ambulance. He is not breathing. لا تشرح كثيرًا.",
+     "tip_ar": "في الطوارئ الجملة القصيرة أفضل: ⁦Call an ambulance. He is not breathing.⁩ لا تشرح كثيرًا.",
      "items": [
       {
        "id": "doctor-4-d1",
@@ -2112,7 +2112,7 @@
      "title_en": "Answering the phone",
      "title_ar": "الرد على المكالمة",
      "goal_ar": "تستطيع أن ترد على مكالمة وتعرف من المتحدث وتطلب شخصًا.",
-     "tip_ar": "في الإنجليزية نقول Hello? أو This is Ahmed speaking. ولطلب شخص: Can I speak to...?",
+     "tip_ar": "في الإنجليزية نقول ⁦Hello?⁩ أو ⁦This is Ahmed speaking.⁩ ولطلب شخص: ⁦Can I speak to...?⁩",
      "items": [
       {
        "id": "phone-1-d1",
@@ -2185,7 +2185,7 @@
      "title_en": "Asking to repeat",
      "title_ar": "طلب الإعادة",
      "goal_ar": "تستطيع أن تطلب الإعادة أو التحدث ببطء دون أن تفقد المكالمة.",
-     "tip_ar": "Could you speak more slowly? أفضل من What? لأنها مهذبة. وCould you spell that? لتهجئة الاسم.",
+     "tip_ar": "⁦Could you speak more slowly?⁩ أفضل من ⁦What?⁩ لأنها مهذبة. و⁦Could you spell that?⁩ لتهجئة الاسم.",
      "items": [
       {
        "id": "phone-2-d1",
@@ -2258,7 +2258,7 @@
      "title_en": "Leaving a message",
      "title_ar": "ترك رسالة",
      "goal_ar": "تستطيع أن تترك رسالة قصيرة واضحة أو تطلب معاودة الاتصال.",
-     "tip_ar": "الرسالة الجيدة ثلاث جمل: من أنت، لماذا اتصلت، ورقمك. Could you ask him to call me back?",
+     "tip_ar": "الرسالة الجيدة ثلاث جمل: من أنت، لماذا اتصلت، ورقمك. ⁦Could you ask him to call me back?⁩",
      "items": [
       {
        "id": "phone-3-d1",
@@ -2331,7 +2331,7 @@
      "title_en": "Wrong numbers and voicemail",
      "title_ar": "الرقم الخطأ والبريد الصوتي",
      "goal_ar": "تستطيع أن تعتذر عن رقم خاطئ وتفهم رسالة البريد الصوتي.",
-     "tip_ar": "إذا أخطأت في الرقم قل I'm sorry, wrong number. وثم Goodbye بلا شرح طويل.",
+     "tip_ar": "إذا أخطأت في الرقم قل ⁦I'm sorry, wrong number.⁩ وثم ⁦Goodbye⁩ بلا شرح طويل.",
      "items": [
       {
        "id": "phone-4-d1",
@@ -2412,7 +2412,7 @@
      "title_en": "Starting a meeting",
      "title_ar": "بداية الاجتماع",
      "goal_ar": "تستطيع أن تفتتح اجتماعًا صغيرًا وتعرض جدول الأعمال.",
-     "tip_ar": "نقول Let's get started لنبدأ. وThe goal today is... الهدف اليوم هو... هكذا يعرف الجميع سبب الاجتماع.",
+     "tip_ar": "نقول ⁦Let's get started⁩ لنبدأ. و⁦The goal today is...⁩ الهدف اليوم هو... هكذا يعرف الجميع سبب الاجتماع.",
      "items": [
       {
        "id": "work-1-d1",
@@ -2485,7 +2485,7 @@
      "title_en": "Opinions and questions",
      "title_ar": "الرأي والأسئلة",
      "goal_ar": "تستطيع أن تبدي رأيك وتختلف بأدب وتسأل سؤالًا واضحًا.",
-     "tip_ar": "للاadhب في الاختلاف: I see your point, but... ثم رأيك. هذا أفضل من No, you are wrong.",
+     "tip_ar": "للا⁦adh⁩ب في الاختلاف: ⁦I see your point, but...⁩ ثم رأيك. هذا أفضل من ⁦No, you are wrong.⁩",
      "items": [
       {
        "id": "work-2-d1",
@@ -2558,7 +2558,7 @@
      "title_en": "Deadlines and follow-up",
      "title_ar": "المواعيد والمتابعة",
      "goal_ar": "تستطيع أن تتفق على موعد نهائي وتتابع مهمة مع زميل.",
-     "tip_ar": "By Friday تعني قبل نهاية الجمعة. وللمتابعة: Could you send me an update? جملة قصيرة ومهنية.",
+     "tip_ar": "⁦By Friday⁩ تعني قبل نهاية الجمعة. وللمتابعة: ⁦Could you send me an update?⁩ جملة قصيرة ومهنية.",
      "items": [
       {
        "id": "work-3-d1",
@@ -2631,7 +2631,7 @@
      "title_en": "Email and chat phrases",
      "title_ar": "عبارات البريد والمحادثة",
      "goal_ar": "تستطيع أن تكتب رسالة عمل قصيرة واضحة ومهذبة.",
-     "tip_ar": "في البريد نبدأ بـ Dear ثم الاسم، وننهي بـ Best regards. والطلب يبدأ بـ Could you.",
+     "tip_ar": "في البريد نبدأ بـ ⁦Dear⁩ ثم الاسم، وننهي بـ ⁦Best regards.⁩ والطلب يبدأ بـ ⁦Could you.⁩",
      "items": [
       {
        "id": "work-4-d1",
@@ -2785,7 +2785,7 @@
      "title_en": "Strengths and experience",
      "title_ar": "نقاط القوة والخبرة",
      "goal_ar": "تستطيع أن تذكر قوة واحدة بمثال حقيقي وتشرح خبرتك.",
-     "tip_ar": "لا تقل I'm good at everything. اختر قوة واحدة واذكر مثالًا: for example, last year I...",
+     "tip_ar": "لا تقل ⁦I'm good at everything.⁩ اختر قوة واحدة واذكر مثالًا: ⁦for example, last year I...⁩",
      "items": [
       {
        "id": "interview-2-d1",
@@ -2858,7 +2858,7 @@
      "title_en": "Salary and availability",
      "title_ar": "الراتب والاستعداد",
      "goal_ar": "تستطيع أن تسأل عن الراتب وتحدد موعد بدايتك بأدب.",
-     "tip_ar": "للسؤال عن الراتب: What is the salary range? ولا تذكر رقمًا أولًا إن أمكن.",
+     "tip_ar": "للسؤال عن الراتب: ⁦What is the salary range?⁩ ولا تذكر رقمًا أولًا إن أمكن.",
      "items": [
       {
        "id": "interview-3-d1",
@@ -2931,7 +2931,7 @@
      "title_en": "Closing the interview",
      "title_ar": "إنهاء المقابلة",
      "goal_ar": "تستطيع أن تنهي المقابلة بسؤال جيد وشكر واضح.",
-     "tip_ar": "اسأل سؤالًا واحدًا عن العمل نفسه: What does a normal day look like? ثم اشكرهم واخرج.",
+     "tip_ar": "اسأل سؤالًا واحدًا عن العمل نفسه: ⁦What does a normal day look like?⁩ ثم اشكرهم واخرج.",
      "items": [
       {
        "id": "interview-4-d1",
@@ -3012,7 +3012,7 @@
      "title_en": "Weather and weekend",
      "title_ar": "الطقس ونهاية الأسبوع",
      "goal_ar": "تستطيع أن تبدأ حديثًا عن الطقس أو نهاية الأسبوع وتستمر ثلاث جمل.",
-     "tip_ar": "ابدأ بجملة عن الطقس ثم اسأل سؤالًا: Nice weather today, isn't it? هذه أسهل طريقة لبدء حديث.",
+     "tip_ar": "ابدأ بجملة عن الطقس ثم اسأل سؤالًا: ⁦Nice weather today, isn't it?⁩ هذه أسهل طريقة لبدء حديث.",
      "items": [
       {
        "id": "smalltalk-1-d1",
@@ -3085,7 +3085,7 @@
      "title_en": "Family and home",
      "title_ar": "العائلة والمنزل",
      "goal_ar": "تستطيع أن تتحدث عن عائلتك ومدينتك بجمل بسيطة.",
-     "tip_ar": "كلمة married متزوج، single أعزب. نقول I live with my family وليس I live with family.",
+     "tip_ar": "كلمة ⁦married⁩ متزوج، ⁦single⁩ أعزب. نقول ⁦I live with my family⁩ وليس ⁦I live with family.⁩",
      "items": [
       {
        "id": "smalltalk-2-d1",
@@ -3158,7 +3158,7 @@
      "title_en": "Food and hobbies",
      "title_ar": "الطعام والهوايات",
      "goal_ar": "تستطيع أن تسأل عن الطعام والهوايات وتجيب عن السؤال نفسه.",
-     "tip_ar": "Do you like...? جوابها Yes, I do أو No, I don't. لا تقل Yes, I like فقط.",
+     "tip_ar": "⁦Do you like...?⁩ جوابها ⁦Yes, I do⁩ أو ⁦No, I don't.⁩ لا تقل ⁦Yes, I like⁩ فقط.",
      "items": [
       {
        "id": "smalltalk-3-d1",
@@ -3231,7 +3231,7 @@
      "title_en": "Thanks and compliments",
      "title_ar": "الشكر والمجاملات",
      "goal_ar": "تستطيع أن تشكر وتجامل بردود مناسبة لا تبدو مبالغًا فيها.",
-     "tip_ar": "إذا قال أحد Thank you، فالجواب You're welcome أو My pleasure. ولا نقول No thank you.",
+     "tip_ar": "إذا قال أحد ⁦Thank you⁩، فالجواب ⁦You're welcome⁩ أو ⁦My pleasure.⁩ ولا نقول ⁦No thank you.⁩",
      "items": [
       {
        "id": "smalltalk-4-d1",
@@ -3312,7 +3312,7 @@
      "title_en": "Asking for help",
      "title_ar": "طلب المساعدة",
      "goal_ar": "تستطيع أن تطلب مساعدة عامة وتوضح مشكلتك بجملة واحدة.",
-     "tip_ar": "قل Excuse me ثم I need help. لا تبدأ بقصة طويلة؛ الجملة القصيرة تُفهم أسرع.",
+     "tip_ar": "قل ⁦Excuse me⁩ ثم ⁦I need help.⁩ لا تبدأ بقصة طويلة؛ الجملة القصيرة تُفهم أسرع.",
      "items": [
       {
        "id": "help-1-d1",
@@ -3385,7 +3385,7 @@
      "title_en": "Police and lost items",
      "title_ar": "الشرطة والأشياء المفقودة",
      "goal_ar": "تستطيع أن تبلغ عن شيء مفقود أو سرقة بترتيب واضح.",
-     "tip_ar": "اذكر ماذا فقدت ومتى وأين: I lost my wallet this morning near the station.",
+     "tip_ar": "اذكر ماذا فقدت ومتى وأين: ⁦I lost my wallet this morning near the station.⁩",
      "items": [
       {
        "id": "help-2-d1",
@@ -3531,7 +3531,7 @@
      "title_en": "Apologising and solving",
      "title_ar": "الاعتذار وحل المشكلة",
      "goal_ar": "تستطيع أن تعتذر وتصلح الموقف وتسأل عن حل بديل.",
-     "tip_ar": "I'm sorry about that ثم الحل: I'll fix it. الاعتذار القصير ثم الفعل أفضل من الشرح الطويل.",
+     "tip_ar": "⁦I'm sorry about that⁩ ثم الحل: ⁦I'll fix it.⁩ الاعتذار القصير ثم الفعل أفضل من الشرح الطويل.",
      "items": [
       {
        "id": "help-4-d1",
