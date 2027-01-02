@@ -68,7 +68,8 @@ jobs:
           if [ -n "${RC_ANDROID_KEY:-}" ]; then DEFINES="$DEFINES --dart-define=RC_ANDROID_KEY=$RC_ANDROID_KEY"; fi
           # Per-ABI, so the file that goes to a phone is the one its CPU needs
           # and is small enough to send over a chat.
-          flutter build apk --release --split-per-abi $DEFINES $ARGS
+          flutter build apk --release --split-per-abi \
+            --obfuscate --split-debug-info=build/symbols $DEFINES $ARGS
           ls -l build/app/outputs/flutter-apk/
           sha256sum build/app/outputs/flutter-apk/*.apk
           cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk \
