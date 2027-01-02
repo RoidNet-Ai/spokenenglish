@@ -21,6 +21,15 @@ android {
         checkReleaseBuilds = false
     }
 
+    // Native libraries compressed inside the APK. Android unpacks them on
+    // install, which is what the Play bundle does too; uncompressed they cost
+    // about 17 MB of the file that goes to a phone.
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+        }
+    }
+
     compileOptions {
         isCoreLibraryDesugaringEnabled = true
         sourceCompatibility = JavaVersion.VERSION_17
