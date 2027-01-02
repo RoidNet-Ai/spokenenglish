@@ -7,9 +7,8 @@ import '../billing/billing.dart';
 import '../config/app_config.dart';
 import 'ad_config.dart';
 
-/// Adaptive banner for the bottom of a screen. Collapses to nothing when ads
-/// are disabled, unsupported (web) or while no ad has loaded, so the layout
-/// never shows an empty box.
+/// Adaptive banner above the bottom bar. It collapses to nothing when ads are
+/// off, unsupported, or still loading, so the layout never shows an empty box.
 class BannerAdBar extends ConsumerStatefulWidget {
   const BannerAdBar({super.key});
 
@@ -25,9 +24,11 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    if (_requested || !AppConfig.adsEnabled || kIsWeb) return;
+    // AppConfig.captureMode keeps a store frame free of any creative; a
+    // capture build never asks the SDK for an ad at all.
+    if (_requested || AppConfig.captureMode) return;
+    if (!AppConfig.adsEnabled || kIsWeb) return;
     _requested = true;
-    // Consent first: wait until the consent flow lets ads start.
     if (AdConfig.adsReady.value) {
       _load();
     } else {
@@ -44,8 +45,7 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
 
   Future<void> _load() async {
     final width = MediaQuery.of(context).size.width.truncate();
-    final size =
-        await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
+    final size = await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
     if (size == null || !mounted) return;
     final ad = BannerAd(
       adUnitId: AdConfig.bannerUnitId,

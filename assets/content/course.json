@@ -1,0 +1,3610 @@
+{
+ "version": 2,
+ "sections": [
+  {
+   "id": "greetings",
+   "title_en": "Greetings & Introductions",
+   "title_ar": "التحيات والتعريف بالنفس",
+   "desc_ar": "أول ما تحتاجه في أي لقاء: تحية واضحة، وتعريف بنفسك، وسؤال عن الحال، ووداع مهذب.",
+   "lessons": [
+    {
+     "id": "greetings-1",
+     "title_en": "Saying hello",
+     "title_ar": "إلقاء التحية",
+     "goal_ar": "تستطيع أن تحيي شخصًا في الصباح أو المساء وتجيب عن التحية.",
+     "tip_ar": "في الإنجليزية التحية سؤال في شكلها، لكنها ليست سؤالًا حقيقيًا. جوابها تحية مثلها.",
+     "items": [
+      {
+       "id": "greetings-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Good morning!",
+       "ar": "صباح الخير!",
+       "pron": "غود مورنِنغ!"
+      },
+      {
+       "id": "greetings-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Good morning! How are you?",
+       "ar": "صباح الخير! كيف حالك؟",
+       "pron": "غود مورنِنغ! هاو آر يو؟"
+      },
+      {
+       "id": "greetings-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'm fine, thank you. And you?",
+       "ar": "أنا بخير، شكرًا. وأنت؟",
+       "pron": "آيم فاين، ثانك يو. آند يو؟"
+      },
+      {
+       "id": "greetings-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I'm fine too, thanks.",
+       "ar": "أنا بخير أيضًا، شكرًا.",
+       "pron": "آيم فاين تو، ثانكس."
+      },
+      {
+       "id": "greetings-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Hello!",
+       "ar": "مرحبًا!",
+       "pron": "هَلو!"
+      },
+      {
+       "id": "greetings-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Hi, nice to see you.",
+       "ar": "أهلًا، سعيد برؤيتك.",
+       "pron": "هاي، نايس تو سي يو."
+      },
+      {
+       "id": "greetings-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Good evening.",
+       "ar": "مساء الخير.",
+       "pron": "غود إيفنِنغ."
+      },
+      {
+       "id": "greetings-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "How is it going?",
+       "ar": "كيف الأمور؟",
+       "pron": "هاو إز إت غوينغ؟"
+      }
+     ]
+    },
+    {
+     "id": "greetings-2",
+     "title_en": "Introducing yourself",
+     "title_ar": "التعريف بنفسك",
+     "goal_ar": "تستطيع أن تقول اسمك وبلدك وعملك، وتسأل الشخص الآخر عن اسمه.",
+     "tip_ar": "نقول I am ثم الاسم. وللسؤال عن الاسم نقول What is your name? وليس How is your name?",
+     "items": [
+      {
+       "id": "greetings-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Hi, I'm Omar. What's your name?",
+       "ar": "أهلًا، أنا عمر. ما اسمك؟",
+       "pron": "هاي، آيم عُمر. واتس يور نيم؟"
+      },
+      {
+       "id": "greetings-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I'm Sara. Nice to meet you.",
+       "ar": "أنا سارة. سعيد بلقائك.",
+       "pron": "آيم سارة. نايس تو ميت يو."
+      },
+      {
+       "id": "greetings-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Nice to meet you too. Where are you from?",
+       "ar": "سعيد بلقائك أيضًا. من أين أنت؟",
+       "pron": "نايس تو ميت يو تو. وير آر يو فروم؟"
+      },
+      {
+       "id": "greetings-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I'm from Jordan, but I live in Istanbul.",
+       "ar": "أنا من الأردن، لكنني أعيش في إسطنبول.",
+       "pron": "آيم فروم جوردان، بت آي ليف إن إسطنبول."
+      },
+      {
+       "id": "greetings-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "My name is Ahmed.",
+       "ar": "اسمي أحمد.",
+       "pron": "ماي نيم إز أحمد."
+      },
+      {
+       "id": "greetings-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I work as an engineer.",
+       "ar": "أعمل مهندسًا.",
+       "pron": "آي وورك آز آن إنجنير."
+      },
+      {
+       "id": "greetings-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm here for work.",
+       "ar": "أنا هنا للعمل.",
+       "pron": "آيم هير فور وورك."
+      },
+      {
+       "id": "greetings-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "This is my colleague, Ali.",
+       "ar": "هذا زميلي علي.",
+       "pron": "ذِس إز ماي كوليغ، علي."
+      }
+     ]
+    },
+    {
+     "id": "greetings-3",
+     "title_en": "Asking about someone",
+     "title_ar": "السؤال عن الحال",
+     "goal_ar": "تستطيع أن تسأل عن شخص وتفهم الجواب القصير وتكمل الحديث.",
+     "tip_ar": "بعد How are you? يأتي جواب قصير: I'm good أو I'm tired. لا نعيد السؤال بنفس الكلمات دائمًا.",
+     "items": [
+      {
+       "id": "greetings-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "How are you today?",
+       "ar": "كيف حالك اليوم؟",
+       "pron": "هاو آر يو توداي؟"
+      },
+      {
+       "id": "greetings-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Not bad, a little tired. And you?",
+       "ar": "لا بأس، متعب قليلًا. وأنت؟",
+       "pron": "نوت باد، آ ليتل تايرد. آند يو؟"
+      },
+      {
+       "id": "greetings-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'm good, thanks. Busy week.",
+       "ar": "أنا بخير، شكرًا. أسبوع مزدحم.",
+       "pron": "آيم غود، ثانكس. بيزي ويك."
+      },
+      {
+       "id": "greetings-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Same here. Take care!",
+       "ar": "وأنا كذلك. اعتنِ بنفسك!",
+       "pron": "سيم هير. تيك كير!"
+      },
+      {
+       "id": "greetings-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "How have you been?",
+       "ar": "كيف كنت خلال هذه الفترة؟",
+       "pron": "هاو هاف يو بين؟"
+      },
+      {
+       "id": "greetings-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm doing well, thank you.",
+       "ar": "أنا بخير، شكرًا لك.",
+       "pron": "آيم دوينغ ويل، ثانك يو."
+      },
+      {
+       "id": "greetings-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Long time no see!",
+       "ar": "لم نتقابل منذ وقت طويل!",
+       "pron": "لونغ تايم نو سي!"
+      },
+      {
+       "id": "greetings-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I hope you are well.",
+       "ar": "أتمنى أن تكون بخير.",
+       "pron": "آي هوب يو آر ويل."
+      }
+     ]
+    },
+    {
+     "id": "greetings-4",
+     "title_en": "Saying goodbye",
+     "title_ar": "الوداع",
+     "goal_ar": "تستطيع أن تنهي حديثًا بلطف وتتفق على لقاء آخر.",
+     "tip_ar": "See you later تعني إلى لقاء قريب، ولا تحتاج وقتًا محددًا. أما See you tomorrow فتحتاج يومًا معروفًا.",
+     "items": [
+      {
+       "id": "greetings-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I have to go now. See you later!",
+       "ar": "عليّ أن أذهب الآن. أراك لاحقًا!",
+       "pron": "آي هاف تو غو ناو. سي يو ليتر!"
+      },
+      {
+       "id": "greetings-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "See you! It was nice talking to you.",
+       "ar": "أراك! كان حديثًا لطيفًا معك.",
+       "pron": "سي يو! إت واز نايس توكينغ تو يو."
+      },
+      {
+       "id": "greetings-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Let's meet next week.",
+       "ar": "لنتقابل الأسبوع القادم.",
+       "pron": "ليتس ميت نيكست ويك."
+      },
+      {
+       "id": "greetings-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Sounds good. Have a nice day!",
+       "ar": "يبدو جيدًا. أتمنى لك يومًا سعيدًا!",
+       "pron": "ساوندز غود. هاف آ نايس داي!"
+      },
+      {
+       "id": "greetings-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Goodbye, take care.",
+       "ar": "وداعًا، اعتنِ بنفسك.",
+       "pron": "غودباي، تيك كير."
+      },
+      {
+       "id": "greetings-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Talk to you soon.",
+       "ar": "سأتحدث معك قريبًا.",
+       "pron": "توك تو يو سون."
+      },
+      {
+       "id": "greetings-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Have a good evening.",
+       "ar": "أتمنى لك مساءً طيبًا.",
+       "pron": "هاف آ غود إيفنِنغ."
+      },
+      {
+       "id": "greetings-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Thanks for your time.",
+       "ar": "شكرًا على وقتك.",
+       "pron": "ثانكس فور يور تايم."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "directions",
+   "title_en": "Asking for Directions",
+   "title_ar": "السؤال عن الاتجاهات",
+   "desc_ar": "كيف تسأل عن مكان، وتفهم الجواب، وتستخدم المواصلات أو التاكسي بثقة.",
+   "lessons": [
+    {
+     "id": "directions-1",
+     "title_en": "Where is the place?",
+     "title_ar": "أين المكان؟",
+     "goal_ar": "تستطيع أن تسأل عن أي مكان قريب بأدب وتفهم أول جواب.",
+     "tip_ar": "نبدأ السؤال بـ Excuse me لتجذب الانتباه، ثم Where is...? ونضع اسم المكان بعدها.",
+     "items": [
+      {
+       "id": "directions-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Excuse me, where is the train station?",
+       "ar": "عفوًا، أين محطة القطار؟",
+       "pron": "إكسكيوز مي، وير إز ذا ترين ستايشن؟"
+      },
+      {
+       "id": "directions-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "It's near the main square.",
+       "ar": "إنها قرب الساحة الرئيسية.",
+       "pron": "إتس نير ذا مين سكوير."
+      },
+      {
+       "id": "directions-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Is it far from here?",
+       "ar": "هل هي بعيدة من هنا؟",
+       "pron": "إز إت فار فروم هير؟"
+      },
+      {
+       "id": "directions-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "No, about five minutes on foot.",
+       "ar": "لا، نحو خمس دقائق سيرًا.",
+       "pron": "نو، أباوت فايف مينتس أون فوت."
+      },
+      {
+       "id": "directions-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Excuse me, can you help me?",
+       "ar": "عفوًا، هل يمكنك مساعدتي؟",
+       "pron": "إكسكيوز مي، كان يو هيلب مي؟"
+      },
+      {
+       "id": "directions-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Where is the nearest pharmacy?",
+       "ar": "أين أقرب صيدلية؟",
+       "pron": "وير إز ذا نيَرست فارماسي؟"
+      },
+      {
+       "id": "directions-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "How do I get to the airport?",
+       "ar": "كيف أصل إلى المطار؟",
+       "pron": "هاو دو آي غيت تو ذي إيربورت؟"
+      },
+      {
+       "id": "directions-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is there a bank around here?",
+       "ar": "هل يوجد مصرف قريب من هنا؟",
+       "pron": "إز ذير آ بانك أراوند هير؟"
+      }
+     ]
+    },
+    {
+     "id": "directions-2",
+     "title_en": "Understanding the answer",
+     "title_ar": "فهم الجواب",
+     "goal_ar": "تستطيع أن تفهم كلمات الاتجاه الأساسية وتطلب إعادة أو توضيحًا.",
+     "tip_ar": "أهم أربع كلمات: left يسار، right يمين، straight مستقيم، behind خلف. اطلب الإعادة بـ Could you repeat that?",
+     "items": [
+      {
+       "id": "directions-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Go straight, then turn right at the light.",
+       "ar": "امشِ مستقيمًا، ثم انعطف يمينًا عند الإشارة.",
+       "pron": "غو ستريت، ذِن تيرن رايت آت ذا لايت."
+      },
+      {
+       "id": "directions-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Sorry, could you repeat that slowly?",
+       "ar": "عذرًا، هل يمكنك إعادة ذلك ببطء؟",
+       "pron": "سوري، كود يو ريبِت ذات سلو لي؟"
+      },
+      {
+       "id": "directions-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Yes. Straight, then right.",
+       "ar": "نعم. مستقيم، ثم يمين.",
+       "pron": "يس. ستريت، ذِن رايت."
+      },
+      {
+       "id": "directions-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Thank you. On the left or the right?",
+       "ar": "شكرًا. على اليسار أم اليمين؟",
+       "pron": "ثانك يو. أون ذا ليفت أور ذا رايت؟"
+      },
+      {
+       "id": "directions-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Turn left at the corner.",
+       "ar": "انعطف يسارًا عند الزاوية.",
+       "pron": "تيرن ليفت آت ذا كورنر."
+      },
+      {
+       "id": "directions-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It's on your right.",
+       "ar": "إنه على يمينك.",
+       "pron": "إتس أون يور رايت."
+      },
+      {
+       "id": "directions-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It's behind the mosque.",
+       "ar": "إنه خلف المسجد.",
+       "pron": "إتس بِهايند ذا موسك."
+      },
+      {
+       "id": "directions-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It's next to the supermarket.",
+       "ar": "إنه بجانب السوق.",
+       "pron": "إتس نيكست تو ذا سوبرماركت."
+      }
+     ]
+    },
+    {
+     "id": "directions-3",
+     "title_en": "Public transport",
+     "title_ar": "المواصلات العامة",
+     "goal_ar": "تستطيع أن تسأل عن خط الباص أو المترو وتشتري تذكرة.",
+     "tip_ar": "نستخدم Which line للخط، وHow much للتذكرة، وWhere do I change للتبديل بين خطين.",
+     "items": [
+      {
+       "id": "directions-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Which bus goes to the city center?",
+       "ar": "أي باص يذهب إلى وسط المدينة؟",
+       "pron": "ويتش باص غوز تو ذا سيتي سنتر؟"
+      },
+      {
+       "id": "directions-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Number 12, from that stop.",
+       "ar": "رقم 12، من تلك المحطة.",
+       "pron": "نمبر تويلف، فروم ذات ستوب."
+      },
+      {
+       "id": "directions-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "How much is a ticket?",
+       "ar": "كم سعر التذكرة؟",
+       "pron": "هاو ماتش إز آ تيكِت؟"
+      },
+      {
+       "id": "directions-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Two dollars. You can pay by card.",
+       "ar": "دولارين. يمكنك الدفع بالبطاقة.",
+       "pron": "تو دولارز. يو كان باي باي كارد."
+      },
+      {
+       "id": "directions-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Where do I change lines?",
+       "ar": "أين أبدّل الخط؟",
+       "pron": "وير دو آي تشينج لاينز؟"
+      },
+      {
+       "id": "directions-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Does this bus stop at the museum?",
+       "ar": "هل يتوقف هذا الباص عند المتحف؟",
+       "pron": "داز ذِس باص ستوب آت ذا ميوزيم؟"
+      },
+      {
+       "id": "directions-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "One ticket, please.",
+       "ar": "تذكرة واحدة، من فضلك.",
+       "pron": "وان تيكِت، بليز."
+      },
+      {
+       "id": "directions-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "What time is the last train?",
+       "ar": "ما وقت آخر قطار؟",
+       "pron": "وات تايم إز ذا لاست ترين؟"
+      }
+     ]
+    },
+    {
+     "id": "directions-4",
+     "title_en": "Taxi and ride apps",
+     "title_ar": "التاكسي وتطبيقات النقل",
+     "goal_ar": "تستطيع أن تطلب سيارة وتحدد الوجهة وتتفق على السعر.",
+     "tip_ar": "قل الوجهة بعد To، مثال: To the airport, please. وللسؤال عن السعر: How much to the airport?",
+     "items": [
+      {
+       "id": "directions-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "To this address, please.",
+       "ar": "إلى هذا العنوان، من فضلك.",
+       "pron": "تو ذِس أدريس، بليز."
+      },
+      {
+       "id": "directions-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Sure. About twenty minutes.",
+       "ar": "بالتأكيد. نحو عشرين دقيقة.",
+       "pron": "شور. أباوت توينتي مينتس."
+      },
+      {
+       "id": "directions-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "How much will it cost?",
+       "ar": "كم ستكلف؟",
+       "pron": "هاو ماتش ويل إت كوست؟"
+      },
+      {
+       "id": "directions-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Around fifteen dollars, with traffic.",
+       "ar": "نحو خمسة عشر دولارًا مع الزحام.",
+       "pron": "أراوند فيفتين دولارز، وِث ترافِك."
+      },
+      {
+       "id": "directions-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Please stop here.",
+       "ar": "توقف هنا من فضلك.",
+       "pron": "بليز ستوب هير."
+      },
+      {
+       "id": "directions-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can you wait for five minutes?",
+       "ar": "هل يمكنك الانتظار خمس دقائق؟",
+       "pron": "كان يو ويت فور فايف مينتس؟"
+      },
+      {
+       "id": "directions-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm in a hurry, please.",
+       "ar": "أنا مستعجل، من فضلك.",
+       "pron": "آيم إن آ هَري، بليز."
+      },
+      {
+       "id": "directions-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Keep the change.",
+       "ar": "احتفظ بالباقي.",
+       "pron": "كيب ذا تشينج."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "airport",
+   "title_en": "Airport & Travel",
+   "title_ar": "المطار والسفر",
+   "desc_ar": "من مكتب التسجيل إلى الوصول: عبارات المطار التي تحتاجها في كل رحلة.",
+   "lessons": [
+    {
+     "id": "airport-1",
+     "title_en": "Check-in",
+     "title_ar": "تسجيل الوصول",
+     "goal_ar": "تستطيع أن تسجل وصولك وتعطي حقيبتك وتختار مقعدك.",
+     "tip_ar": "في مكتب التسجيل يقولون passport جواز السفر وboarding pass بطاقة الصعود. اسمع الكلمتين دائمًا.",
+     "items": [
+      {
+       "id": "airport-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Good morning. Passport and ticket, please.",
+       "ar": "صباح الخير. جواز السفر والتذكرة، من فضلك.",
+       "pron": "غود مورنِنغ. باسبورت آند تيكِت، بليز."
+      },
+      {
+       "id": "airport-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Here you are. One bag to check in.",
+       "ar": "تفضل. حقيبة واحدة للتسجيل.",
+       "pron": "هير يو آر. وان باغ تو تشيك إن."
+      },
+      {
+       "id": "airport-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Window or aisle?",
+       "ar": "نافذة أم ممر؟",
+       "pron": "ويندو أور آيل؟"
+      },
+      {
+       "id": "airport-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Aisle, please. What time is boarding?",
+       "ar": "ممر، من فضلك. ما وقت الصعود؟",
+       "pron": "آيل، بليز. وات تايم إز بوردينغ؟"
+      },
+      {
+       "id": "airport-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I would like to check in, please.",
+       "ar": "أريد تسجيل الوصول، من فضلك.",
+       "pron": "آي وود لايك تو تشيك إن، بليز."
+      },
+      {
+       "id": "airport-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I have one carry-on bag.",
+       "ar": "لدي حقيبة يد واحدة.",
+       "pron": "آي هاف وان كاري أون باغ."
+      },
+      {
+       "id": "airport-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I have an extra bag tag?",
+       "ar": "هل يمكنني الحصول على بطاقة حقيبة إضافية؟",
+       "pron": "كان آي هاف آن إكسترا باغ تاغ؟"
+      },
+      {
+       "id": "airport-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Where is the gate?",
+       "ar": "أين البوابة؟",
+       "pron": "وير إز ذا غيت؟"
+      }
+     ]
+    },
+    {
+     "id": "airport-2",
+     "title_en": "Security and boarding",
+     "title_ar": "التفتيش والصعود",
+     "goal_ar": "تستطيع أن تمر من التفتيش وتفهم تعليمات الصعود.",
+     "tip_ar": "في التفتيش يطلبون منك أن تضع الأشياء في الصندوق: put it in the tray. استخدم please دائمًا.",
+     "items": [
+      {
+       "id": "airport-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Please put your laptop in the tray.",
+       "ar": "ضع حاسوبك في الصندوق من فضلك.",
+       "pron": "بليز بوت يور لابتوب إن ذا تري."
+      },
+      {
+       "id": "airport-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Do I need to take off my shoes?",
+       "ar": "هل عليّ خلع حذائي؟",
+       "pron": "دو آي نيد تو تيك أوف ماي شوز؟"
+      },
+      {
+       "id": "airport-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "No, you don't. Boarding starts at nine.",
+       "ar": "لا، ليس عليك. يبدأ الصعود عند التاسعة.",
+       "pron": "نو، يو دونت. بوردينغ ستارتس آت ناين."
+      },
+      {
+       "id": "airport-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Thank you. Which gate is it?",
+       "ar": "شكرًا. أي بوابة هي؟",
+       "pron": "ثانك يو. ويتش غيت إز إت؟"
+      },
+      {
+       "id": "airport-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is this the line for boarding?",
+       "ar": "هل هذا صف الصعود؟",
+       "pron": "إز ذِس ذا لاين فور بوردينغ؟"
+      },
+      {
+       "id": "airport-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Here is my boarding pass.",
+       "ar": "هذه بطاقة صعودي.",
+       "pron": "هير إز ماي بوردينغ باس."
+      },
+      {
+       "id": "airport-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I have a connecting flight.",
+       "ar": "لدي رحلة متابعة.",
+       "pron": "آي هاف آ كونكتينغ فلايت."
+      },
+      {
+       "id": "airport-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Where can I fill my water bottle?",
+       "ar": "أين يمكنني تعبئة قارورة الماء؟",
+       "pron": "وير كان آي فيل ماي ووتر بوتل؟"
+      }
+     ]
+    },
+    {
+     "id": "airport-3",
+     "title_en": "Arrival and passport control",
+     "title_ar": "الوصول ومراقبة الجوازات",
+     "goal_ar": "تستطيع أن تجيب عن أسئلة ضابط الجوازات بجمل قصيرة واضحة.",
+     "tip_ar": "الأسئلة هنا قصيرة: purpose of your visit سبب الزيارة، how long مدة الإقامة، where are you staying مكان الإقامة. أجب بجملة واحدة.",
+     "items": [
+      {
+       "id": "airport-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What is the purpose of your visit?",
+       "ar": "ما سبب زيارتك؟",
+       "pron": "وات إز ذا بيربَس أوف يور فيزِت؟"
+      },
+      {
+       "id": "airport-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I'm here for tourism, for ten days.",
+       "ar": "أنا هنا للسياحة، عشرة أيام.",
+       "pron": "آيم هير فور توريزم، فور تين دايز."
+      },
+      {
+       "id": "airport-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Where are you staying?",
+       "ar": "أين تقيم؟",
+       "pron": "وير آر يو ستايِنغ؟"
+      },
+      {
+       "id": "airport-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "At a hotel in the city center. Here is the booking.",
+       "ar": "في فندق في وسط المدينة. هذا الحجز.",
+       "pron": "آت آ هوتيل إن ذا سيتي سنتر. هير إز ذا بوكينغ."
+      },
+      {
+       "id": "airport-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm travelling alone.",
+       "ar": "أسافر وحدي.",
+       "pron": "آيم ترافلينغ ألون."
+      },
+      {
+       "id": "airport-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm travelling with my family.",
+       "ar": "أسافر مع عائلتي.",
+       "pron": "آيم ترافلينغ وِث ماي فاميلي."
+      },
+      {
+       "id": "airport-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I will stay for one week.",
+       "ar": "سأقيم أسبوعًا واحدًا.",
+       "pron": "آي ويل ستاي فور وان ويك."
+      },
+      {
+       "id": "airport-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "This is my return ticket.",
+       "ar": "هذه تذكرة عودتي.",
+       "pron": "ذِس إز ماي ريتيرن تيكِت."
+      }
+     ]
+    },
+    {
+     "id": "airport-4",
+     "title_en": "Lost luggage",
+     "title_ar": "الحقيبة المفقودة",
+     "goal_ar": "تستطيع أن تبلّغ عن حقيبة لم تصل وتصفها بدقة.",
+     "tip_ar": "لوصف الحقيبة استخدم كلمات بسيطة: colour، size، wheels. ورقم الرحلة مهم جدًا في الشكوى.",
+     "items": [
+      {
+       "id": "airport-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "My bag did not arrive. Where can I report it?",
+       "ar": "لم تصل حقيبتي. أين أبلّغ؟",
+       "pron": "ماي باغ دِد نوت أرايڤ. وير كان آي ريبورت إت؟"
+      },
+      {
+       "id": "airport-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "At the counter over there. Your flight number?",
+       "ar": "عند المكتب هناك. رقم رحلتك؟",
+       "pron": "آت ذا كاونتر أوفر ذير. يور فلايت نمبر؟"
+      },
+      {
+       "id": "airport-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Flight 348 from Cairo. It's a large black bag.",
+       "ar": "الرحلة 348 من القاهرة. إنها حقيبة سوداء كبيرة.",
+       "pron": "فلايت ثري فور إيت فروم كايرو. إتس آ لارج بلاك باغ."
+      },
+      {
+       "id": "airport-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Fill in this form and keep this number.",
+       "ar": "املأ هذا النموذج واحتفظ بهذا الرقم.",
+       "pron": "فيل إن ذِس فورم آند كيب ذِس نمبر."
+      },
+      {
+       "id": "airport-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "My suitcase is missing.",
+       "ar": "حقيبتي مفقودة.",
+       "pron": "ماي سوتكيس إز ميسينغ."
+      },
+      {
+       "id": "airport-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It has a red tag.",
+       "ar": "عليها بطاقة حمراء.",
+       "pron": "إت هاز آ ريد تاغ."
+      },
+      {
+       "id": "airport-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "How long will it take?",
+       "ar": "كم ستستغرق العملية؟",
+       "pron": "هاو لونغ ويل إت تيك؟"
+      },
+      {
+       "id": "airport-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Please call me on this number.",
+       "ar": "اتصل بي على هذا الرقم من فضلك.",
+       "pron": "بليز كول مي أون ذِس نمبر."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "title_en": "Hotel",
+   "title_ar": "الفندق",
+   "desc_ar": "حجز الغرفة وتسجيل الوصول وحل المشاكل والدفع عند المغادرة.",
+   "lessons": [
+    {
+     "id": "hotel-1",
+     "title_en": "Booking a room",
+     "title_ar": "حجز غرفة",
+     "goal_ar": "تستطيع أن تحجز غرفة وتحدد عدد الليالي ونوع السرير.",
+     "tip_ar": "نقول for two nights لمدة ليلتين. وa double room غرفة بسرير مزدوج، a twin room غرفة بسريرين.",
+     "items": [
+      {
+       "id": "hotel-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'd like to book a room for three nights.",
+       "ar": "أريد حجز غرفة لثلاث ليالٍ.",
+       "pron": "آيد لايك تو بوك آ روم فور ثري نايتس."
+      },
+      {
+       "id": "hotel-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "A single or a double?",
+       "ar": "فردية أم مزدوجة؟",
+       "pron": "آ سينغل أور آ دابل؟"
+      },
+      {
+       "id": "hotel-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "A double room, with breakfast.",
+       "ar": "غرفة مزدوجة مع الفطور.",
+       "pron": "آ دابل روم، وِث بريكفاست."
+      },
+      {
+       "id": "hotel-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "That's ninety dollars a night.",
+       "ar": "ذلك تسعون دولارًا لليلة.",
+       "pron": "ذاتس ناينتي دولارز آ نايت."
+      },
+      {
+       "id": "hotel-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Do you have any rooms available?",
+       "ar": "هل لديكم غرف متاحة؟",
+       "pron": "دو يو هاف إني رومز أفيلابل؟"
+      },
+      {
+       "id": "hotel-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is breakfast included?",
+       "ar": "هل الفطور مشمول؟",
+       "pron": "إز بريكفاست إنكلودِد؟"
+      },
+      {
+       "id": "hotel-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I need a quiet room, please.",
+       "ar": "أحتاج غرفة هادئة، من فضلك.",
+       "pron": "آي نيد آ كوايِت روم، بليز."
+      },
+      {
+       "id": "hotel-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I pay at the hotel?",
+       "ar": "هل يمكنني الدفع في الفندق؟",
+       "pron": "كان آي باي آت ذا هوتيل؟"
+      }
+     ]
+    },
+    {
+     "id": "hotel-2",
+     "title_en": "Check-in",
+     "title_ar": "تسجيل الوصول",
+     "goal_ar": "تستطيع أن تسجل وصولك وتعرف وقت الفطور والواي فاي.",
+     "tip_ar": "عند الوصول قل I have a reservation باسمك. ثم اسأل عن Wi-Fi password وكلمة breakfast time.",
+     "items": [
+      {
+       "id": "hotel-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Hello, I have a reservation under Salem.",
+       "ar": "مرحبًا، لدي حجز باسم سالم.",
+       "pron": "هَلو، آي هاف آ ريزيرفيشن أندر سالم."
+      },
+      {
+       "id": "hotel-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes, room 402. Here is your key.",
+       "ar": "نعم، الغرفة 402. هذا مفتاحك.",
+       "pron": "يس، روم فور أو تو. هير إز يور كي."
+      },
+      {
+       "id": "hotel-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What time is breakfast?",
+       "ar": "ما وقت الفطور؟",
+       "pron": "وات تايم إز بريكفاست؟"
+      },
+      {
+       "id": "hotel-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "From 7 to 10 in the morning.",
+       "ar": "من 7 إلى 10 صباحًا.",
+       "pron": "فروم سيفن تو تين إن ذا مورنِنغ."
+      },
+      {
+       "id": "hotel-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'd like to check in, please.",
+       "ar": "أريد تسجيل الوصول، من فضلك.",
+       "pron": "آيد لايك تو تشيك إن، بليز."
+      },
+      {
+       "id": "hotel-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "What is the Wi-Fi password?",
+       "ar": "ما كلمة سر الواي فاي؟",
+       "pron": "وات إز ذا واي فاي باسوورد؟"
+      },
+      {
+       "id": "hotel-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is there a lift?",
+       "ar": "هل يوجد مصعد؟",
+       "pron": "إز ذير آ ليفت؟"
+      },
+      {
+       "id": "hotel-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I leave my bags here?",
+       "ar": "هل يمكنني ترك حقائبي هنا؟",
+       "pron": "كان آي ليف ماي باغز هير؟"
+      }
+     ]
+    },
+    {
+     "id": "hotel-3",
+     "title_en": "Problems in the room",
+     "title_ar": "مشاكل في الغرفة",
+     "goal_ar": "تستطيع أن تشرح مشكلة في الغرفة وتطلب حلًا واضحًا.",
+     "tip_ar": "اذكر المشكلة ثم اطلب الحل: The air conditioner is not working. Could you send someone?",
+     "items": [
+      {
+       "id": "hotel-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "The air conditioner is not working.",
+       "ar": "المكيف لا يعمل.",
+       "pron": "ذا إير كونديشنر إز نوت ووركينغ."
+      },
+      {
+       "id": "hotel-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I'm sorry. I'll send someone now.",
+       "ar": "أنا آسف. سأرسل أحدًا الآن.",
+       "pron": "آيم سوري. آيل سيند ساموان ناو."
+      },
+      {
+       "id": "hotel-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Also, the room is noisy at night.",
+       "ar": "أيضًا، الغرفة مزعجة في الليل.",
+       "pron": "أولسو، ذا روم إز نويزي آت نايت."
+      },
+      {
+       "id": "hotel-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "We can move you to another room.",
+       "ar": "يمكننا نقلّك إلى غرفة أخرى.",
+       "pron": "وي كان موڤ يو تو أنَذر روم."
+      },
+      {
+       "id": "hotel-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "There is no hot water.",
+       "ar": "لا يوجد ماء ساخن.",
+       "pron": "ذير إز نو هوت ووتر."
+      },
+      {
+       "id": "hotel-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "The towel is missing.",
+       "ar": "المنشفة غير موجودة.",
+       "pron": "ذا تاول إز ميسينغ."
+      },
+      {
+       "id": "hotel-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Could you bring an extra pillow?",
+       "ar": "هل يمكنك إحضار وسادة إضافية؟",
+       "pron": "كود يو برينغ آن إكسترا بيلو؟"
+      },
+      {
+       "id": "hotel-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I change rooms, please?",
+       "ar": "هل يمكنني تغيير الغرفة، من فضلك؟",
+       "pron": "كان آي تشينج رومز، بليز؟"
+      }
+     ]
+    },
+    {
+     "id": "hotel-4",
+     "title_en": "Check-out",
+     "title_ar": "تسجيل المغادرة",
+     "goal_ar": "تستطيع أن تسأل عن الفاتورة وتدفع وتطلب سيارة للمطار.",
+     "tip_ar": "اطلب الفاتورة: Could I have the bill? وتأكد من المبلغ قبل الدفع: Is everything included?",
+     "items": [
+      {
+       "id": "hotel-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'd like to check out, please.",
+       "ar": "أريد تسجيل المغادرة، من فضلك.",
+       "pron": "آيد لايك تو تشيك آوت، بليز."
+      },
+      {
+       "id": "hotel-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Of course. Room 402, four nights.",
+       "ar": "بالطبع. الغرفة 402، أربع ليالٍ.",
+       "pron": "أوف كورس. روم فور أو تو، فور نايتس."
+      },
+      {
+       "id": "hotel-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Could I have the bill?",
+       "ar": "هل يمكنني الحصول على الفاتورة؟",
+       "pron": "كود آي هاف ذا بيل؟"
+      },
+      {
+       "id": "hotel-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Here it is. Everything is included.",
+       "ar": "تفضل. كل شيء مشمول.",
+       "pron": "هير إت إز. إفريثينغ إز إنكلودِد."
+      },
+      {
+       "id": "hotel-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm checking out today.",
+       "ar": "أسجل المغادرة اليوم.",
+       "pron": "آيم تشيكينغ آوت توداي."
+      },
+      {
+       "id": "hotel-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can you call a taxi for me?",
+       "ar": "هل يمكنك طلب تاكسي لي؟",
+       "pron": "كان يو كول آ تاكسي فور مي؟"
+      },
+      {
+       "id": "hotel-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Could I have a receipt?",
+       "ar": "هل يمكنني الحصول على إيصال؟",
+       "pron": "كود آي هاف آ ريسيت؟"
+      },
+      {
+       "id": "hotel-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Thank you, everything was great.",
+       "ar": "شكرًا، كان كل شيء رائعًا.",
+       "pron": "ثانك يو، إفريثينغ واز غريت."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "restaurant",
+   "title_en": "Restaurant & Café",
+   "title_ar": "المطعم والمقهى",
+   "desc_ar": "الطلب من القائمة والسؤال عن المكونات والدفع بلا ارتباك.",
+   "lessons": [
+    {
+     "id": "restaurant-1",
+     "title_en": "Ordering food",
+     "title_ar": "طلب الطعام",
+     "goal_ar": "تستطيع أن تطلب طبقًا وتحدد الكمية وتطلب مشروبًا.",
+     "tip_ar": "نقول I'll have للطلب. وa table for two لطاولة لشخصين. الطلب دائمًا ينتهي بـ please.",
+     "items": [
+      {
+       "id": "restaurant-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "A table for two, please.",
+       "ar": "طاولة لشخصين، من فضلك.",
+       "pron": "آ تيبل فور تو، بليز."
+      },
+      {
+       "id": "restaurant-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "This way, please. Are you ready to order?",
+       "ar": "من هنا، من فضلك. هل أنت مستعد للطلب؟",
+       "pron": "ذِس وي، بليز. آر يو ريدي تو أوردر؟"
+      },
+      {
+       "id": "restaurant-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Yes. I'll have the chicken, and water.",
+       "ar": "نعم. سآخذ الدجاج، وماء.",
+       "pron": "يس. آيل هاف ذا تشيكن، آند ووتر."
+      },
+      {
+       "id": "restaurant-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Would you like a starter?",
+       "ar": "هل تريد مقبلات؟",
+       "pron": "وود يو لايك آ ستارتر؟"
+      },
+      {
+       "id": "restaurant-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I see the menu, please?",
+       "ar": "هل يمكنني رؤية القائمة، من فضلك؟",
+       "pron": "كان آي سي ذا مينيو، بليز؟"
+      },
+      {
+       "id": "restaurant-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'll have the same.",
+       "ar": "سآخذ نفس الطلب.",
+       "pron": "آيل هاف ذا سيم."
+      },
+      {
+       "id": "restaurant-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Just water, thank you.",
+       "ar": "ماء فقط، شكرًا.",
+       "pron": "جست ووتر، ثانك يو."
+      },
+      {
+       "id": "restaurant-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "No ice, please.",
+       "ar": "بدون ثلج، من فضلك.",
+       "pron": "نو آيس، بليز."
+      }
+     ]
+    },
+    {
+     "id": "restaurant-2",
+     "title_en": "Asking about the food",
+     "title_ar": "السؤال عن الطعام",
+     "goal_ar": "تستطيع أن تسأل عن المكونات والحساسية ودرجة الحرارة.",
+     "tip_ar": "للسؤال عن مكوّن: Does this contain...? وللحساسية: I'm allergic to... وهذه جملة مهمة جدًا.",
+     "items": [
+      {
+       "id": "restaurant-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Does this dish contain nuts?",
+       "ar": "هل يحتوي هذا الطبق على مكسرات؟",
+       "pron": "داز ذِس دِش كونتاين نوتس؟"
+      },
+      {
+       "id": "restaurant-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes, it has almonds. I can change it.",
+       "ar": "نعم، فيه لوز. يمكنني تغييره.",
+       "pron": "يس، إت هاز ألمندز. آي كان تشينج إت."
+      },
+      {
+       "id": "restaurant-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Please do. I'm allergic to nuts.",
+       "ar": "أرجوك افعل. لدي حساسية من المكسرات.",
+       "pron": "بليز دو. آيم أليرجِك تو نوتس."
+      },
+      {
+       "id": "restaurant-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "No problem. Anything else?",
+       "ar": "لا مشكلة. أي شيء آخر؟",
+       "pron": "نو بروبلم. إني ثينغ إلس؟"
+      },
+      {
+       "id": "restaurant-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is this dish spicy?",
+       "ar": "هل هذا الطبق حار؟",
+       "pron": "إز ذِس دِش سبايسي؟"
+      },
+      {
+       "id": "restaurant-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I don't eat meat.",
+       "ar": "أنا لا آكل اللحم.",
+       "pron": "آي دونت إيت ميت."
+      },
+      {
+       "id": "restaurant-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is there a vegetarian option?",
+       "ar": "هل يوجد خيار نباتي؟",
+       "pron": "إز ذير آ فيجيتيريان أوبشن؟"
+      },
+      {
+       "id": "restaurant-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Well done, please.",
+       "ar": "مطبوخ جيدًا، من فضلك.",
+       "pron": "ويل دون، بليز."
+      }
+     ]
+    },
+    {
+     "id": "restaurant-3",
+     "title_en": "At the café",
+     "title_ar": "في المقهى",
+     "goal_ar": "تستطيع أن تطلب قهوة أو شاي بالحجم والنوع الذي تريده.",
+     "tip_ar": "في المقهى الكلمات المهمة: small، medium، large، and takeaway للطلب الخارجي.",
+     "items": [
+      {
+       "id": "restaurant-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "A medium coffee, please.",
+       "ar": "قهوة وسط، من فضلك.",
+       "pron": "آ ميديوم كوفي، بليز."
+      },
+      {
+       "id": "restaurant-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "With milk or without?",
+       "ar": "مع حليب أم بدونه؟",
+       "pron": "وِث ميلك أور وِثآوت؟"
+      },
+      {
+       "id": "restaurant-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "With milk, and one sugar.",
+       "ar": "مع حليب، وسكر واحد.",
+       "pron": "وِث ميلك، آند وان شوغر."
+      },
+      {
+       "id": "restaurant-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "For here or takeaway?",
+       "ar": "هنا أم للطلب الخارجي؟",
+       "pron": "فور هير أور تيك أواي؟"
+      },
+      {
+       "id": "restaurant-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "An espresso, please.",
+       "ar": "إسبريسو، من فضلك.",
+       "pron": "آن إسبريسو، بليز."
+      },
+      {
+       "id": "restaurant-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "A large water, please.",
+       "ar": "ماء كبير، من فضلك.",
+       "pron": "آ لارج ووتر، بليز."
+      },
+      {
+       "id": "restaurant-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Do you have mint tea?",
+       "ar": "هل لديكم شاي بالنعناع؟",
+       "pron": "دو يو هاف مينت تي؟"
+      },
+      {
+       "id": "restaurant-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I sit outside?",
+       "ar": "هل يمكنني الجلوس في الخارج؟",
+       "pron": "كان آي سِت آوتسايد؟"
+      }
+     ]
+    },
+    {
+     "id": "restaurant-4",
+     "title_en": "Paying the bill",
+     "title_ar": "دفع الفاتورة",
+     "goal_ar": "تستطيع أن تطلب الفاتورة وتدفع بالبطاقة أو نقدًا وتترك البقشيش.",
+     "tip_ar": "Could we have the bill, please? هي الجملة المعتادة. وللدفع: Can I pay by card?",
+     "items": [
+      {
+       "id": "restaurant-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Could we have the bill, please?",
+       "ar": "هل يمكن أن نحصل على الفاتورة، من فضلك؟",
+       "pron": "كود وي هاف ذا بيل، بليز؟"
+      },
+      {
+       "id": "restaurant-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Here you are. Cash or card?",
+       "ar": "تفضل. نقدًا أم بالبطاقة؟",
+       "pron": "هير يو آر. كاش أور كارد؟"
+      },
+      {
+       "id": "restaurant-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Card, please. Is service included?",
+       "ar": "بطاقة، من فضلك. هل الخدمة مشمولة؟",
+       "pron": "كارد، بليز. إز سيرفِس إنكلودِد؟"
+      },
+      {
+       "id": "restaurant-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes, it is.",
+       "ar": "نعم، إنها مشمولة.",
+       "pron": "يس، إت إز."
+      },
+      {
+       "id": "restaurant-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "The bill, please.",
+       "ar": "الفاتورة، من فضلك.",
+       "pron": "ذا بيل، بليز."
+      },
+      {
+       "id": "restaurant-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I pay by card?",
+       "ar": "هل يمكنني الدفع بالبطاقة؟",
+       "pron": "كان آي باي باي كارد؟"
+      },
+      {
+       "id": "restaurant-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Keep the change.",
+       "ar": "احتفظ بالباقي.",
+       "pron": "كيب ذا تشينج."
+      },
+      {
+       "id": "restaurant-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Everything was delicious.",
+       "ar": "كان كل شيء لذيذًا.",
+       "pron": "إفريثينغ واز دِليشَس."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "title_en": "Shopping & Prices",
+   "title_ar": "التسوق والأسعار",
+   "desc_ar": "المقاس والسعر والتجربة والاسترجاع: تسوّق بلا إشارات ولا ترجمة.",
+   "lessons": [
+    {
+     "id": "shopping-1",
+     "title_en": "Asking for a size",
+     "title_ar": "السؤال عن المقاس",
+     "goal_ar": "تستطيع أن تطلب مقاسًا معينًا أو لونًا آخر.",
+     "tip_ar": "نقول Do you have this in a medium? أي هل لديكم هذا بمقاس وسط؟ لا نقول size medium فقط.",
+     "items": [
+      {
+       "id": "shopping-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Do you have this shirt in a large?",
+       "ar": "هل لديكم هذا القميص بمقاس كبير؟",
+       "pron": "دو يو هاف ذِس شيرت إن آ لارج؟"
+      },
+      {
+       "id": "shopping-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Let me check. Yes, here it is.",
+       "ar": "دعني أتحقق. نعم، تفضل.",
+       "pron": "ليت مي تشيك. يس، هير إت إز."
+      },
+      {
+       "id": "shopping-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Do you have it in blue?",
+       "ar": "هل لديكم منه باللون الأزرق؟",
+       "pron": "دو يو هاف إت إن بلو؟"
+      },
+      {
+       "id": "shopping-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Only in black and white.",
+       "ar": "فقط بالأسود والأبيض.",
+       "pron": "أونلي إن بلاك آند وايت."
+      },
+      {
+       "id": "shopping-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "What sizes do you have?",
+       "ar": "ما المقاسات المتوفرة لديكم؟",
+       "pron": "وات سايزز دو يو هاف؟"
+      },
+      {
+       "id": "shopping-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Do you have a smaller size?",
+       "ar": "هل لديكم مقاس أصغر؟",
+       "pron": "دو يو هاف آ سمالر سايز؟"
+      },
+      {
+       "id": "shopping-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm looking for a jacket.",
+       "ar": "أبحث عن جاكيت.",
+       "pron": "آيم لوكينغ فور آ جاكِت."
+      },
+      {
+       "id": "shopping-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I see that one?",
+       "ar": "هل يمكنني رؤية ذلك؟",
+       "pron": "كان آي سي ذات وان؟"
+      }
+     ]
+    },
+    {
+     "id": "shopping-2",
+     "title_en": "Asking the price",
+     "title_ar": "السؤال عن السعر",
+     "goal_ar": "تستطيع أن تسأل عن السعر والخصم وتفهم المبلغ النهائي.",
+     "tip_ar": "How much is this? للسعر. وIs there a discount? للخصم. لا تنسَ أن تسمع الرقم كاملًا قبل الدفع.",
+     "items": [
+      {
+       "id": "shopping-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "How much is this bag?",
+       "ar": "كم سعر هذه الحقيبة؟",
+       "pron": "هاو ماتش إز ذِس باغ؟"
+      },
+      {
+       "id": "shopping-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "It's forty dollars.",
+       "ar": "إنها أربعون دولارًا.",
+       "pron": "إتس فورتي دولارز."
+      },
+      {
+       "id": "shopping-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Is there a discount?",
+       "ar": "هل يوجد خصم؟",
+       "pron": "إز ذير آ دِسكاونت؟"
+      },
+      {
+       "id": "shopping-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes, twenty percent today.",
+       "ar": "نعم، عشرون بالمئة اليوم.",
+       "pron": "يس، توينتي بيرسنت توداي."
+      },
+      {
+       "id": "shopping-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "How much does it cost?",
+       "ar": "كم يكلف؟",
+       "pron": "هاو ماتش داز إت كوست؟"
+      },
+      {
+       "id": "shopping-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "That's too expensive.",
+       "ar": "هذا غالٍ جدًا.",
+       "pron": "ذاتس تو إكسبنسِڤ."
+      },
+      {
+       "id": "shopping-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Do you have a cheaper one?",
+       "ar": "هل لديكم واحد أرخص؟",
+       "pron": "دو يو هاف آ تشيبر وان؟"
+      },
+      {
+       "id": "shopping-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is the price fixed?",
+       "ar": "هل السعر ثابت؟",
+       "pron": "إز ذا برايس فيكست؟"
+      }
+     ]
+    },
+    {
+     "id": "shopping-3",
+     "title_en": "Trying on clothes",
+     "title_ar": "تجربة الملابس",
+     "goal_ar": "تستطيع أن تسأل عن غرفة القياس وتصف المقاس المناسب.",
+     "tip_ar": "Fitting room غرفة القياس. وtoo tight ضيق جدًا، too loose واسع جدًا. هذه الكلمات تحل معظم الموقف.",
+     "items": [
+      {
+       "id": "shopping-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Can I try this on?",
+       "ar": "هل يمكنني تجربة هذا؟",
+       "pron": "كان آي تراي ذِس أون؟"
+      },
+      {
+       "id": "shopping-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Of course. The fitting room is there.",
+       "ar": "بالطبع. غرفة القياس هناك.",
+       "pron": "أوف كورس. ذا فيتينغ روم إز ذير."
+      },
+      {
+       "id": "shopping-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "It's too tight. Do you have a bigger size?",
+       "ar": "إنه ضيق جدًا. هل لديكم مقاس أكبر؟",
+       "pron": "إتس تو تايت. دو يو هاف آ بيغر سايز؟"
+      },
+      {
+       "id": "shopping-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Try this one, it's a medium.",
+       "ar": "جرّب هذا، إنه مقاس وسط.",
+       "pron": "تراي ذِس وان، إتس آ ميديوم."
+      },
+      {
+       "id": "shopping-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Where is the fitting room?",
+       "ar": "أين غرفة القياس؟",
+       "pron": "وير إز ذا فيتينغ روم؟"
+      },
+      {
+       "id": "shopping-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It fits perfectly.",
+       "ar": "إنه يناسب تمامًا.",
+       "pron": "إت فيتس بيرفِكتلي."
+      },
+      {
+       "id": "shopping-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It's too long.",
+       "ar": "إنه طويل جدًا.",
+       "pron": "إتس تو لونغ."
+      },
+      {
+       "id": "shopping-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'll take it.",
+       "ar": "سآخذه.",
+       "pron": "آيل تيك إت."
+      }
+     ]
+    },
+    {
+     "id": "shopping-4",
+     "title_en": "Returns and exchanges",
+     "title_ar": "الاسترجاع والتبديل",
+     "goal_ar": "تستطيع أن ترجع منتجًا أو تبدله وتفهم سياسة المتجر.",
+     "tip_ar": "قبل الشراء اسأل: What is the return policy? وبعد الشراء: I'd like to return this.",
+     "items": [
+      {
+       "id": "shopping-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'd like to return this shirt.",
+       "ar": "أريد إرجاع هذا القميص.",
+       "pron": "آيد لايك تو ريتيرن ذِس شيرت."
+      },
+      {
+       "id": "shopping-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Do you have the receipt?",
+       "ar": "هل لديك الإيصال؟",
+       "pron": "دو يو هاف ذا ريسيت؟"
+      },
+      {
+       "id": "shopping-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Yes, here it is. It's the wrong size.",
+       "ar": "نعم، تفضل. إنه مقاس خاطئ.",
+       "pron": "يس، هير إت إز. إتس ذا رونغ سايز."
+      },
+      {
+       "id": "shopping-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "You can exchange it or get a refund.",
+       "ar": "يمكنك تبديله أو استرداد المبلغ.",
+       "pron": "يو كان إكستشينج إت أور غيت آ ريفاند."
+      },
+      {
+       "id": "shopping-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I exchange this?",
+       "ar": "هل يمكنني تبديل هذا؟",
+       "pron": "كان آي إكستشينج ذِس؟"
+      },
+      {
+       "id": "shopping-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'd like a refund, please.",
+       "ar": "أريد استرداد المبلغ، من فضلك.",
+       "pron": "آيد لايك آ ريفاند، بليز."
+      },
+      {
+       "id": "shopping-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "What is the return policy?",
+       "ar": "ما سياسة الإرجاع؟",
+       "pron": "وات إز ذا ريتيرن بوليسي؟"
+      },
+      {
+       "id": "shopping-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It's broken.",
+       "ar": "إنه مكسور.",
+       "pron": "إتس بروكِن."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "title_en": "Doctor & Pharmacy",
+   "title_ar": "الطبيب والصيدلية",
+   "desc_ar": "حجز موعد ووصف الأعراض وشراء الدواء وطلب المساعدة في حالة طارئة.",
+   "lessons": [
+    {
+     "id": "doctor-1",
+     "title_en": "Making an appointment",
+     "title_ar": "حجز موعد",
+     "goal_ar": "تستطيع أن تحجز موعدًا عند الطبيب وتشرح سبب الزيارة بجملة واحدة.",
+     "tip_ar": "قل I'd like an appointment ثم الوقت المناسب لك. واذكر السبب باختصار: I have a sore throat.",
+     "items": [
+      {
+       "id": "doctor-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'd like an appointment, please.",
+       "ar": "أريد موعدًا، من فضلك.",
+       "pron": "آيد لايك آن أبوينتمنت، بليز."
+      },
+      {
+       "id": "doctor-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "When would you like to come?",
+       "ar": "متى تريد الحضور؟",
+       "pron": "وين وود يو لايك تو كام؟"
+      },
+      {
+       "id": "doctor-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Tomorrow morning, if possible.",
+       "ar": "غدًا صباحًا، إن أمكن.",
+       "pron": "تومورو مورنِنغ، إف بوسبل."
+      },
+      {
+       "id": "doctor-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "We have 10 o'clock free.",
+       "ar": "لدينا الساعة 10 متاحة.",
+       "pron": "وي هاف تين أوكلوك فري."
+      },
+      {
+       "id": "doctor-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I see a doctor today?",
+       "ar": "هل يمكنني رؤية طبيب اليوم؟",
+       "pron": "كان آي سي آ دكتور توداي؟"
+      },
+      {
+       "id": "doctor-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I have a sore throat.",
+       "ar": "أشعر بالتهاب في الحلق.",
+       "pron": "آي هاف آ سور ثروت."
+      },
+      {
+       "id": "doctor-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It's urgent, please.",
+       "ar": "الأمر عاجل، من فضلك.",
+       "pron": "إتس إرجنت، بليز."
+      },
+      {
+       "id": "doctor-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Do you take insurance?",
+       "ar": "هل تقبلون التأمين؟",
+       "pron": "دو يو تيك إنسورنس؟"
+      }
+     ]
+    },
+    {
+     "id": "doctor-2",
+     "title_en": "Describing symptoms",
+     "title_ar": "وصف الأعراض",
+     "goal_ar": "تستطيع أن تصف ألمك ومدة المرض بدقة قصيرة يفهمها الطبيب.",
+     "tip_ar": "استخدم I have مع العَرَض، وfor مع المدة: I have a headache for three days. والألم نقوله It hurts here.",
+     "items": [
+      {
+       "id": "doctor-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What's the problem?",
+       "ar": "ما المشكلة؟",
+       "pron": "واتس ذا بروبلم؟"
+      },
+      {
+       "id": "doctor-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I have a headache and a fever.",
+       "ar": "لدي صداع وحرارة.",
+       "pron": "آي هاف آ هيديك آند آ فيڤر."
+      },
+      {
+       "id": "doctor-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "How long have you had it?",
+       "ar": "منذ متى وأنت هكذا؟",
+       "pron": "هاو لونغ هاف يو هاد إت؟"
+      },
+      {
+       "id": "doctor-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "For three days. It hurts here.",
+       "ar": "منذ ثلاثة أيام. يؤلمني هنا.",
+       "pron": "فور ثري دايز. إت هورتس هير."
+      },
+      {
+       "id": "doctor-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I don't feel well.",
+       "ar": "لا أشعر أنني بحال جيدة.",
+       "pron": "آي دونت فيل ويل."
+      },
+      {
+       "id": "doctor-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I have a stomach ache.",
+       "ar": "أشعر بألم في المعدة.",
+       "pron": "آي هاف آ ستومَك إيك."
+      },
+      {
+       "id": "doctor-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I can't sleep at night.",
+       "ar": "لا أستطيع النوم في الليل.",
+       "pron": "آي كانت سليب آت نايت."
+      },
+      {
+       "id": "doctor-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm allergic to penicillin.",
+       "ar": "لدي حساسية من البنسلين.",
+       "pron": "آيم أليرجِك تو بنيسيلين."
+      }
+     ]
+    },
+    {
+     "id": "doctor-3",
+     "title_en": "At the pharmacy",
+     "title_ar": "في الصيدلية",
+     "goal_ar": "تستطيع أن تطلب دواءً بوصفة أو بدونها وتسأل عن طريقة الاستخدام.",
+     "tip_ar": "قل I need something for ثم العَرَض، مثل something for a cough. واسأل How many times a day?",
+     "items": [
+      {
+       "id": "doctor-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I need something for a cough.",
+       "ar": "أحتاج شيئًا للسعال.",
+       "pron": "آي نيد سامثينغ فور آ كوف."
+      },
+      {
+       "id": "doctor-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Do you have a prescription?",
+       "ar": "هل لديك وصفة طبية؟",
+       "pron": "دو يو هاف آ بريسكريبشن؟"
+      },
+      {
+       "id": "doctor-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "No. Something without a prescription, please.",
+       "ar": "لا. شيء بدون وصفة، من فضلك.",
+       "pron": "نو. سامثينغ وِثآوت آ بريسكريبشن، بليز."
+      },
+      {
+       "id": "doctor-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Take one tablet twice a day after food.",
+       "ar": "خذ قرصًا واحدًا مرتين يوميًا بعد الطعام.",
+       "pron": "تيك وان تابلِت توايس آ داي آفتر فود."
+      },
+      {
+       "id": "doctor-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "How much is this medicine?",
+       "ar": "كم سعر هذا الدواء؟",
+       "pron": "هاو ماتش إز ذِس ميديسِن؟"
+      },
+      {
+       "id": "doctor-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "How many times a day?",
+       "ar": "كم مرة في اليوم؟",
+       "pron": "هاو ميني تايمز آ داي؟"
+      },
+      {
+       "id": "doctor-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is it safe for children?",
+       "ar": "هل هو آمن للأطفال؟",
+       "pron": "إز إت سيف فور تشيلدرن؟"
+      },
+      {
+       "id": "doctor-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Do you have a generic version?",
+       "ar": "هل لديكم نسخة جنيسة؟",
+       "pron": "دو يو هاف آ جينيرِك ڤيرژن؟"
+      }
+     ]
+    },
+    {
+     "id": "doctor-4",
+     "title_en": "Emergencies",
+     "title_ar": "الحالات الطارئة",
+     "goal_ar": "تستطيع أن تطلب المساعدة العاجلة وتشرح الحالة بجملة قصيرة جدًا.",
+     "tip_ar": "في الطوارئ الجملة القصيرة أفضل: Call an ambulance. He is not breathing. لا تشرح كثيرًا.",
+     "items": [
+      {
+       "id": "doctor-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Call an ambulance, please! It's an emergency.",
+       "ar": "اتصل بالإسعاف، من فضلك! إنها حالة طارئة.",
+       "pron": "كول آن أمبيولنس، بليز! إتس آن إميرجنسي."
+      },
+      {
+       "id": "doctor-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "What happened?",
+       "ar": "ماذا حدث؟",
+       "pron": "وات هابد؟"
+      },
+      {
+       "id": "doctor-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "My father fell and he can't stand.",
+       "ar": "وقع أبي ولا يستطيع الوقوف.",
+       "pron": "ماي فاذر فيل آند هي كانت ستاند."
+      },
+      {
+       "id": "doctor-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Stay with him. Help is coming.",
+       "ar": "ابقَ معه. المساعدة قادمة.",
+       "pron": "ستاي وِث هيم. هيلب إز كامينغ."
+      },
+      {
+       "id": "doctor-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I need help now.",
+       "ar": "أحتاج مساعدة الآن.",
+       "pron": "آي نيد هيلب ناو."
+      },
+      {
+       "id": "doctor-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "She is not breathing.",
+       "ar": "إنها لا تتنفس.",
+       "pron": "شي إز نوت بريثينغ."
+      },
+      {
+       "id": "doctor-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Where is the nearest hospital?",
+       "ar": "أين أقرب مستشفى؟",
+       "pron": "وير إز ذا نيَرست هوسبيتل؟"
+      },
+      {
+       "id": "doctor-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "He is bleeding.",
+       "ar": "إنه ينزف.",
+       "pron": "هي إز بليدينغ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "title_en": "Phone Calls",
+   "title_ar": "الهاتف والمكالمات",
+   "desc_ar": "مكالمة واضحة: من أنت، وماذا تريد، وكيف تطلب الإعادة أو تترك رسالة.",
+   "lessons": [
+    {
+     "id": "phone-1",
+     "title_en": "Answering the phone",
+     "title_ar": "الرد على المكالمة",
+     "goal_ar": "تستطيع أن ترد على مكالمة وتعرف من المتحدث وتطلب شخصًا.",
+     "tip_ar": "في الإنجليزية نقول Hello? أو This is Ahmed speaking. ولطلب شخص: Can I speak to...?",
+     "items": [
+      {
+       "id": "phone-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Hello?",
+       "ar": "ألو؟",
+       "pron": "هَلو؟"
+      },
+      {
+       "id": "phone-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Hello, this is Sara from the office. Can I speak to Ahmed?",
+       "ar": "مرحبًا، أنا سارة من المكتب. هل يمكنني التحدث إلى أحمد؟",
+       "pron": "هَلو، ذِس إز سارة فروم ذي أوفِس. كان آي سبيك تو أحمد؟"
+      },
+      {
+       "id": "phone-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "This is Ahmed speaking.",
+       "ar": "أنا أحمد أتحدث.",
+       "pron": "ذِس إز أحمد سبيكينغ."
+      },
+      {
+       "id": "phone-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Good morning. I'm calling about the meeting.",
+       "ar": "صباح الخير. أتصل بخصوص الاجتماع.",
+       "pron": "غود مورنِنغ. آيم كولينغ أباوت ذا ميتينغ."
+      },
+      {
+       "id": "phone-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Who is calling, please?",
+       "ar": "من المتحدث، من فضلك؟",
+       "pron": "هو إز كولينغ، بليز؟"
+      },
+      {
+       "id": "phone-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm calling about my order.",
+       "ar": "أتصل بخصوص طلبي.",
+       "pron": "آيم كولينغ أباوت ماي أوردر."
+      },
+      {
+       "id": "phone-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is this a good time?",
+       "ar": "هل هذا وقت مناسب؟",
+       "pron": "إز ذِس آ غود تايم؟"
+      },
+      {
+       "id": "phone-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Hold on a moment, please.",
+       "ar": "انتظر لحظة، من فضلك.",
+       "pron": "هولد أون آ مومنت، بليز."
+      }
+     ]
+    },
+    {
+     "id": "phone-2",
+     "title_en": "Asking to repeat",
+     "title_ar": "طلب الإعادة",
+     "goal_ar": "تستطيع أن تطلب الإعادة أو التحدث ببطء دون أن تفقد المكالمة.",
+     "tip_ar": "Could you speak more slowly? أفضل من What? لأنها مهذبة. وCould you spell that? لتهجئة الاسم.",
+     "items": [
+      {
+       "id": "phone-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Could you speak more slowly, please?",
+       "ar": "هل يمكنك التحدث ببطء أكثر، من فضلك؟",
+       "pron": "كود يو سبيك مور سلو لي، بليز؟"
+      },
+      {
+       "id": "phone-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Of course. Is this better?",
+       "ar": "بالطبع. هل هذا أفضل؟",
+       "pron": "أوف كورس. إز ذِس بيتر؟"
+      },
+      {
+       "id": "phone-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Yes, thank you. Could you repeat the address?",
+       "ar": "نعم، شكرًا. هل يمكنك إعادة العنوان؟",
+       "pron": "يس، ثانك يو. كود يو ريبِت ذي أدريس؟"
+      },
+      {
+       "id": "phone-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Number 12, Green Street.",
+       "ar": "رقم 12، شارع غرين.",
+       "pron": "نمبر تويلف، غرين ستريت."
+      },
+      {
+       "id": "phone-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Sorry, I didn't catch that.",
+       "ar": "عذرًا، لم أفهم ذلك.",
+       "pron": "سوري، آي دِدنت كاتش ذات."
+      },
+      {
+       "id": "phone-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Could you say that again?",
+       "ar": "هل يمكنك قول ذلك مرة أخرى؟",
+       "pron": "كود يو سي ذات آغين؟"
+      },
+      {
+       "id": "phone-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Could you spell your name?",
+       "ar": "هل يمكنك تهجئة اسمك؟",
+       "pron": "كود يو سبيل يور نيم؟"
+      },
+      {
+       "id": "phone-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "The line is not clear.",
+       "ar": "الخط غير واضح.",
+       "pron": "ذا لاين إز نوت كلير."
+      }
+     ]
+    },
+    {
+     "id": "phone-3",
+     "title_en": "Leaving a message",
+     "title_ar": "ترك رسالة",
+     "goal_ar": "تستطيع أن تترك رسالة قصيرة واضحة أو تطلب معاودة الاتصال.",
+     "tip_ar": "الرسالة الجيدة ثلاث جمل: من أنت، لماذا اتصلت، ورقمك. Could you ask him to call me back?",
+     "items": [
+      {
+       "id": "phone-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "He is not available right now.",
+       "ar": "إنه غير متاح الآن.",
+       "pron": "هي إز نوت أفيلابل رايت ناو."
+      },
+      {
+       "id": "phone-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Could you ask him to call me back?",
+       "ar": "هل يمكنك أن تطلب منه معاودة الاتصال بي؟",
+       "pron": "كود يو آسك هيم تو كول مي باك؟"
+      },
+      {
+       "id": "phone-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Of course. What is your number?",
+       "ar": "بالطبع. ما رقمك؟",
+       "pron": "أوف كورس. وات إز يور نمبر؟"
+      },
+      {
+       "id": "phone-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "It's 0555 123 45 67.",
+       "ar": "إنه 0555 123 45 67.",
+       "pron": "إتس زيرو فايف فايف فايف، وان تو ثري، فور فايف سيكس سيفن."
+      },
+      {
+       "id": "phone-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can I leave a message?",
+       "ar": "هل يمكنني ترك رسالة؟",
+       "pron": "كان آي ليف آ ميسِج؟"
+      },
+      {
+       "id": "phone-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Please tell him I called.",
+       "ar": "أخبره من فضلك أنني اتصلت.",
+       "pron": "بليز تيل هيم آي كولد."
+      },
+      {
+       "id": "phone-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'll call back later.",
+       "ar": "سأعيد الاتصال لاحقًا.",
+       "pron": "آيل كول باك ليتر."
+      },
+      {
+       "id": "phone-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Thank you for your help.",
+       "ar": "شكرًا على مساعدتك.",
+       "pron": "ثانك يو فور يور هيلب."
+      }
+     ]
+    },
+    {
+     "id": "phone-4",
+     "title_en": "Wrong numbers and voicemail",
+     "title_ar": "الرقم الخطأ والبريد الصوتي",
+     "goal_ar": "تستطيع أن تعتذر عن رقم خاطئ وتفهم رسالة البريد الصوتي.",
+     "tip_ar": "إذا أخطأت في الرقم قل I'm sorry, wrong number. وثم Goodbye بلا شرح طويل.",
+     "items": [
+      {
+       "id": "phone-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Hello, is this the dentist's office?",
+       "ar": "مرحبًا، هل هذا مكتب طبيب الأسنان؟",
+       "pron": "هَلو، إز ذِس ذا دينتِستس أوفِس؟"
+      },
+      {
+       "id": "phone-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "No, you have the wrong number.",
+       "ar": "لا، رقمك خطأ.",
+       "pron": "نو، يو هاف ذا رونغ نمبر."
+      },
+      {
+       "id": "phone-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'm sorry. Wrong number.",
+       "ar": "عذرًا. الرقم خطأ.",
+       "pron": "آيم سوري. رونغ نمبر."
+      },
+      {
+       "id": "phone-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "No problem. Goodbye.",
+       "ar": "لا مشكلة. وداعًا.",
+       "pron": "نو بروبلم. غودباي."
+      },
+      {
+       "id": "phone-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Sorry to bother you.",
+       "ar": "آسف على الإزعاج.",
+       "pron": "سوري تو بوذر يو."
+      },
+      {
+       "id": "phone-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I think I dialled the wrong number.",
+       "ar": "أظنني اتصلت بالرقم الخطأ.",
+       "pron": "آي ثينك آي دايَلد ذا رونغ نمبر."
+      },
+      {
+       "id": "phone-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Please leave a message after the tone.",
+       "ar": "اترك رسالة بعد النغمة من فضلك.",
+       "pron": "بليز ليف آ ميسِج آفتر ذا تون."
+      },
+      {
+       "id": "phone-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'll try again later.",
+       "ar": "سأحاول مرة أخرى لاحقًا.",
+       "pron": "آيل تراي آغين ليتر."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title_en": "Work & Meetings",
+   "title_ar": "العمل والاجتماعات",
+   "desc_ar": "لغة المكتب: بداية الاجتماع، إبداء الرأي، المواعيد النهائية، والرسائل القصيرة.",
+   "lessons": [
+    {
+     "id": "work-1",
+     "title_en": "Starting a meeting",
+     "title_ar": "بداية الاجتماع",
+     "goal_ar": "تستطيع أن تفتتح اجتماعًا صغيرًا وتعرض جدول الأعمال.",
+     "tip_ar": "نقول Let's get started لنبدأ. وThe goal today is... الهدف اليوم هو... هكذا يعرف الجميع سبب الاجتماع.",
+     "items": [
+      {
+       "id": "work-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Good morning, everyone. Let's get started.",
+       "ar": "صباح الخير للجميع. لنبدأ.",
+       "pron": "غود مورنِنغ، إفري وان. ليتس غيت ستارتد."
+      },
+      {
+       "id": "work-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Sure. We have thirty minutes.",
+       "ar": "بالتأكيد. لدينا ثلاثون دقيقة.",
+       "pron": "شور. وي هاف ثيرتي مينتس."
+      },
+      {
+       "id": "work-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "The goal today is the new plan.",
+       "ar": "الهدف اليوم هو الخطة الجديدة.",
+       "pron": "ذا غول توداي إز ذا نيو بلان."
+      },
+      {
+       "id": "work-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I have one question before we start.",
+       "ar": "لدي سؤال واحد قبل أن نبدأ.",
+       "pron": "آي هاف وان كويستشن بيفور وي ستارت."
+      },
+      {
+       "id": "work-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can everyone hear me?",
+       "ar": "هل يسمعني الجميع؟",
+       "pron": "كان إفري وان هير مي؟"
+      },
+      {
+       "id": "work-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Let's move to the next point.",
+       "ar": "لننتقل إلى النقطة التالية.",
+       "pron": "ليتس موڤ تو ذا نيكست بوينت."
+      },
+      {
+       "id": "work-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "We are running out of time.",
+       "ar": "وقتنا ينفد.",
+       "pron": "وي آر رانينغ آوت أوف تايم."
+      },
+      {
+       "id": "work-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Let's summarise.",
+       "ar": "لنلخص.",
+       "pron": "ليتس سَمَرايز."
+      }
+     ]
+    },
+    {
+     "id": "work-2",
+     "title_en": "Opinions and questions",
+     "title_ar": "الرأي والأسئلة",
+     "goal_ar": "تستطيع أن تبدي رأيك وتختلف بأدب وتسأل سؤالًا واضحًا.",
+     "tip_ar": "للاadhب في الاختلاف: I see your point, but... ثم رأيك. هذا أفضل من No, you are wrong.",
+     "items": [
+      {
+       "id": "work-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What do you think about this idea?",
+       "ar": "ما رأيك في هذه الفكرة؟",
+       "pron": "وات دو يو ثينك أباوت ذِس آيديا؟"
+      },
+      {
+       "id": "work-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I think it will work, but it needs time.",
+       "ar": "أظن أنها ستنجح، لكنها تحتاج وقتًا.",
+       "pron": "آي ثينك إت ويل وورك، بت إت نيدز تايم."
+      },
+      {
+       "id": "work-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I see your point, but the client wants it this week.",
+       "ar": "أفهم وجهة نظرك، لكن العميل يريدها هذا الأسبوع.",
+       "pron": "آي سي يور بوينت، بت ذا كلاينت وانتس إت ذِس ويك."
+      },
+      {
+       "id": "work-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Then we need two more people.",
+       "ar": "إذن نحتاج شخصين إضافيين.",
+       "pron": "ذِن وي نيد تو مور بيبل."
+      },
+      {
+       "id": "work-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "In my opinion, this is better.",
+       "ar": "في رأيي، هذا أفضل.",
+       "pron": "إن ماي أوبينيون، ذِس إز بيتر."
+      },
+      {
+       "id": "work-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Could you explain that again?",
+       "ar": "هل يمكنك شرح ذلك مرة أخرى؟",
+       "pron": "كود يو إكسبلين ذات آغين؟"
+      },
+      {
+       "id": "work-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I agree with you.",
+       "ar": "أتفق معك.",
+       "pron": "آي آغري وِث يو."
+      },
+      {
+       "id": "work-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm not sure about that.",
+       "ar": "لست متأكدًا من ذلك.",
+       "pron": "آيم نوت شور أباوت ذات."
+      }
+     ]
+    },
+    {
+     "id": "work-3",
+     "title_en": "Deadlines and follow-up",
+     "title_ar": "المواعيد والمتابعة",
+     "goal_ar": "تستطيع أن تتفق على موعد نهائي وتتابع مهمة مع زميل.",
+     "tip_ar": "By Friday تعني قبل نهاية الجمعة. وللمتابعة: Could you send me an update? جملة قصيرة ومهنية.",
+     "items": [
+      {
+       "id": "work-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Can you finish the report by Friday?",
+       "ar": "هل يمكنك إنهاء التقرير قبل الجمعة؟",
+       "pron": "كان يو فينِش ذا ريبورت باي فرايدي؟"
+      },
+      {
+       "id": "work-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes, I'll send a draft on Thursday.",
+       "ar": "نعم، سأرسل مسودة الخميس.",
+       "pron": "يس، آيل سيند آ درافت أون ثيرزداي."
+      },
+      {
+       "id": "work-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Great. Please copy me on the email.",
+       "ar": "رائع. أرسل لي نسخة على البريد من فضلك.",
+       "pron": "غريت. بليز كوبي مي أون ذي إيميل."
+      },
+      {
+       "id": "work-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "No problem. Anything else?",
+       "ar": "لا مشكلة. أي شيء آخر؟",
+       "pron": "نو بروبلم. إني ثينغ إلس؟"
+      },
+      {
+       "id": "work-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It's due tomorrow.",
+       "ar": "موعده غدًا.",
+       "pron": "إتس دو تومورو."
+      },
+      {
+       "id": "work-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm working on it now.",
+       "ar": "أعمل عليه الآن.",
+       "pron": "آيم ووركينغ أون إت ناو."
+      },
+      {
+       "id": "work-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Could you send me an update?",
+       "ar": "هل يمكنك إرسال تحديث لي؟",
+       "pron": "كود يو سيند مي آن أبديت؟"
+      },
+      {
+       "id": "work-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Let's have a quick call.",
+       "ar": "لنجرِ مكالمة سريعة.",
+       "pron": "ليتس هاف آ كويك كول."
+      }
+     ]
+    },
+    {
+     "id": "work-4",
+     "title_en": "Email and chat phrases",
+     "title_ar": "عبارات البريد والمحادثة",
+     "goal_ar": "تستطيع أن تكتب رسالة عمل قصيرة واضحة ومهذبة.",
+     "tip_ar": "في البريد نبدأ بـ Dear ثم الاسم، وننهي بـ Best regards. والطلب يبدأ بـ Could you.",
+     "items": [
+      {
+       "id": "work-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Dear Sara, could you send the file today?",
+       "ar": "عزيزتي سارة، هل يمكنك إرسال الملف اليوم؟",
+       "pron": "دير سارة، كود يو سيند ذا فايل توداي؟"
+      },
+      {
+       "id": "work-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Sure. I'll send it before noon.",
+       "ar": "بالتأكيد. سأرسله قبل الظهر.",
+       "pron": "شور. آيل سيند إت بيفور نون."
+      },
+      {
+       "id": "work-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Thank you. Best regards, Omar.",
+       "ar": "شكرًا. مع أطيب التحيات، عمر.",
+       "pron": "ثانك يو. بيست ريغاردز، عُمر."
+      },
+      {
+       "id": "work-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Got it, thanks.",
+       "ar": "فهمت، شكرًا.",
+       "pron": "غات إت، ثانكس."
+      },
+      {
+       "id": "work-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Please find the file attached.",
+       "ar": "تجد الملف مرفقًا.",
+       "pron": "بليز فايند ذا فايل أتاتشد."
+      },
+      {
+       "id": "work-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Let me know if you need anything.",
+       "ar": "أخبرني إن احتجت أي شيء.",
+       "pron": "ليت مي نو إف يو نيد إني ثينغ."
+      },
+      {
+       "id": "work-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Sorry for the late reply.",
+       "ar": "آسف على الرد المتأخر.",
+       "pron": "سوري فور ذا ليت ريبلاي."
+      },
+      {
+       "id": "work-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Looking forward to your reply.",
+       "ar": "أنتظر ردك.",
+       "pron": "لوكينغ فوروارد تو يور ريبلاي."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interview",
+   "title_en": "Job Interview",
+   "title_ar": "مقابلة العمل",
+   "desc_ar": "من التعريف بنفسك إلى السؤال عن الراتب وإنهاء المقابلة بثقة.",
+   "lessons": [
+    {
+     "id": "interview-1",
+     "title_en": "Tell me about yourself",
+     "title_ar": "حدّثني عن نفسك",
+     "goal_ar": "تستطيع أن تعرّف بنفسك في دقيقة واحدة بترتيب واضح.",
+     "tip_ar": "الترتيب: عملك الحالي، سنوات الخبرة، ثم ما تريده الآن. جملتان أو ثلاث تكفي.",
+     "items": [
+      {
+       "id": "interview-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Tell me about yourself.",
+       "ar": "حدّثني عن نفسك.",
+       "pron": "تيل مي أباوت يورسيلف."
+      },
+      {
+       "id": "interview-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I'm an accountant with five years of experience.",
+       "ar": "أنا محاسب بخمس سنوات خبرة.",
+       "pron": "آيم آن أكاونتن وِث فايف ييرز أوف إكسبيرينس."
+      },
+      {
+       "id": "interview-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What do you do now?",
+       "ar": "ماذا تعمل الآن؟",
+       "pron": "وات دو يو دو ناو؟"
+      },
+      {
+       "id": "interview-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I work in a small company and manage the monthly reports.",
+       "ar": "أعمل في شركة صغيرة وأدير التقارير الشهرية.",
+       "pron": "آي وورك إن آ سمال كومبني آند مانِج ذا مانثلي ريبورتس."
+      },
+      {
+       "id": "interview-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I have five years of experience.",
+       "ar": "لدي خمس سنوات خبرة.",
+       "pron": "آي هاف فايف ييرز أوف إكسبيرينس."
+      },
+      {
+       "id": "interview-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I studied accounting at university.",
+       "ar": "درست المحاسبة في الجامعة.",
+       "pron": "آي ستاديد أكاونتينغ آت يونيڤرسيتي."
+      },
+      {
+       "id": "interview-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm looking for a new challenge.",
+       "ar": "أبحث عن تحدٍ جديد.",
+       "pron": "آيم لوكينغ فور آ نيو تشالنج."
+      },
+      {
+       "id": "interview-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I work well in a team.",
+       "ar": "أعمل جيدًا ضمن فريق.",
+       "pron": "آي وورك ويل إن آ تيم."
+      }
+     ]
+    },
+    {
+     "id": "interview-2",
+     "title_en": "Strengths and experience",
+     "title_ar": "نقاط القوة والخبرة",
+     "goal_ar": "تستطيع أن تذكر قوة واحدة بمثال حقيقي وتشرح خبرتك.",
+     "tip_ar": "لا تقل I'm good at everything. اختر قوة واحدة واذكر مثالًا: for example, last year I...",
+     "items": [
+      {
+       "id": "interview-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What is your strongest skill?",
+       "ar": "ما أقوى مهارة لديك؟",
+       "pron": "وات إز يور سترونغست سكيل؟"
+      },
+      {
+       "id": "interview-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I'm good at solving problems under pressure.",
+       "ar": "أجيد حل المشاكل تحت الضغط.",
+       "pron": "آيم غود آت سولڤينغ بروبلمز أندر بريشَر."
+      },
+      {
+       "id": "interview-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Can you give an example?",
+       "ar": "هل يمكنك إعطاء مثال؟",
+       "pron": "كان يو غيف آن إغزامبل؟"
+      },
+      {
+       "id": "interview-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Last year I fixed a delay that saved the project two weeks.",
+       "ar": "العام الماضي عالجت تأخيرًا وفّر للمشروع أسبوعين.",
+       "pron": "لاست يير آي فيكست آ ديلاي ذات سيفد ذا بروجكت تو ويكس."
+      },
+      {
+       "id": "interview-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I learn quickly.",
+       "ar": "أتعلم بسرعة.",
+       "pron": "آي ليرن كويكلي."
+      },
+      {
+       "id": "interview-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm careful with details.",
+       "ar": "أدقق في التفاصيل.",
+       "pron": "آيم كيرفول وِث ديتيلز."
+      },
+      {
+       "id": "interview-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I can work under pressure.",
+       "ar": "أستطيع العمل تحت الضغط.",
+       "pron": "آي كان وورك أندر بريشَر."
+      },
+      {
+       "id": "interview-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "My weakness is public speaking.",
+       "ar": "نقطة ضعفي هي الحديث أمام الناس.",
+       "pron": "ماي ويكنس إز بابليك سبيكينغ."
+      }
+     ]
+    },
+    {
+     "id": "interview-3",
+     "title_en": "Salary and availability",
+     "title_ar": "الراتب والاستعداد",
+     "goal_ar": "تستطيع أن تسأل عن الراتب وتحدد موعد بدايتك بأدب.",
+     "tip_ar": "للسؤال عن الراتب: What is the salary range? ولا تذكر رقمًا أولًا إن أمكن.",
+     "items": [
+      {
+       "id": "interview-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What are your salary expectations?",
+       "ar": "ما توقعاتك للراتب؟",
+       "pron": "وات آر يور سالري إكسبكتيشنز؟"
+      },
+      {
+       "id": "interview-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I would like to know the range for this role first.",
+       "ar": "أود معرفة النطاق لهذه الوظيفة أولًا.",
+       "pron": "آي وود لايك تو نو ذا رينج فور ذِس رول فيرست."
+      },
+      {
+       "id": "interview-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "The range is 2000 to 2500.",
+       "ar": "النطاق من 2000 إلى 2500.",
+       "pron": "ذا رينج إز تو ثاوزند تو تو ثاوزند فايف هاندرد."
+      },
+      {
+       "id": "interview-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "That works for me. I can start in two weeks.",
+       "ar": "هذا مناسب لي. أستطيع البدء بعد أسبوعين.",
+       "pron": "ذات ووركس فور مي. آي كان ستارت إن تو ويكس."
+      },
+      {
+       "id": "interview-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "What is the salary range?",
+       "ar": "ما نطاق الراتب؟",
+       "pron": "وات إز ذا سالري رينج؟"
+      },
+      {
+       "id": "interview-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I can start immediately.",
+       "ar": "أستطيع البدء فورًا.",
+       "pron": "آي كان ستارت إميديتلي."
+      },
+      {
+       "id": "interview-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I need two weeks' notice.",
+       "ar": "أحتاج إشعار أسبوعين.",
+       "pron": "آي نيد تو ويكس نوتِس."
+      },
+      {
+       "id": "interview-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Is there a training period?",
+       "ar": "هل هناك فترة تدريب؟",
+       "pron": "إز ذير آ ترينينغ بيريَد؟"
+      }
+     ]
+    },
+    {
+     "id": "interview-4",
+     "title_en": "Closing the interview",
+     "title_ar": "إنهاء المقابلة",
+     "goal_ar": "تستطيع أن تنهي المقابلة بسؤال جيد وشكر واضح.",
+     "tip_ar": "اسأل سؤالًا واحدًا عن العمل نفسه: What does a normal day look like? ثم اشكرهم واخرج.",
+     "items": [
+      {
+       "id": "interview-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Do you have any questions for us?",
+       "ar": "هل لديك أسئلة لنا؟",
+       "pron": "دو يو هاف إني كويستشنز فور أس؟"
+      },
+      {
+       "id": "interview-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes. What does a normal day look like?",
+       "ar": "نعم. كيف يبدو يوم عمل عادي؟",
+       "pron": "يس. وات داز آ نورمل داي لوك لايك؟"
+      },
+      {
+       "id": "interview-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Mostly reports and meetings.",
+       "ar": "غالبًا تقارير واجتماعات.",
+       "pron": "موستلي ريبورتس آند ميتينغز."
+      },
+      {
+       "id": "interview-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Thank you for your time. I hope to hear from you soon.",
+       "ar": "شكرًا على وقتك. أتمنى أن أسمع منكم قريبًا.",
+       "pron": "ثانك يو فور يور تايم. آي هوب تو هير فروم يو سون."
+      },
+      {
+       "id": "interview-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "When will I hear back?",
+       "ar": "متى سأعرف النتيجة؟",
+       "pron": "وين ويل آي هير باك؟"
+      },
+      {
+       "id": "interview-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Thank you for the opportunity.",
+       "ar": "شكرًا على الفرصة.",
+       "pron": "ثانك يو فور ذي أوبورتيونيتي."
+      },
+      {
+       "id": "interview-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm very interested in this role.",
+       "ar": "أنا مهتم جدًا بهذه الوظيفة.",
+       "pron": "آيم ڤيري إنترستد إن ذِس رول."
+      },
+      {
+       "id": "interview-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Have a good day.",
+       "ar": "أتمنى لك يومًا طيبًا.",
+       "pron": "هاف آ غود داي."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "smalltalk",
+   "title_en": "Small Talk",
+   "title_ar": "المحادثات القصيرة",
+   "desc_ar": "الحديث الخفيف الذي يبني العلاقات: الطقس، والعائلة، والطعام، والمجاملات.",
+   "lessons": [
+    {
+     "id": "smalltalk-1",
+     "title_en": "Weather and weekend",
+     "title_ar": "الطقس ونهاية الأسبوع",
+     "goal_ar": "تستطيع أن تبدأ حديثًا عن الطقس أو نهاية الأسبوع وتستمر ثلاث جمل.",
+     "tip_ar": "ابدأ بجملة عن الطقس ثم اسأل سؤالًا: Nice weather today, isn't it? هذه أسهل طريقة لبدء حديث.",
+     "items": [
+      {
+       "id": "smalltalk-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Nice weather today, isn't it?",
+       "ar": "الطقس جميل اليوم، أليس كذلك؟",
+       "pron": "نايس ويذر توداي، إزنت إت؟"
+      },
+      {
+       "id": "smalltalk-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes, much better than yesterday.",
+       "ar": "نعم، أفضل بكثير من أمس.",
+       "pron": "يس، ماتش بيتر ذان يسترداي."
+      },
+      {
+       "id": "smalltalk-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Do you have plans for the weekend?",
+       "ar": "هل لديك خطط لنهاية الأسبوع؟",
+       "pron": "دو يو هاف بلانز فور ذا ويكند؟"
+      },
+      {
+       "id": "smalltalk-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I'll visit my family. And you?",
+       "ar": "سأزور عائلتي. وأنت؟",
+       "pron": "آيل ڤيزِت ماي فاميلي. آند يو؟"
+      },
+      {
+       "id": "smalltalk-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It's very hot today.",
+       "ar": "الجو حار جدًا اليوم.",
+       "pron": "إتس ڤيري هوت توداي."
+      },
+      {
+       "id": "smalltalk-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It looks like rain.",
+       "ar": "يبدو أنها ستمطر.",
+       "pron": "إت لوكس لايك رين."
+      },
+      {
+       "id": "smalltalk-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "How was your weekend?",
+       "ar": "كيف كانت نهاية أسبوعك؟",
+       "pron": "هاو واز يور ويكند؟"
+      },
+      {
+       "id": "smalltalk-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Have a good week.",
+       "ar": "أتمنى لك أسبوعًا طيبًا.",
+       "pron": "هاف آ غود ويك."
+      }
+     ]
+    },
+    {
+     "id": "smalltalk-2",
+     "title_en": "Family and home",
+     "title_ar": "العائلة والمنزل",
+     "goal_ar": "تستطيع أن تتحدث عن عائلتك ومدينتك بجمل بسيطة.",
+     "tip_ar": "كلمة married متزوج، single أعزب. نقول I live with my family وليس I live with family.",
+     "items": [
+      {
+       "id": "smalltalk-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Do you live here in Istanbul?",
+       "ar": "هل تعيش هنا في إسطنبول؟",
+       "pron": "دو يو ليف هير إن إسطنبول؟"
+      },
+      {
+       "id": "smalltalk-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes, with my wife and two children.",
+       "ar": "نعم، مع زوجتي وطفلين.",
+       "pron": "يس، وِث ماي وايف آند تو تشيلدرن."
+      },
+      {
+       "id": "smalltalk-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "How old are they?",
+       "ar": "كم أعمارهم؟",
+       "pron": "هاو أولد آر ذي؟"
+      },
+      {
+       "id": "smalltalk-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Six and nine. They go to school here.",
+       "ar": "ستة وتسعة. يذهبون إلى المدرسة هنا.",
+       "pron": "سيكس آند ناين. ذي غو تو سكول هير."
+      },
+      {
+       "id": "smalltalk-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm married.",
+       "ar": "أنا متزوج.",
+       "pron": "آيم ميريد."
+      },
+      {
+       "id": "smalltalk-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I live near the office.",
+       "ar": "أعيش قرب المكتب.",
+       "pron": "آي ليف نير ذي أوفِس."
+      },
+      {
+       "id": "smalltalk-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I have one brother.",
+       "ar": "لدي أخ واحد.",
+       "pron": "آي هاف وان برَذر."
+      },
+      {
+       "id": "smalltalk-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "My family lives in my home country.",
+       "ar": "عائلتي تعيش في بلدي.",
+       "pron": "ماي فاميلي ليفز إن ماي هوم كونتري."
+      }
+     ]
+    },
+    {
+     "id": "smalltalk-3",
+     "title_en": "Food and hobbies",
+     "title_ar": "الطعام والهوايات",
+     "goal_ar": "تستطيع أن تسأل عن الطعام والهوايات وتجيب عن السؤال نفسه.",
+     "tip_ar": "Do you like...? جوابها Yes, I do أو No, I don't. لا تقل Yes, I like فقط.",
+     "items": [
+      {
+       "id": "smalltalk-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Do you like Turkish food?",
+       "ar": "هل تحب الطعام التركي؟",
+       "pron": "دو يو لايك تيركِش فود؟"
+      },
+      {
+       "id": "smalltalk-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Yes, I do. I love the soup.",
+       "ar": "نعم. أحب الشوربة كثيرًا.",
+       "pron": "يس، آي دو. آي لاف ذا سوب."
+      },
+      {
+       "id": "smalltalk-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What do you do in your free time?",
+       "ar": "ماذا تفعل في وقت فراغك؟",
+       "pron": "وات دو يو دو إن يور فري تايم؟"
+      },
+      {
+       "id": "smalltalk-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "I play football and read books.",
+       "ar": "ألعب كرة القدم وأقرأ الكتب.",
+       "pron": "آي بلاي فوتبول آند ريد بوكس."
+      },
+      {
+       "id": "smalltalk-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "What kind of food do you like?",
+       "ar": "أي نوع من الطعام تحب؟",
+       "pron": "وات كايند أوف فود دو يو لايك؟"
+      },
+      {
+       "id": "smalltalk-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I don't drink coffee.",
+       "ar": "أنا لا أشرب القهوة.",
+       "pron": "آي دونت درينك كوفي."
+      },
+      {
+       "id": "smalltalk-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I like walking in the evening.",
+       "ar": "أحب المشي في المساء.",
+       "pron": "آي لايك ووكينغ إن ذي إيفنِنغ."
+      },
+      {
+       "id": "smalltalk-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Do you play any sport?",
+       "ar": "هل تمارس أي رياضة؟",
+       "pron": "دو يو بلاي إني سبورت؟"
+      }
+     ]
+    },
+    {
+     "id": "smalltalk-4",
+     "title_en": "Thanks and compliments",
+     "title_ar": "الشكر والمجاملات",
+     "goal_ar": "تستطيع أن تشكر وتجامل بردود مناسبة لا تبدو مبالغًا فيها.",
+     "tip_ar": "إذا قال أحد Thank you، فالجواب You're welcome أو My pleasure. ولا نقول No thank you.",
+     "items": [
+      {
+       "id": "smalltalk-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Thank you for your help today.",
+       "ar": "شكرًا على مساعدتك اليوم.",
+       "pron": "ثانك يو فور يور هيلب توداي."
+      },
+      {
+       "id": "smalltalk-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "You're welcome. It was my pleasure.",
+       "ar": "على الرحب. كان من دواعي سروري.",
+       "pron": "يور ويلكم. إت واز ماي بليشَر."
+      },
+      {
+       "id": "smalltalk-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Your English is very good.",
+       "ar": "إنجليزيتك جيدة جدًا.",
+       "pron": "يور إنغليش إز ڤيري غود."
+      },
+      {
+       "id": "smalltalk-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Thank you, I'm still learning.",
+       "ar": "شكرًا، ما زلت أتعلم.",
+       "pron": "ثانك يو، آيم ستيل ليرنينغ."
+      },
+      {
+       "id": "smalltalk-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "That's very kind of you.",
+       "ar": "هذا لطف منك.",
+       "pron": "ذاتس ڤيري كايند أوف يو."
+      },
+      {
+       "id": "smalltalk-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I really appreciate it.",
+       "ar": "أقدّر ذلك حقًا.",
+       "pron": "آي ريلي أوبريشيت إت."
+      },
+      {
+       "id": "smalltalk-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "No problem at all.",
+       "ar": "لا مشكلة على الإطلاق.",
+       "pron": "نو بروبلم آت أول."
+      },
+      {
+       "id": "smalltalk-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Well done!",
+       "ar": "أحسنت!",
+       "pron": "ويل دون!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "title_en": "Emergencies & Help",
+   "title_ar": "الطوارئ والمساعدة",
+   "desc_ar": "عندما تحتاج مساعدة عاجلة: عبارات قصيرة وواضحة يعمل بعضها في أي بلد.",
+   "lessons": [
+    {
+     "id": "help-1",
+     "title_en": "Asking for help",
+     "title_ar": "طلب المساعدة",
+     "goal_ar": "تستطيع أن تطلب مساعدة عامة وتوضح مشكلتك بجملة واحدة.",
+     "tip_ar": "قل Excuse me ثم I need help. لا تبدأ بقصة طويلة؛ الجملة القصيرة تُفهم أسرع.",
+     "items": [
+      {
+       "id": "help-1-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "Excuse me, I need help.",
+       "ar": "عفوًا، أحتاج مساعدة.",
+       "pron": "إكسكيوز مي، آي نيد هيلب."
+      },
+      {
+       "id": "help-1-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "What happened?",
+       "ar": "ماذا حدث؟",
+       "pron": "وات هابد؟"
+      },
+      {
+       "id": "help-1-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I lost my phone and I don't know this area.",
+       "ar": "فقدت هاتفي ولا أعرف هذه المنطقة.",
+       "pron": "آي لوست ماي فون آند آي دونت نو ذِس إيريا."
+      },
+      {
+       "id": "help-1-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Don't worry. Let's call your number.",
+       "ar": "لا تقلق. لنتصل برقمك.",
+       "pron": "دونت وري. ليتس كول يور نمبر."
+      },
+      {
+       "id": "help-1-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can you help me, please?",
+       "ar": "هل يمكنك مساعدتي، من فضلك؟",
+       "pron": "كان يو هيلب مي، بليز؟"
+      },
+      {
+       "id": "help-1-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I don't speak English well.",
+       "ar": "لا أتحدث الإنجليزية جيدًا.",
+       "pron": "آي دونت سبيك إنغليش ويل."
+      },
+      {
+       "id": "help-1-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Do you speak Arabic?",
+       "ar": "هل تتحدث العربية؟",
+       "pron": "دو يو سبيك أرابِك؟"
+      },
+      {
+       "id": "help-1-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Please speak slowly.",
+       "ar": "تحدث ببطء من فضلك.",
+       "pron": "بليز سبيك سلو لي."
+      }
+     ]
+    },
+    {
+     "id": "help-2",
+     "title_en": "Police and lost items",
+     "title_ar": "الشرطة والأشياء المفقودة",
+     "goal_ar": "تستطيع أن تبلغ عن شيء مفقود أو سرقة بترتيب واضح.",
+     "tip_ar": "اذكر ماذا فقدت ومتى وأين: I lost my wallet this morning near the station.",
+     "items": [
+      {
+       "id": "help-2-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I need to report a lost wallet.",
+       "ar": "أريد الإبلاغ عن محفظة مفقودة.",
+       "pron": "آي نيد تو ريبورت آ لوست وولت."
+      },
+      {
+       "id": "help-2-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "When and where did you lose it?",
+       "ar": "متى وأين فقدتها؟",
+       "pron": "وين آند وير دِد يو لوز إت؟"
+      },
+      {
+       "id": "help-2-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "This morning, near the station.",
+       "ar": "هذا الصباح، قرب المحطة.",
+       "pron": "ذِس مورنِنغ، نير ذا ستايشن."
+      },
+      {
+       "id": "help-2-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Fill in this form, please.",
+       "ar": "املأ هذا النموذج، من فضلك.",
+       "pron": "فيل إن ذِس فورم، بليز."
+      },
+      {
+       "id": "help-2-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Someone took my bag.",
+       "ar": "أخذ أحدهم حقيبتي.",
+       "pron": "ساموان توك ماي باغ."
+      },
+      {
+       "id": "help-2-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I lost my passport.",
+       "ar": "فقدت جواز سفري.",
+       "pron": "آي لوست ماي باسبورت."
+      },
+      {
+       "id": "help-2-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Where is the police station?",
+       "ar": "أين مركز الشرطة؟",
+       "pron": "وير إز ذا بوليس ستايشن؟"
+      },
+      {
+       "id": "help-2-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I need a police report.",
+       "ar": "أحتاج تقرير شرطة.",
+       "pron": "آي نيد آ بوليس ريبورت."
+      }
+     ]
+    },
+    {
+     "id": "help-3",
+     "title_en": "Emergency calls",
+     "title_ar": "مكالمات الطوارئ",
+     "goal_ar": "تستطيع أن تعطي المعلومات الأساسية في مكالمة طوارئ.",
+     "tip_ar": "الترتيب: المكان، ثم الحالة، ثم اسمك. ابدأ دائمًا بالمكان ليصلوا بسرعة.",
+     "items": [
+      {
+       "id": "help-3-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What is your emergency?",
+       "ar": "ما حالتك الطارئة؟",
+       "pron": "وات إز يور إميرجنسي؟"
+      },
+      {
+       "id": "help-3-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "There is a fire on the second floor.",
+       "ar": "هناك حريق في الطابق الثاني.",
+       "pron": "ذير إز آ فاير أون ذا سيكند فلور."
+      },
+      {
+       "id": "help-3-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "What is the address?",
+       "ar": "ما العنوان؟",
+       "pron": "وات إز ذي أدريس؟"
+      },
+      {
+       "id": "help-3-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Green Street, number 12.",
+       "ar": "شارع غرين، رقم 12.",
+       "pron": "غرين ستريت، نمبر تويلف."
+      },
+      {
+       "id": "help-3-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Please come quickly.",
+       "ar": "أرجوكم تعالوا بسرعة.",
+       "pron": "بليز كام كويكلي."
+      },
+      {
+       "id": "help-3-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Nobody is hurt.",
+       "ar": "لا أحد مصاب.",
+       "pron": "نوبادي إز هورت."
+      },
+      {
+       "id": "help-3-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "One person is injured.",
+       "ar": "شخص واحد مصاب.",
+       "pron": "وان بيرسِن إز إنجرد."
+      },
+      {
+       "id": "help-3-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "My name is Omar.",
+       "ar": "اسمي عمر.",
+       "pron": "ماي نيم إز عُمر."
+      }
+     ]
+    },
+    {
+     "id": "help-4",
+     "title_en": "Apologising and solving",
+     "title_ar": "الاعتذار وحل المشكلة",
+     "goal_ar": "تستطيع أن تعتذر وتصلح الموقف وتسأل عن حل بديل.",
+     "tip_ar": "I'm sorry about that ثم الحل: I'll fix it. الاعتذار القصير ثم الفعل أفضل من الشرح الطويل.",
+     "items": [
+      {
+       "id": "help-4-d1",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'm sorry, I'm late.",
+       "ar": "أعتذر، لقد تأخرت.",
+       "pron": "آيم سوري، آيم ليت."
+      },
+      {
+       "id": "help-4-d2",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "It's fine. The meeting just started.",
+       "ar": "لا بأس. الاجتماع بدأ للتو.",
+       "pron": "إتس فاين. ذا ميتينغ جست ستارتد."
+      },
+      {
+       "id": "help-4-d3",
+       "kind": "dialogue",
+       "spk": "A",
+       "en": "I'm sorry about the mistake in the report.",
+       "ar": "أعتذر عن الخطأ في التقرير.",
+       "pron": "آيم سوري أباوت ذا مِستيك إن ذا ريبورت."
+      },
+      {
+       "id": "help-4-d4",
+       "kind": "dialogue",
+       "spk": "B",
+       "en": "Don't worry. Can you send a new version today?",
+       "ar": "لا تقلق. هل يمكنك إرسال نسخة جديدة اليوم؟",
+       "pron": "دونت وري. كان يو سيند آ نيو ڤيرژن توداي؟"
+      },
+      {
+       "id": "help-4-p1",
+       "kind": "phrase",
+       "spk": "",
+       "en": "I'm sorry for the delay.",
+       "ar": "أعتذر عن التأخير.",
+       "pron": "آيم سوري فور ذا ديلاي."
+      },
+      {
+       "id": "help-4-p2",
+       "kind": "phrase",
+       "spk": "",
+       "en": "It won't happen again.",
+       "ar": "لن يتكرر ذلك.",
+       "pron": "إت وونت هابن آغين."
+      },
+      {
+       "id": "help-4-p3",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Can we find another way?",
+       "ar": "هل يمكننا إيجاد طريقة أخرى؟",
+       "pron": "كان وي فايند أنَذر وي؟"
+      },
+      {
+       "id": "help-4-p4",
+       "kind": "phrase",
+       "spk": "",
+       "en": "Thank you for understanding.",
+       "ar": "شكرًا على تفهمك.",
+       "pron": "ثانك يو فور أندَرستاندينغ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "sections": 12,
+  "lessons": 48,
+  "items": 384
+ }
+}

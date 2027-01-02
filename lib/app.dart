@@ -3,30 +3,35 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'core/ads/ads_service.dart';
+import 'core/ads/banner_ad_bar.dart';
+import 'core/billing/billing.dart';
 import 'core/l10n/strings.dart';
-import 'core/models/lesson.dart';
 import 'core/state/app_state.dart';
 import 'core/theme/app_theme.dart';
-import 'core/billing/billing.dart';
 import 'features/about/disclaimer_page.dart';
 import 'features/home/home_page.dart';
-import 'features/onboarding/onboarding_page.dart';
-import 'features/paywall/paywall_page.dart';
 import 'features/lesson/lesson_page.dart';
-import 'features/saved/saved_page.dart';
+import 'features/onboarding/onboarding_page.dart';
+import 'features/paywall/discount_page.dart';
+import 'features/paywall/paywall_page.dart';
+import 'features/review/review_page.dart';
+import 'features/section/section_page.dart';
 import 'features/settings/settings_page.dart';
 
+const kAppLocales = <Locale>[Locale('en'), Locale('ar')];
+
 final _router = GoRouter(
-  initialLocation: '/home',
+  initialLocation: '/learn',
   routes: [
     StatefulShellRoute.indexedStack(
       builder: (context, state, shell) => _Shell(shell: shell),
       branches: [
         StatefulShellBranch(routes: [
-          GoRoute(path: '/home', builder: (_, _) => const HomePage()),
+          GoRoute(path: '/learn', builder: (_, _) => const HomePage()),
         ]),
         StatefulShellBranch(routes: [
-          GoRoute(path: '/saved', builder: (_, _) => const SavedPage()),
+          GoRoute(path: '/review', builder: (_, _) => const ReviewPage()),
         ]),
         StatefulShellBranch(routes: [
           GoRoute(path: '/settings', builder: (_, _) => const SettingsPage()),
@@ -34,32 +39,64 @@ final _router = GoRouter(
       ],
     ),
     GoRoute(
-      path: '/lesson',
-      builder: (_, state) => LessonPage(lesson: state.extra as Lesson),
+      path: '/section/:id',
+      builder: (_, state) => SectionPage(sectionId: state.pathParameters['id']!),
     ),
     GoRoute(
-      path: '/onboarding',
-      builder: (_, _) => const OnboardingPage(),
+      path: '/lesson/:id',
+      builder: (_, state) => LessonPage(lessonId: state.pathParameters['id']!),
     ),
-    GoRoute(
-      path: '/paywall',
-      builder: (_, state) => PaywallPage(
-          args: state.extra as PaywallArgs? ?? const PaywallArgs()),
-    ),
-    GoRoute(
-      path: '/disclaimer',
-      builder: (_, _) => const DisclaimerPage(),
-    ),
+    GoRoute(path: '/onboarding', builder: (_, _) => const OnboardingPage()),
+    GoRoute(path: '/disclaimer', builder: (_, _) => const DisclaimerPage()),
+    GoRoute(path: '/paywall', builder: (_, _) => const PaywallPage()),
+    GoRoute(path: '/discount', builder: (_, _) => const DiscountPage()),
   ],
 );
 
-class SpokenEnglishApp extends ConsumerWidget {
+class SpokenEnglishApp extends ConsumerStatefulWidget {
   const SpokenEnglishApp({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<SpokenEnglishApp> createState() => _SpokenEnglishAppState();
+}
+
+class _SpokenEnglishAppState extends ConsumerState<SpokenEnglishApp>
+    with WidgetsBindingObserver {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      AdsService.instance.init();
+      AdsService.instance.setPro(ref.read(billingProvider).pro);
+    });
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused) {
+      AdsService.instance.appPaused();
+      return;
+    }
+    if (state == AppLifecycleState.resumed) {
+      final billing = ref.read(billingProvider);
+      final path = _router.routerDelegate.currentConfiguration.uri.path;
+      final onPaywall = path == '/paywall' || path == '/discount';
+      AdsService.instance.appResumed(suppress: billing.pro || onPaywall);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final progress = ref.watch(progressProvider);
-    ref.watch(billingProvider); // starts billing; limits follow it
+    final billing = ref.watch(billingProvider);
+    AdsService.instance.setPro(billing.pro);
     final mode = switch (progress.themeCode) {
       'light' => ThemeMode.light,
       'dark' => ThemeMode.dark,
@@ -82,7 +119,7 @@ class SpokenEnglishApp extends ConsumerWidget {
   }
 }
 
-/// Routes a first-time user through onboarding and the disclaimer once.
+/// Onboarding, then the notice, then the one paywall after setup.
 class _FirstRunGate extends ConsumerWidget {
   const _FirstRunGate({required this.child});
   final Widget child;
@@ -91,15 +128,22 @@ class _FirstRunGate extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      final router = _router;
-      final loc = router.routeInformationProvider.value.uri.path;
-      if (!progress.onboarded && loc != '/onboarding') {
-        router.go('/onboarding');
-      } else if (progress.onboarded &&
-          !progress.disclaimerAccepted &&
-          loc != '/disclaimer' &&
-          loc != '/onboarding') {
-        router.go('/disclaimer');
+      final path = _router.routerDelegate.currentConfiguration.uri.path;
+      if (!progress.onboarded) {
+        if (path != '/onboarding') _router.go('/onboarding');
+        return;
+      }
+      if (!progress.disclaimerAccepted) {
+        if (path != '/disclaimer' && path != '/onboarding') {
+          _router.go('/disclaimer');
+        }
+        return;
+      }
+      if (!progress.firstPaywallShown &&
+          path != '/paywall' &&
+          path != '/discount' &&
+          path != '/disclaimer') {
+        _router.go('/paywall');
       }
     });
     return child;
@@ -114,11 +158,38 @@ class _Shell extends StatefulWidget {
   State<_Shell> createState() => _ShellState();
 }
 
-const kAppLocales = <Locale>[Locale('en'), Locale('hi'), Locale('ar')];
-
 class _ShellState extends State<_Shell> {
   DateTime? _lastBack;
   StatefulNavigationShell get shell => widget.shell;
+
+  /// Back from a tab goes home first; from home the first press warns in both
+  /// languages and the second within two seconds leaves.
+  void _onBack() {
+    if (shell.currentIndex != 0) {
+      shell.goBranch(0);
+      return;
+    }
+    final now = DateTime.now();
+    if (_lastBack != null &&
+        now.difference(_lastBack!) < const Duration(seconds: 2)) {
+      SystemNavigator.pop();
+      return;
+    }
+    _lastBack = now;
+    final arabic = const Locale('ar');
+    final ar = Strings('ar').t('pressBackAgain');
+    final en = Strings('en').t('pressBackAgain');
+    final isArabic = Localizations.localeOf(context).languageCode == 'ar';
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(
+        duration: const Duration(seconds: 2),
+        content: Text(isArabic ? '$ar\n$en' : '$en\n$ar',
+            textDirection:
+                isArabic ? TextDirection.rtl : TextDirection.ltr),
+      ));
+    assert(arabic.languageCode == 'ar');
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -126,40 +197,36 @@ class _ShellState extends State<_Shell> {
       canPop: false,
       onPopInvokedWithResult: (didPop, _) {
         if (didPop) return;
-        if (shell.currentIndex != 0) {
-          shell.goBranch(0);
-          return;
-        }
-        final now = DateTime.now();
-        if (_lastBack != null &&
-            now.difference(_lastBack!) < const Duration(seconds: 2)) {
-          SystemNavigator.pop();
-          return;
-        }
-        _lastBack = now;
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-            duration: const Duration(seconds: 2),
-            content: Text(context.tr('pressBackAgain'))));
+        _onBack();
       },
       child: Scaffold(
         body: shell,
-        bottomNavigationBar: NavigationBar(
-          selectedIndex: shell.currentIndex,
-          onDestinationSelected: (i) =>
-              shell.goBranch(i, initialLocation: i == shell.currentIndex),
-          destinations: [
-            NavigationDestination(
-                icon: const Icon(Icons.auto_stories_outlined),
-                selectedIcon: const Icon(Icons.auto_stories),
-                label: context.tr('tabHome')),
-            NavigationDestination(
-                icon: const Icon(Icons.bookmark_outline),
-                selectedIcon: const Icon(Icons.bookmark),
-                label: context.tr('tabSaved')),
-            NavigationDestination(
-                icon: const Icon(Icons.settings_outlined),
-                selectedIcon: const Icon(Icons.settings),
-                label: context.tr('tabSettings')),
+        bottomNavigationBar: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const BannerAdBar(),
+            NavigationBar(
+              selectedIndex: shell.currentIndex,
+              onDestinationSelected: (i) =>
+                  shell.goBranch(i, initialLocation: i == shell.currentIndex),
+              destinations: [
+                NavigationDestination(
+                  icon: const Icon(Icons.forum_outlined),
+                  selectedIcon: const Icon(Icons.forum),
+                  label: context.tr('tabLearn'),
+                ),
+                NavigationDestination(
+                  icon: const Icon(Icons.repeat_outlined),
+                  selectedIcon: const Icon(Icons.repeat),
+                  label: context.tr('tabReview'),
+                ),
+                NavigationDestination(
+                  icon: const Icon(Icons.settings_outlined),
+                  selectedIcon: const Icon(Icons.settings),
+                  label: context.tr('tabSettings'),
+                ),
+              ],
+            ),
           ],
         ),
       ),

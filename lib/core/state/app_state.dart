@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'srs.dart';
+
 final prefsProvider = Provider<SharedPreferences>(
     (_) => throw UnimplementedError('override in main()'));
 
@@ -13,15 +15,18 @@ class ProgressData {
     this.onboarded = false,
     this.disclaimerAccepted = false,
     this.firstPaywallShown = false,
-    this.resultPaywallShown = false,
-    this.welcomeShown = false,
-    this.testWindow = '',
+    this.discountOffered = false,
     this.showPron = true,
+    this.autoPlay = true,
     this.streakDays = 0,
     this.lastActiveDay = '',
     this.doneIds = const <String>[],
-    this.quizBest = const <String, int>{},
+    this.learnedIds = const <String>[],
+    this.reviews = const <String, ReviewState>{},
     this.savedIds = const <String>[],
+    this.unlockedItems = const <String>[],
+    this.rewardsWatched = 0,
+    this.lastPlanDay = '',
   });
 
   final String themeCode; // system | light | dark
@@ -29,15 +34,18 @@ class ProgressData {
   final bool onboarded;
   final bool disclaimerAccepted;
   final bool firstPaywallShown;
-  final bool resultPaywallShown;
-  final bool welcomeShown;
-  final String testWindow;
+  final bool discountOffered;
   final bool showPron;
+  final bool autoPlay;
   final int streakDays;
   final String lastActiveDay; // yyyy-mm-dd local
   final List<String> doneIds;
-  final Map<String, int> quizBest;
+  final List<String> learnedIds;
+  final Map<String, ReviewState> reviews;
   final List<String> savedIds;
+  final List<String> unlockedItems;
+  final int rewardsWatched;
+  final String lastPlanDay;
 
   ProgressData copyWith({
     String? themeCode,
@@ -45,15 +53,18 @@ class ProgressData {
     bool? onboarded,
     bool? disclaimerAccepted,
     bool? firstPaywallShown,
-    bool? resultPaywallShown,
-    bool? welcomeShown,
-    String? testWindow,
+    bool? discountOffered,
     bool? showPron,
+    bool? autoPlay,
     int? streakDays,
     String? lastActiveDay,
     List<String>? doneIds,
-    Map<String, int>? quizBest,
+    List<String>? learnedIds,
+    Map<String, ReviewState>? reviews,
     List<String>? savedIds,
+    List<String>? unlockedItems,
+    int? rewardsWatched,
+    String? lastPlanDay,
   }) =>
       ProgressData(
         themeCode: themeCode ?? this.themeCode,
@@ -61,15 +72,18 @@ class ProgressData {
         onboarded: onboarded ?? this.onboarded,
         disclaimerAccepted: disclaimerAccepted ?? this.disclaimerAccepted,
         firstPaywallShown: firstPaywallShown ?? this.firstPaywallShown,
-        resultPaywallShown: resultPaywallShown ?? this.resultPaywallShown,
-        welcomeShown: welcomeShown ?? this.welcomeShown,
-        testWindow: testWindow ?? this.testWindow,
+        discountOffered: discountOffered ?? this.discountOffered,
         showPron: showPron ?? this.showPron,
+        autoPlay: autoPlay ?? this.autoPlay,
         streakDays: streakDays ?? this.streakDays,
         lastActiveDay: lastActiveDay ?? this.lastActiveDay,
         doneIds: doneIds ?? this.doneIds,
-        quizBest: quizBest ?? this.quizBest,
+        learnedIds: learnedIds ?? this.learnedIds,
+        reviews: reviews ?? this.reviews,
         savedIds: savedIds ?? this.savedIds,
+        unlockedItems: unlockedItems ?? this.unlockedItems,
+        rewardsWatched: rewardsWatched ?? this.rewardsWatched,
+        lastPlanDay: lastPlanDay ?? this.lastPlanDay,
       );
 
   Map<String, dynamic> toJson() => {
@@ -78,15 +92,18 @@ class ProgressData {
         'onboarded': onboarded,
         'disclaimerAccepted': disclaimerAccepted,
         'firstPaywallShown': firstPaywallShown,
-        'resultPaywallShown': resultPaywallShown,
-        'welcomeShown': welcomeShown,
-        'testWindow': testWindow,
+        'discountOffered': discountOffered,
         'showPron': showPron,
+        'autoPlay': autoPlay,
         'streakDays': streakDays,
         'lastActiveDay': lastActiveDay,
         'doneIds': doneIds,
-        'quizBest': quizBest,
+        'learnedIds': learnedIds,
+        'reviews': reviews.map((k, v) => MapEntry(k, v.toJson())),
         'savedIds': savedIds,
+        'unlockedItems': unlockedItems,
+        'rewardsWatched': rewardsWatched,
+        'lastPlanDay': lastPlanDay,
       };
 
   static ProgressData fromJson(Map<String, dynamic> j) => ProgressData(
@@ -95,20 +112,26 @@ class ProgressData {
         onboarded: j['onboarded'] as bool? ?? false,
         disclaimerAccepted: j['disclaimerAccepted'] as bool? ?? false,
         firstPaywallShown: j['firstPaywallShown'] as bool? ?? false,
-        resultPaywallShown: j['resultPaywallShown'] as bool? ?? false,
-        welcomeShown: j['welcomeShown'] as bool? ?? false,
-        testWindow: j['testWindow'] as String? ?? '',
+        discountOffered: j['discountOffered'] as bool? ?? false,
         showPron: j['showPron'] as bool? ?? true,
+        autoPlay: j['autoPlay'] as bool? ?? true,
         streakDays: j['streakDays'] as int? ?? 0,
         lastActiveDay: j['lastActiveDay'] as String? ?? '',
         doneIds: (j['doneIds'] as List? ?? const []).cast<String>(),
-        quizBest: (j['quizBest'] as Map? ?? const {}).map((k, v) => MapEntry('$k', v as int)),
+        learnedIds: (j['learnedIds'] as List? ?? const []).cast<String>(),
+        reviews: (j['reviews'] as Map? ?? const {}).map(
+            (k, v) => MapEntry('$k', ReviewState.fromJson(
+                (v as Map).cast<String, dynamic>()))),
         savedIds: (j['savedIds'] as List? ?? const []).cast<String>(),
+        unlockedItems:
+            (j['unlockedItems'] as List? ?? const []).cast<String>(),
+        rewardsWatched: j['rewardsWatched'] as int? ?? 0,
+        lastPlanDay: j['lastPlanDay'] as String? ?? '',
       );
 }
 
 class ProgressNotifier extends Notifier<ProgressData> {
-  static const _key = 'angrezi_progress_v1';
+  static const _key = 'spokenenglish_progress_v2';
 
   @override
   ProgressData build() {
@@ -136,6 +159,16 @@ class ProgressNotifier extends Notifier<ProgressData> {
     await _save();
   }
 
+  Future<void> setShowPron(bool v) async {
+    state = state.copyWith(showPron: v);
+    await _save();
+  }
+
+  Future<void> setAutoPlay(bool v) async {
+    state = state.copyWith(autoPlay: v);
+    await _save();
+  }
+
   Future<void> setOnboarded() async {
     state = state.copyWith(onboarded: true);
     await _save();
@@ -146,50 +179,75 @@ class ProgressNotifier extends Notifier<ProgressData> {
     await _save();
   }
 
-  Future<void> markPaywall(
-      {bool first = false, bool result = false, bool welcome = false}) async {
-    if (first) state = state.copyWith(firstPaywallShown: true);
-    if (result) state = state.copyWith(resultPaywallShown: true);
-    if (welcome) state = state.copyWith(welcomeShown: true);
+  Future<void> markPaywallShown() async {
+    state = state.copyWith(firstPaywallShown: true);
     await _save();
   }
 
-  Future<void> setShowPron(bool v) async {
-    state = state.copyWith(showPron: v);
+  Future<void> markDiscountOffered() async {
+    state = state.copyWith(discountOffered: true);
     await _save();
   }
 
-  Future<void> markDone(String id) async {
-    if (state.doneIds.contains(id)) return;
-    state = state.copyWith(doneIds: [...state.doneIds, id]);
+  /// Records a rewarded unlock: exactly the item ids the reward opened.
+  Future<void> unlockItems(List<String> itemIds) async {
+    if (itemIds.isEmpty) return;
+    final set = <String>{...state.unlockedItems, ...itemIds};
+    state = state.copyWith(
+      unlockedItems: set.toList(),
+      rewardsWatched: state.rewardsWatched + 1,
+    );
+    await _save();
+  }
+
+  Future<void> markLessonDone(String lessonId) async {
+    if (!state.doneIds.contains(lessonId)) {
+      state = state.copyWith(doneIds: [...state.doneIds, lessonId]);
+    }
     _touchStreak();
+    await _save();
+  }
+
+  /// Called when a learner finishes an item: it joins the review queue.
+  Future<void> markLearned(String itemId) async {
+    if (!state.learnedIds.contains(itemId)) {
+      state = state.copyWith(learnedIds: [...state.learnedIds, itemId]);
+    }
+    final reviews = Map<String, ReviewState>.from(state.reviews);
+    reviews.putIfAbsent(itemId, () => startReview(DateTime.now()));
+    state = state.copyWith(reviews: reviews);
+    _touchStreak();
+    await _save();
+  }
+
+  Future<void> reviewItem(String itemId, bool remembered) async {
+    final reviews = Map<String, ReviewState>.from(state.reviews);
+    final current = reviews[itemId] ?? startReview(DateTime.now());
+    reviews[itemId] = afterReview(current, remembered, DateTime.now());
+    state = state.copyWith(reviews: reviews);
+    _touchStreak();
+    await _save();
+  }
+
+  Future<void> toggleSaved(String itemId) async {
+    final s = List<String>.from(state.savedIds);
+    s.contains(itemId) ? s.remove(itemId) : s.add(itemId);
+    state = state.copyWith(savedIds: s);
+    await _save();
+  }
+
+  Future<void> setPlanDay(String day) async {
+    state = state.copyWith(lastPlanDay: day);
     await _save();
   }
 
   void _touchStreak() {
     final now = DateTime.now();
-    final today =
-        '${now.year.toString().padLeft(4, '0')}-${now.month.toString().padLeft(2, '0')}-${now.day.toString().padLeft(2, '0')}';
+    final today = ymd(now);
     if (state.lastActiveDay == today) return;
-    final yesterday = DateTime(now.year, now.month, now.day - 1);
-    final y =
-        '${yesterday.year.toString().padLeft(4, '0')}-${yesterday.month.toString().padLeft(2, '0')}-${yesterday.day.toString().padLeft(2, '0')}';
-    final streak = state.lastActiveDay == y ? state.streakDays + 1 : 1;
+    final yesterday = ymd(DateTime(now.year, now.month, now.day - 1));
+    final streak = state.lastActiveDay == yesterday ? state.streakDays + 1 : 1;
     state = state.copyWith(streakDays: streak, lastActiveDay: today);
-  }
-
-  Future<void> recordQuiz(String id, int correct) async {
-    final m = Map<String, int>.from(state.quizBest);
-    if ((m[id] ?? -1) < correct) m[id] = correct;
-    state = state.copyWith(quizBest: m);
-    await _save();
-  }
-
-  Future<void> toggleSaved(String id) async {
-    final s = List<String>.from(state.savedIds);
-    s.contains(id) ? s.remove(id) : s.add(id);
-    state = state.copyWith(savedIds: s);
-    await _save();
   }
 
   Future<void> resetAll() async {

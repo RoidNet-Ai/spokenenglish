@@ -2,59 +2,69 @@ import 'package:material_ui/material_ui.dart';
 
 import '../config/app_config.dart';
 
-/// Semantic colors. The raw brand constants are brightness-agnostic;
-/// anything drawn as text or an icon MUST go through [AppColors.correct],
-/// [AppColors.wrong] or [AppColors.warning], which return a shade that
-/// meets WCAG AA (>= 4.5:1) against the current theme's surfaces.
-class AppColors {
-  static const Color seed = Color(AppConfig.seedColorValue);
-
-  // Light-theme shades: AA on surface (#F7F9FE) and cards.
-  static const Color _correctLight = Color(0xFF1B7340); // 5.6:1 / 5.0:1
-  static const Color _wrongLight = Color(0xFFB3261E); //   6.2:1 / 5.6:1
-  static const Color _warningLight = Color(0xFF7A4E00); // 6.8:1 / 6.1:1
-
-  // Dark-theme shades: AA on dark surface and cards.
-  static const Color _correctDark = Color(0xFF7BD89B); // 10.7:1
-  static const Color _wrongDark = Color(0xFFF2B8B5); //   10.8:1
-  static const Color _warningDark = Color(0xFFF2C66D); // 11.5:1
-
-  static bool _isLight(BuildContext context) =>
-      Theme.of(context).brightness == Brightness.light;
-
-  static Color correct(BuildContext context) =>
-      _isLight(context) ? _correctLight : _correctDark;
-  static Color wrong(BuildContext context) =>
-      _isLight(context) ? _wrongLight : _wrongDark;
-  static Color warning(BuildContext context) =>
-      _isLight(context) ? _warningLight : _warningDark;
-
-  /// Translucent fill behind a correct/wrong choice tile. Alpha only,
-  /// drawn under regular onSurface text, so it carries no contrast duty.
-  static Color correctFill(BuildContext context) =>
-      correct(context).withValues(alpha: 0.12);
-  static Color wrongFill(BuildContext context) =>
-      wrong(context).withValues(alpha: 0.12);
-}
-
 class AppTheme {
+  AppTheme._();
+
   static ThemeData build(Brightness brightness) {
     final scheme = ColorScheme.fromSeed(
-      seedColor: AppColors.seed,
+      seedColor: const Color(AppConfig.seedColorValue),
       brightness: brightness,
     );
-    return ThemeData(
-      useMaterial3: true,
-      colorScheme: scheme,
+    // Arabic carries marks above and below the line, so every text style gets
+    // room: a tight line height clips a hamza on the first line of a screen.
+    final base = ThemeData(colorScheme: scheme, useMaterial3: true);
+    final text = base.textTheme.copyWith(
+      headlineSmall: base.textTheme.headlineSmall?.copyWith(height: 1.45),
+      titleLarge: base.textTheme.titleLarge?.copyWith(height: 1.45),
+      titleMedium: base.textTheme.titleMedium?.copyWith(height: 1.45),
+      titleSmall: base.textTheme.titleSmall?.copyWith(height: 1.45),
+      bodyLarge: base.textTheme.bodyLarge?.copyWith(height: 1.55),
+      bodyMedium: base.textTheme.bodyMedium?.copyWith(height: 1.55),
+      bodySmall: base.textTheme.bodySmall?.copyWith(height: 1.5),
+      labelLarge: base.textTheme.labelLarge?.copyWith(height: 1.4),
+      labelMedium: base.textTheme.labelMedium?.copyWith(height: 1.4),
+      labelSmall: base.textTheme.labelSmall?.copyWith(height: 1.4),
+    );
+    return base.copyWith(
+      textTheme: text,
+      scaffoldBackgroundColor: scheme.surface,
+      appBarTheme: AppBarTheme(
+        backgroundColor: scheme.surface,
+        surfaceTintColor: Colors.transparent,
+        elevation: 0,
+        centerTitle: false,
+      ),
       cardTheme: CardThemeData(
         elevation: 0,
+        color: scheme.surfaceContainerLow,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
         margin: EdgeInsets.zero,
-        color: scheme.surfaceContainerHighest.withValues(alpha: 0.5),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       ),
-      appBarTheme: const AppBarTheme(centerTitle: false),
-      chipTheme: ChipThemeData(
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          minimumSize: const Size.fromHeight(52),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+          textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+        ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          minimumSize: const Size.fromHeight(48),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        ),
+      ),
+      navigationBarTheme: NavigationBarThemeData(
+        backgroundColor: scheme.surface,
+        indicatorColor: scheme.primaryContainer,
+        labelTextStyle: WidgetStateProperty.all(
+          const TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
+        ),
+      ),
+      snackBarTheme: const SnackBarThemeData(behavior: SnackBarBehavior.floating),
+      listTileTheme: const ListTileThemeData(
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.all(Radius.circular(16)),
+        ),
       ),
     );
   }

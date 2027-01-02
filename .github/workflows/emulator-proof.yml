@@ -1,0 +1,26 @@
+name: Emulator proof
+
+# Builds the release APK and proves on an Android emulator that it opens and
+# stays up in Arabic and in English, with a screenshot of each language and the
+# logcat beside it. The APK it proves is the artifact it uploads, so the file
+# that goes to a phone is the file that was tested.
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: 'Version name (empty keeps pubspec)'
+        required: false
+        default: '1.0.0'
+      version_code:
+        description: 'Version code (empty keeps pubspec)'
+        required: false
+        default: '1'
+permissions:
+  contents: read
+jobs:
+  proof:
+    uses: RoidNet-Ai/roidnet-workflows/.github/workflows/flutter-emulator-proof.yml@main
+    with:
+      version_name: ${{ inputs.version_name }}
+      version_code: ${{ inputs.version_code }}
+      allow_test_admob: true

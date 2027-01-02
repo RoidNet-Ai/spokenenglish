@@ -10,61 +10,57 @@ class OnboardingPage extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final progress = ref.watch(progressProvider);
     final theme = Theme.of(context);
+    final bullets = ['ob1', 'ob2', 'ob3'];
     return Scaffold(
       body: SafeArea(
-        child: ListView(
+        child: Padding(
           padding: const EdgeInsets.all(24),
-          children: [
-            const SizedBox(height: 24),
-            Text(context.tr('welcomeTitle'),
-                style: theme.textTheme.headlineSmall),
-            const SizedBox(height: 8),
-            Text(context.tr('welcomeSub'), style: theme.textTheme.bodyMedium),
-            const SizedBox(height: 24),
-            _bullet(context, Icons.auto_stories, context.tr('welcomeB1')),
-            _bullet(context, Icons.lightbulb_outline, context.tr('welcomeB2')),
-            _bullet(context, Icons.quiz_outlined, context.tr('welcomeB3')),
-            const SizedBox(height: 24),
-            Text(context.tr('settingsLanguage'),
-                style: theme.textTheme.titleMedium),
-            const SizedBox(height: 8),
-            SegmentedButton<String>(
-              segments: [
-                ButtonSegment(
-                    value: 'system', label: Text(context.tr('langSystem'))),
-                const ButtonSegment(value: 'hi', label: Text('हिन्दी')),
-                const ButtonSegment(value: 'en', label: Text('English')),
-                const ButtonSegment(value: 'ar', label: Text('العربية')),
-              ],
-              selected: {progress.localeCode},
-              onSelectionChanged: (s) =>
-                  ref.read(progressProvider.notifier).setLocale(s.first),
-            ),
-            const SizedBox(height: 32),
-            FilledButton(
-              onPressed: () async {
-                await ref.read(progressProvider.notifier).setOnboarded();
-                if (context.mounted) context.go('/disclaimer');
-              },
-              child: Text(context.tr('onboardingDone')),
-            ),
-          ],
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Spacer(),
+              Icon(Icons.record_voice_over,
+                  size: 64, color: theme.colorScheme.primary),
+              const SizedBox(height: 24),
+              Text(context.tr('onboardingTitle'),
+                  style: theme.textTheme.headlineSmall
+                      ?.copyWith(fontWeight: FontWeight.w700)),
+              const SizedBox(height: 12),
+              Text(context.tr('onboardingSub'),
+                  style: theme.textTheme.bodyLarge?.copyWith(
+                      color: theme.colorScheme.onSurfaceVariant, height: 1.5)),
+              const SizedBox(height: 28),
+              for (final key in bullets)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 14),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Icon(Icons.check_circle,
+                          size: 22, color: theme.colorScheme.primary),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Text(context.tr(key),
+                            style: theme.textTheme.bodyMedium
+                                ?.copyWith(height: 1.4)),
+                      ),
+                    ],
+                  ),
+                ),
+              const Spacer(),
+              FilledButton(
+                onPressed: () async {
+                  await ref.read(progressProvider.notifier).setOnboarded();
+                  if (context.mounted) context.go('/disclaimer');
+                },
+                child: Text(context.tr('obStart')),
+              ),
+              const SizedBox(height: 8),
+            ],
+          ),
         ),
       ),
-    );
-  }
-
-  Widget _bullet(BuildContext context, IconData icon, String text) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 12),
-      child: Row(children: [
-        Icon(icon, size: 22),
-        const SizedBox(width: 12),
-        Expanded(
-            child: Text(text, style: Theme.of(context).textTheme.bodyMedium)),
-      ]),
     );
   }
 }

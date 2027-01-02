@@ -1,207 +1,227 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
-import 'package:in_app_review/in_app_review.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import '../../core/config/app_config.dart';
 import '../../core/billing/billing.dart';
+import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
-import '../paywall/paywall_page.dart';
 import '../../core/state/app_state.dart';
 
-import '../../core/widgets/roidnet_settings_section.dart';
 class SettingsPage extends ConsumerWidget {
   const SettingsPage({super.key});
-
-  Future<void> _openUrl(String url) async {
-    final uri = Uri.parse(url);
-    try {
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
-    } catch (_) {
-      // No handler available; ignore.
-    }
-  }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
     final billing = ref.watch(billingProvider);
+    final notifier = ref.read(progressProvider.notifier);
+    final theme = Theme.of(context);
+    final isAr = Localizations.localeOf(context).languageCode == 'ar';
+
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('settingsTitle'))),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
         children: [
-          Card(
-            child: Column(
-              children: [
-                ListTile(
-                  leading: const Icon(Icons.brightness_6_outlined),
-                  title: Text(context.tr('settingsTheme')),
-                  subtitle: SegmentedButton<String>(
-                    segments: [
-                      ButtonSegment(
-                          value: 'system',
-                          label: Text(context.tr('themeSystem'))),
-                      ButtonSegment(
-                          value: 'light',
-                          label: Text(context.tr('themeLight'))),
-                      ButtonSegment(
-                          value: 'dark',
-                          label: Text(context.tr('themeDark'))),
-                    ],
-                    selected: {progress.themeCode},
-                    onSelectionChanged: (s) => ref
-                        .read(progressProvider.notifier)
-                        .setTheme(s.first),
-                  ),
-                ),
-                ListTile(
-                  leading: const Icon(Icons.language),
-                  title: Text(context.tr('settingsLanguage')),
-                  subtitle: DropdownButton<String>(
-                    value: progress.localeCode,
-                    isExpanded: true,
-                    underline: const SizedBox.shrink(),
-                    items: [
-                      DropdownMenuItem(
-                          value: 'system',
-                          child: Text(context.tr('langSystem'))),
-                      const DropdownMenuItem(
-                          value: 'en', child: Text('English')),
-                      const DropdownMenuItem(
-                          value: 'hi', child: Text('हिन्दी')),
-                      const DropdownMenuItem(value: 'ar', child: Text('العربية')),
-                    ],
-                    onChanged: (v) {
-                      if (v != null) {
-                        ref.read(progressProvider.notifier).setLocale(v);
-                      }
-                    },
-                  ),
-                ),
-              ],
+          if (billing.pro)
+            Card(
+              color: theme.colorScheme.primaryContainer,
+              child: ListTile(
+                leading: const Icon(Icons.workspace_premium),
+                title: Text(context.tr('proActive'),
+                    style: const TextStyle(fontWeight: FontWeight.w700)),
+              ),
             ),
-          ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 8),
+          _SectionLabel(context.tr('language')),
           Card(
-            child: Column(
-              children: [
-                ListTile(
-                  leading: const Icon(Icons.share_outlined),
-                  title: Text(context.tr('settingsShare')),
-                  onTap: () => SharePlus.instance
-                      .share(ShareParams(text: AppConfig.playStoreUrl)),
-                ),
-                ListTile(
-                  leading: const Icon(Icons.star_outline),
-                  title: Text(context.tr('settingsRate')),
-                  onTap: () async {
-                    try {
-                      final r = InAppReview.instance;
-                      if (await r.isAvailable()) {
-                        await r.requestReview();
-                      } else {
-                        await r.openStoreListing(
-                            appStoreId: '', microsoftStoreId: '');
-                      }
-                    } catch (_) {
-                      // Store not available yet.
-                    }
-                  },
-                ),
-                if (billing.configured) ...[
-                  ListTile(
-                    leading: const Icon(Icons.workspace_premium_outlined),
-                    title: Text(billing.pro
-                        ? context.tr('proActive')
-                        : context.tr('proUpgrade')),
-                    onTap: billing.pro
-                        ? null
-                        : () => context.push('/paywall',
-                            extra: const PaywallArgs()),
+            child: RadioGroup<String>(
+              groupValue: progress.localeCode,
+              onChanged: (v) {
+                if (v != null) notifier.setLocale(v);
+              },
+              child: Column(
+                children: [
+                  RadioListTile<String>(
+                    value: 'system',
+                    title: Text(context.tr('system')),
                   ),
-                  ListTile(
-                    leading: const Icon(Icons.restore),
-                    title: Text(context.tr('restorePurchases')),
-                    onTap: () => ref.read(billingProvider.notifier).restore(),
+                  RadioListTile<String>(
+                    value: 'ar',
+                    title: const Text('العربية'),
+                  ),
+                  RadioListTile<String>(
+                    value: 'en',
+                    title: const Text('English'),
                   ),
                 ],
-                ListTile(
-                  leading: const Icon(Icons.verified_user_outlined),
-                  title: Text(context.tr('settingsAbout')),
-                  onTap: () => context.push('/disclaimer'),
-                ),
-                ListTile(
-                  leading: const Icon(Icons.lock_outline),
-                  title: Text(context.tr('settingsPrivacy')),
-                  onTap: () => showDialog<void>(
-                    context: context,
-                    builder: (ctx) => AlertDialog(
-                      title: Text(ctx.tr('settingsPrivacy')),
-                      content: Text(ctx.tr('settingsPrivacyBody')),
-                      actions: [
-                        TextButton(
-                            onPressed: () => Navigator.pop(ctx),
-                            child: Text(ctx.tr('ok'))),
-                      ],
-                    ),
-                  ),
-                ),
-              ],
+              ),
             ),
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 16),
+          _SectionLabel(context.tr('theme')),
+          Card(
+            child: RadioGroup<String>(
+              groupValue: progress.themeCode,
+              onChanged: (v) {
+                if (v != null) notifier.setTheme(v);
+              },
+              child: Column(
+                children: [
+                  RadioListTile<String>(
+                    value: 'system',
+                    title: Text(context.tr('system')),
+                  ),
+                  RadioListTile<String>(
+                    value: 'light',
+                    title: Text(context.tr('light')),
+                  ),
+                  RadioListTile<String>(
+                    value: 'dark',
+                    title: Text(context.tr('dark')),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 16),
           Card(
             child: Column(
               children: [
-                ListTile(
-                  leading: const Icon(Icons.public),
-                  title: Text(context.tr('website')),
-                  onTap: () => _openUrl(AppConfig.website),
+                SwitchListTile(
+                  value: progress.showPron,
+                  onChanged: notifier.setShowPron,
+                  title: Text(context.tr('pron')),
                 ),
-                ListTile(
-                  leading: const Icon(Icons.chat_outlined),
-                  title: Text(context.tr('contactWhatsapp')),
-                  onTap: () => _openUrl(AppConfig.whatsapp),
-                ),
-                ListTile(
-                  leading: const Icon(Icons.delete_forever_outlined),
-                  title: Text(context.tr('settingsReset')),
-                  onTap: () => showDialog<void>(
-                    context: context,
-                    builder: (ctx) => AlertDialog(
-                      content: Text(ctx.tr('settingsResetConfirm')),
-                      actions: [
-                        TextButton(
-                            onPressed: () => Navigator.pop(ctx),
-                            child: Text(ctx.tr('cancel'))),
-                        FilledButton(
-                          onPressed: () async {
-                            Navigator.pop(ctx);
-                            await ref
-                                .read(progressProvider.notifier)
-                                .resetAll();
-                            if (context.mounted) context.go('/onboarding');
-                          },
-                          child: Text(ctx.tr('settingsResetYes')),
-                        ),
-                      ],
-                    ),
-                  ),
+                SwitchListTile(
+                  value: progress.autoPlay,
+                  onChanged: notifier.setAutoPlay,
+                  title: Text(context.tr('autoplay')),
                 ),
               ],
             ),
           ),
           const SizedBox(height: 16),
-          Center(
-              child: Text(context.tr('developedBy'),
-                  style: Theme.of(context).textTheme.bodySmall)),
-          const SizedBox(height: 12),
-          RoidnetSettingsSection(skip: {'developer', 'rate', 'share'}),
+          Card(
+            child: Column(
+              children: [
+                ListTile(
+                  leading: const Icon(Icons.restore),
+                  title: Text(context.tr('restore')),
+                  onTap: () async {
+                    final ok = await ref.read(billingProvider.notifier).restore();
+                    if (!context.mounted) return;
+                    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                        content: Text(ok
+                            ? context.tr('proActive')
+                            : context.tr('purchaseFailed'))));
+                  },
+                ),
+                ListTile(
+                  leading: const Icon(Icons.privacy_tip_outlined),
+                  title: Text(context.tr('privacy')),
+                  onTap: () => showDialog<void>(
+                    context: context,
+                    builder: (ctx) => AlertDialog(
+                      title: Text(ctx.tr('privacy')),
+                      content: Text(ctx.tr('privacyBody')),
+                      actions: [
+                        TextButton(
+                            onPressed: () => Navigator.of(ctx).pop(),
+                            child: Text(ctx.tr('close'))),
+                      ],
+                    ),
+                  ),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.info_outline),
+                  title: Text(context.tr('about')),
+                  onTap: () => showDialog<void>(
+                    context: context,
+                    builder: (ctx) => AlertDialog(
+                      title: Text(ctx.tr('about')),
+                      content: Text(ctx.tr('disclaimerBody')),
+                      actions: [
+                        TextButton(
+                            onPressed: () => Navigator.of(ctx).pop(),
+                            child: Text(ctx.tr('close'))),
+                      ],
+                    ),
+                  ),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.share_outlined),
+                  title: Text(context.tr('share')),
+                  onTap: () => SharePlus.instance.share(
+                    ShareParams(text: AppConfig.playStoreUrl),
+                  ),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.chat_outlined),
+                  title: Text(context.tr('contact')),
+                  onTap: () => launchUrl(
+                      Uri.parse(AppConfig.getWhatsappUrl(isAr ? 'ar' : 'en'))),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.public),
+                  title: Text(context.tr('website')),
+                  onTap: () => launchUrl(Uri.parse(AppConfig.website)),
+                ),
+                FutureBuilder<PackageInfo>(
+                  future: PackageInfo.fromPlatform(),
+                  builder: (ctx, snap) => ListTile(
+                    leading: const Icon(Icons.tag),
+                    title: Text(
+                        '${context.tr('developedBy')} · ${snap.data?.version ?? ''}'),
+                    subtitle: Text(AppConfig.packageName),
+                  ),
+                ),
+                ListTile(
+                  leading: Icon(Icons.delete_outline,
+                      color: theme.colorScheme.error),
+                  title: Text(context.tr('reset'),
+                      style: TextStyle(color: theme.colorScheme.error)),
+                  onTap: () async {
+                    final yes = await showDialog<bool>(
+                      context: context,
+                      builder: (ctx) => AlertDialog(
+                        title: Text(ctx.tr('reset')),
+                        content: Text(ctx.tr('resetConfirm')),
+                        actions: [
+                          TextButton(
+                              onPressed: () => Navigator.of(ctx).pop(false),
+                              child: Text(ctx.tr('cancel'))),
+                          FilledButton(
+                              onPressed: () => Navigator.of(ctx).pop(true),
+                              child: Text(ctx.tr('resetYes'))),
+                        ],
+                      ),
+                    );
+                    if (yes == true) await notifier.resetAll();
+                  },
+                ),
+              ],
+            ),
+          ),
         ],
       ),
     );
   }
+}
+
+class _SectionLabel extends StatelessWidget {
+  const _SectionLabel(this.text);
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.fromLTRB(4, 8, 4, 8),
+        child: Text(text,
+            style: Theme.of(context)
+                .textTheme
+                .titleSmall
+                ?.copyWith(fontWeight: FontWeight.w700)),
+      );
 }

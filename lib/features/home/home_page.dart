@@ -2,65 +2,136 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/ads/banner_ad_bar.dart';
+import '../../core/ads/native_ad_card.dart';
 import '../../core/billing/billing.dart';
-import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
-import '../../core/models/lesson.dart';
+import '../../core/models/content.dart';
+import '../../core/state/access.dart';
 import '../../core/state/app_state.dart';
+import '../../core/state/srs.dart';
 
 class HomePage extends ConsumerWidget {
   const HomePage({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final courseAsync = ref.watch(courseProvider);
-    final billing = ref.watch(billingProvider);
+    final course = ref.watch(courseProvider);
     final progress = ref.watch(progressProvider);
-    final hi = Localizations.localeOf(context).languageCode == 'hi';
-
+    final pro = ref.watch(billingProvider).pro;
     return Scaffold(
-      appBar: AppBar(title: Text(context.tr('appName'))),
-      bottomNavigationBar: billing.gating ? const BannerAdBar() : null,
-      body: courseAsync.when(
+      appBar: AppBar(
+        title: Text(context.tr('appName')),
+        actions: [
+          if (progress.streakDays > 0)
+            Padding(
+              padding: const EdgeInsetsDirectional.only(end: 16),
+              child: Chip(
+                avatar: const Icon(Icons.local_fire_department, size: 18),
+                label: Text(
+                    context.tr('homeStreak', {'n': '${progress.streakDays}'})),
+              ),
+            ),
+        ],
+      ),
+      body: course.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error: (e, _) => Center(child: Text('$e')),
-        data: (course) => ListView(
-          padding: const EdgeInsets.all(16),
-          children: [
-            Row(children: [
-              Expanded(
-                child: Text(context.tr('homeGreeting'),
-                    style: Theme.of(context).textTheme.titleLarge),
-              ),
-              if (progress.streakDays > 0)
-                Chip(
-                  avatar: const Icon(Icons.local_fire_department,
-                      color: Colors.deepOrange, size: 18),
-                  label: Text(context
-                      .tr('streakDays', {'n': '${progress.streakDays}'})),
+        data: (c) {
+          final due = dueItemIds(progress.reviews, DateTime.now()).length;
+          final next = _nextLesson(c, progress, pro);
+          return ListView(
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+            children: [
+              Text(context.tr('homeGreeting'),
+                  style: Theme.of(context).textTheme.titleMedium),
+              const SizedBox(height: 12),
+              _PlanCard(due: due, lesson: next),
+              const SizedBox(height: 20),
+              Text(context.tr('homeSections'),
+                  style: Theme.of(context)
+                      .textTheme
+                      .titleSmall
+                      ?.copyWith(fontWeight: FontWeight.w700)),
+              const SizedBox(height: 8),
+              for (var i = 0; i < c.sections.length; i++) ...[
+                _SectionTile(
+                  section: c.sections[i],
+                  progress: progress,
+                  pro: pro,
                 ),
-            ]),
-            const SizedBox(height: 4),
-            Text(
-                context.tr('homeOfBank', {'total': '${course.lessons.length}'}),
-                style: Theme.of(context).textTheme.bodySmall),
-            for (final unit in course.units) ...[
-              Padding(
-                padding: const EdgeInsets.only(top: 16, bottom: 4),
-                child: Text(hi ? unit.titleHi : unit.titleEn,
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        color: Theme.of(context).colorScheme.primary)),
-              ),
-              for (final l in course.lessonsOf(unit.id)) _LessonTile(lesson: l),
+                if (i == 1) const NativeAdCard(),
+              ],
             ],
-            if (billing.gating)
-              Padding(
-                padding: const EdgeInsets.only(top: 12),
-                child: Text(context.tr('customAppPitch'),
-                    textAlign: TextAlign.center,
-                    style: Theme.of(context).textTheme.bodySmall),
-              ),
+          );
+        },
+      ),
+    );
+  }
+
+  Lesson? _nextLesson(Course c, ProgressData p, bool pro) {
+    for (final s in c.sections) {
+      for (final l in s.lessons) {
+        if (p.doneIds.contains(l.id)) continue;
+        if (!Access.lessonOpen(s, l, pro: pro, unlockedItems: p.unlockedItems.toSet())) {
+          continue;
+        }
+        return l;
+      }
+    }
+    return null;
+  }
+}
+
+class _PlanCard extends StatelessWidget {
+  const _PlanCard({required this.due, required this.lesson});
+  final int due;
+  final Lesson? lesson;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Icon(Icons.today, color: theme.colorScheme.primary),
+                const SizedBox(width: 8),
+                Text(context.tr('homePlanTitle'),
+                    style: theme.textTheme.titleMedium
+                        ?.copyWith(fontWeight: FontWeight.w700)),
+              ],
+            ),
+            const SizedBox(height: 8),
+            Text(context.tr('homePlanSub', {'n': '${due == 0 ? 5 : due}'}),
+                style: theme.textTheme.bodyMedium
+                    ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+            const SizedBox(height: 12),
+            Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton.icon(
+                    onPressed: due == 0
+                        ? null
+                        : () => context.go('/review'),
+                    icon: const Icon(Icons.repeat, size: 18),
+                    label: Text(context.tr('tabReview')),
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: FilledButton(
+                    onPressed: lesson == null
+                        ? null
+                        : () => context.push('/lesson/${lesson!.id}'),
+                    child: Text(context.tr('homePlanStart')),
+                  ),
+                ),
+              ],
+            ),
           ],
         ),
       ),
@@ -68,53 +139,79 @@ class HomePage extends ConsumerWidget {
   }
 }
 
-class _LessonTile extends ConsumerWidget {
-  const _LessonTile({required this.lesson});
-  final Lesson lesson;
+class _SectionTile extends StatelessWidget {
+  const _SectionTile({
+    required this.section,
+    required this.progress,
+    required this.pro,
+  });
+  final Section section;
+  final ProgressData progress;
+  final bool pro;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final progress = ref.watch(progressProvider);
-    final billing = ref.watch(billingProvider);
-    final free = lesson.index < AppConfig.freeLessons;
-    final locked = billing.gating && !free;
-    final done = progress.doneIds.contains(lesson.id);
-    final best = progress.quizBest[lesson.id];
-    final saved = progress.savedIds.contains(lesson.id);
-
-    return Card(
-      margin: const EdgeInsets.symmetric(vertical: 4),
-      child: ListTile(
-        leading: CircleAvatar(child: Text('${lesson.index + 1}')),
-        title: Text(lesson.title),
-        subtitle: Wrap(spacing: 8, children: [
-          if (done)
-            Row(mainAxisSize: MainAxisSize.min, children: [
-              const Icon(Icons.check_circle, size: 14, color: Colors.green),
-              const SizedBox(width: 3),
-              Text(context.tr('lessonDone'),
-                  style: const TextStyle(fontSize: 12)),
-            ]),
-          if (best != null)
-            Text(context.tr('quizScore', {'n': '$best'}),
-                style: const TextStyle(fontSize: 12)),
-          if (free && billing.gating)
-            Text(context.tr('freeTag'),
-                style: TextStyle(
-                    fontSize: 12,
-                    color: Theme.of(context).colorScheme.primary)),
-        ]),
-        trailing: Row(mainAxisSize: MainAxisSize.min, children: [
-          if (locked) const Icon(Icons.lock_outline),
-          IconButton(
-            icon: Icon(saved ? Icons.bookmark : Icons.bookmark_outline,
-                color: saved ? Theme.of(context).colorScheme.primary : null,
-                size: 22),
-            onPressed: () =>
-                ref.read(progressProvider.notifier).toggleSaved(lesson.id),
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final isAr = Localizations.localeOf(context).languageCode == 'ar';
+    final learned =
+        section.lessons.expand((l) => l.items).where((i) => progress.learnedIds.contains(i.id)).length;
+    final ratio = section.itemCount == 0 ? 0.0 : learned / section.itemCount;
+    final open = section.lessons.any((l) => Access.lessonOpen(section, l,
+        pro: pro, unlockedItems: progress.unlockedItems.toSet()));
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Card(
+        child: InkWell(
+          borderRadius: BorderRadius.circular(20),
+          onTap: () => context.push('/section/${section.id}'),
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Row(
+              children: [
+                CircleAvatar(
+                  radius: 22,
+                  backgroundColor: theme.colorScheme.primaryContainer,
+                  child: Text('$learned',
+                      style: TextStyle(
+                          color: theme.colorScheme.onPrimaryContainer,
+                          fontWeight: FontWeight.w700)),
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(isAr ? section.titleAr : section.titleEn,
+                          style: theme.textTheme.titleSmall
+                              ?.copyWith(fontWeight: FontWeight.w700)),
+                      const SizedBox(height: 4),
+                      Text(
+                        context.tr('homeItems', {'n': '${section.itemCount}'}),
+                        style: theme.textTheme.bodySmall?.copyWith(
+                            color: theme.colorScheme.onSurfaceVariant),
+                      ),
+                      const SizedBox(height: 8),
+                      ClipRRect(
+                        borderRadius: BorderRadius.circular(4),
+                        child: LinearProgressIndicator(
+                          value: ratio.clamp(0.0, 1.0),
+                          minHeight: 6,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Icon(
+                  open ? Icons.chevron_right : Icons.lock_outline,
+                  color: open
+                      ? theme.colorScheme.onSurfaceVariant
+                      : theme.colorScheme.outline,
+                ),
+              ],
+            ),
           ),
-        ]),
-        onTap: () => context.push('/lesson', extra: lesson),
+        ),
       ),
     );
   }
