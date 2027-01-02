@@ -52,7 +52,7 @@ jobs:
           env -u CI -u GITHUB_ACTIONS flutter build apk --release \
             --split-per-abi --obfuscate --split-debug-info=build/symbols $ARGS
           ls -l build/app/outputs/flutter-apk/
-          sha256sum build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+          sha256sum build/app/outputs/flutter-apk/app-*-release.apk
       - name: Read the package and launcher activity from the app
         run: |
           set -eu
@@ -61,7 +61,7 @@ jobs:
           ACT="$(grep -oE 'android:name="\.[A-Za-z0-9_]+Activity"' android/app/src/main/AndroidManifest.xml | head -1 | sed -E 's/.*"(\.[^"]+)".*/\1/')"
           test -n "$PKG" && test -n "$ACT"
           printf 'PKG=%s\nACT=%s\n' "$PKG" "$ACT" > apk/package.txt
-          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk apk/
+          cp build/app/outputs/flutter-apk/app-*-release.apk apk/
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -83,5 +83,6 @@ jobs:
           name: emulator-proof
           path: |
             apk/app-arm64-v8a-release.apk
+            apk/app-x86_64-release.apk
             proof/
           if-no-files-found: error

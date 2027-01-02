@@ -9,7 +9,14 @@ set +e
 
 PKG=$(sed -n 's/^PKG=//p' apk/package.txt | head -1)
 ACT=$(sed -n 's/^ACT=//p' apk/package.txt | head -1)
-APK=$(find apk -name '*.apk' | head -1)
+# The emulator is x86_64, so it installs the x86_64 split of the same build. The
+# arm64 split that goes to a phone is in the same artifact, built from the same
+# source with the same flags; only the ABI differs.
+ABI=$(adb shell getprop ro.product.cpu.abi 2>/dev/null | tr -d '\r')
+APK="apk/app-${ABI}-release.apk"
+if [ ! -f "${APK}" ]; then
+  APK=$(find apk -name "app-*-release.apk" | head -1)
+fi
 mkdir -p proof
 echo "== package ${PKG} activity ${ACT} apk ${APK}"
 if [ -z "${PKG}" ] || [ -z "${ACT}" ] || [ -z "${APK}" ]; then
