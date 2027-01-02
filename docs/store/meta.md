@@ -26,6 +26,14 @@ restaurant, interview, pharmacy, directions).
 | Promotional text | Free: 35% of every situation. New: the interview situation now has four lessons with a real salary conversation. | مجاني: 35% من كل موقف. جديد: موقف مقابلة العمل بأربعة دروس تشمل حوارًا حقيقيًا عن الراتب. |
 | Description | `docs/store/apple-en.txt` | `docs/store/apple-ar.txt` |
 
+## Frames
+
+Two sets, rendered from the running app, not one upscaled into the other:
+
+- Google Play: `store/play/<lang>/01..06` at 1080x1920, mirrored into
+  `fastlane/metadata/android/<lang>/images/phoneScreenshots/`.
+- App Store: `store/apple/<lang>/01..06` at 1290x2796 (6.7-inch).
+
 ## Notes
 
 - The app name never wraps onto two lines: 29 characters in English, 27 in
