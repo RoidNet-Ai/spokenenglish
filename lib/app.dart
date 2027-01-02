@@ -21,7 +21,9 @@ import 'features/settings/settings_page.dart';
 
 const kAppLocales = <Locale>[Locale('en'), Locale('ar')];
 
-final _router = GoRouter(
+/// The app's router. Public so a test can put the app back on its first
+/// screen between passes; nothing in the app writes to it from outside.
+final appRouter = GoRouter(
   initialLocation: '/learn',
   routes: [
     StatefulShellRoute.indexedStack(
@@ -86,7 +88,7 @@ class _SpokenEnglishAppState extends ConsumerState<SpokenEnglishApp>
     }
     if (state == AppLifecycleState.resumed) {
       final billing = ref.read(billingProvider);
-      final path = _router.routerDelegate.currentConfiguration.uri.path;
+      final path = appRouter.routerDelegate.currentConfiguration.uri.path;
       final onPaywall = path == '/paywall' || path == '/discount';
       AdsService.instance.appResumed(suppress: billing.pro || onPaywall);
     }
@@ -103,7 +105,7 @@ class _SpokenEnglishAppState extends ConsumerState<SpokenEnglishApp>
       _ => ThemeMode.system,
     };
     return MaterialApp.router(
-      routerConfig: _router,
+      routerConfig: appRouter,
       onGenerateTitle: (ctx) => ctx.tr('appName'),
       debugShowCheckedModeBanner: false,
       theme: AppTheme.build(Brightness.light),
@@ -128,14 +130,14 @@ class _FirstRunGate extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      final path = _router.routerDelegate.currentConfiguration.uri.path;
+      final path = appRouter.routerDelegate.currentConfiguration.uri.path;
       if (!progress.onboarded) {
-        if (path != '/onboarding') _router.go('/onboarding');
+        if (path != '/onboarding') appRouter.go('/onboarding');
         return;
       }
       if (!progress.disclaimerAccepted) {
         if (path != '/disclaimer' && path != '/onboarding') {
-          _router.go('/disclaimer');
+          appRouter.go('/disclaimer');
         }
         return;
       }
@@ -143,7 +145,7 @@ class _FirstRunGate extends ConsumerWidget {
           path != '/paywall' &&
           path != '/discount' &&
           path != '/disclaimer') {
-        _router.go('/paywall');
+        appRouter.go('/paywall');
       }
     });
     return child;
