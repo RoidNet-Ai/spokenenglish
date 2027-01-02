@@ -47,12 +47,13 @@ void main() {
     }
   });
 
-  Future<void> writeShot(WidgetTester t, GlobalKey key, String path) async {
+  Future<void> writeShot(WidgetTester t, GlobalKey key, String path,
+      {double width = 1080}) async {
     await t.runAsync(() async {
       final boundary =
           key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
       final image =
-          await boundary.toImage(pixelRatio: 1080 / boundary.size.width);
+          await boundary.toImage(pixelRatio: width / boundary.size.width);
       final data = await image.toByteData(format: ui.ImageByteFormat.png);
       File(path)
         ..createSync(recursive: true)
@@ -66,10 +67,23 @@ void main() {
       return;
     }
     AppTheme.captureFontFallback = const ['NotoSansArabic'];
-    t.view.devicePixelRatio = 3.0;
-    t.view.physicalSize = const Size(1080, 1920);
     addTearDown(t.view.reset);
 
+    // Google Play wants 1080x1920; the App Store wants the 6.7-inch size, so the
+    // same six screens are rendered twice rather than upscaled once.
+    const sizes = {
+      'play': Size(1080, 1920),
+      'apple': Size(1290, 2796),
+    };
+    const widths = {
+      'play': 1080.0,
+      'apple': 1290.0,
+    };
+
+    for (final sizeEntry in sizes.entries) {
+      final set = sizeEntry.key;
+      t.view.devicePixelRatio = 3.0;
+      t.view.physicalSize = sizeEntry.value;
     for (final lang in ['ar', 'en']) {
       final learned = <String>[];
       for (final l in course.sections.first.lessons) {
@@ -118,7 +132,8 @@ void main() {
       await t.pumpAndSettle();
 
       // 1. Home, with the plan and the situation list.
-      await writeShot(t, key, 'store/screenshots/$lang/01_home.png');
+      await writeShot(t, key, 'store/$set/$lang/01_home.png',
+          width: widths[set]!);
 
       // 2. The first situation.
       final sectionTile = find
@@ -130,7 +145,8 @@ void main() {
       await t.pumpAndSettle();
       await t.tap(sectionTile);
       await t.pumpAndSettle();
-      await writeShot(t, key, 'store/screenshots/$lang/02_section.png');
+      await writeShot(t, key, 'store/$set/$lang/02_section.png',
+          width: widths[set]!);
 
       // 3. The first lesson: dialogue, meaning, pronunciation, the action row.
       final lessonTile = find
@@ -142,12 +158,14 @@ void main() {
       await t.pumpAndSettle();
       await t.tap(lessonTile);
       await t.pumpAndSettle();
-      await writeShot(t, key, 'store/screenshots/$lang/03_lesson.png');
+      await writeShot(t, key, 'store/$set/$lang/03_lesson.png',
+          width: widths[set]!);
 
       // 4. The same lesson scrolled to the phrases.
       await t.drag(find.byType(ListView).first, const Offset(0, -700));
       await t.pumpAndSettle();
-      await writeShot(t, key, 'store/screenshots/$lang/04_phrases.png');
+      await writeShot(t, key, 'store/$set/$lang/04_phrases.png',
+          width: widths[set]!);
 
       // Back to the shell, then the review tab.
       await t.binding.handlePopRoute();
@@ -164,12 +182,14 @@ void main() {
         await t.tap(reveal.first);
         await t.pumpAndSettle();
       }
-      await writeShot(t, key, 'store/screenshots/$lang/05_review.png');
+      await writeShot(t, key, 'store/$set/$lang/05_review.png',
+          width: widths[set]!);
 
       // 6. Settings.
       await t.tap(find.byIcon(Icons.settings_outlined));
       await t.pumpAndSettle();
-      await writeShot(t, key, 'store/screenshots/$lang/06_settings.png');
+      await writeShot(t, key, 'store/$set/$lang/06_settings.png',
+          width: widths[set]!);
 
       for (final name in [
         '01_home',
@@ -179,13 +199,17 @@ void main() {
         '05_review',
         '06_settings'
       ]) {
-        File('fastlane/metadata/android/$lang/images/phoneScreenshots/$name.png')
-          ..createSync(recursive: true)
-          ..writeAsBytesSync(
-              File('store/screenshots/$lang/$name.png').readAsBytesSync());
+        if (set == 'play') {
+          File('fastlane/metadata/android/$lang/images/phoneScreenshots/$name.png')
+            ..createSync(recursive: true)
+            ..writeAsBytesSync(
+                File('store/play/$lang/$name.png').readAsBytesSync());
+        }
       }
     }
-    expect(File('store/screenshots/ar/01_home.png').existsSync(), isTrue);
-    expect(File('store/screenshots/en/06_settings.png').existsSync(), isTrue);
+    }
+    expect(File('store/play/ar/01_home.png').existsSync(), isTrue);
+    expect(File('store/play/en/06_settings.png').existsSync(), isTrue);
+    expect(File('store/apple/ar/06_settings.png').existsSync(), isTrue);
   });
 }
