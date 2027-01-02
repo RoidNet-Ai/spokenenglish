@@ -47,9 +47,12 @@ jobs:
           ARGS=""
           if [ -n "${{ inputs.version_name }}" ]; then ARGS="$ARGS --build-name=${{ inputs.version_name }}"; fi
           if [ -n "${{ inputs.version_code }}" ]; then ARGS="$ARGS --build-number=${{ inputs.version_code }}"; fi
-          env -u CI -u GITHUB_ACTIONS flutter build apk --release $ARGS
+          # The arm64 split is the file that goes to a phone, so that is the file
+          # the proof installs and the artifact carries.
+          env -u CI -u GITHUB_ACTIONS flutter build apk --release \
+            --split-per-abi --obfuscate --split-debug-info=build/symbols $ARGS
           ls -l build/app/outputs/flutter-apk/
-          sha256sum build/app/outputs/flutter-apk/app-release.apk
+          sha256sum build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
       - name: Read the package and launcher activity from the app
         run: |
           set -eu
@@ -58,7 +61,7 @@ jobs:
           ACT="$(grep -oE 'android:name="\.[A-Za-z0-9_]+Activity"' android/app/src/main/AndroidManifest.xml | head -1 | sed -E 's/.*"(\.[^"]+)".*/\1/')"
           test -n "$PKG" && test -n "$ACT"
           printf 'PKG=%s\nACT=%s\n' "$PKG" "$ACT" > apk/package.txt
-          cp build/app/outputs/flutter-apk/app-release.apk apk/
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk apk/
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -79,6 +82,6 @@ jobs:
         with:
           name: emulator-proof
           path: |
-            apk/app-release.apk
+            apk/app-arm64-v8a-release.apk
             proof/
           if-no-files-found: error
