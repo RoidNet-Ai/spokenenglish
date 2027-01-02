@@ -66,17 +66,17 @@ jobs:
           if [ -n "${{ inputs.version_code }}" ]; then ARGS="$ARGS --build-number=${{ inputs.version_code }}"; fi
           DEFINES=""
           if [ -n "${RC_ANDROID_KEY:-}" ]; then DEFINES="$DEFINES --dart-define=RC_ANDROID_KEY=$RC_ANDROID_KEY"; fi
-          # One ABI, so the file that goes to a phone is small enough to send
-          # over a chat instead of a 28 MB universal build.
-          flutter build apk --release --target-platform android-arm64 $DEFINES $ARGS
+          # Per-ABI, so the file that goes to a phone is the one its CPU needs
+          # and is small enough to send over a chat.
+          flutter build apk --release --split-per-abi $DEFINES $ARGS
           ls -l build/app/outputs/flutter-apk/
-          sha256sum build/app/outputs/flutter-apk/app-release.apk
-          cp build/app/outputs/flutter-apk/app-release.apk \
+          sha256sum build/app/outputs/flutter-apk/*.apk
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk \
              build/app/outputs/flutter-apk/spokenenglish-${ARGS_VERSION:-1.0.0}-arm64.apk
       - uses: actions/upload-artifact@v4
         with:
           name: release-apk
           path: |
-            build/app/outputs/flutter-apk/app-release.apk
+            build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
             build/app/outputs/flutter-apk/spokenenglish-*-arm64.apk
           if-no-files-found: error
