@@ -1,9 +1,12 @@
 name: Emulator proof
 
 # Builds the release APK and proves on an Android emulator that it opens and
-# stays up in Arabic and in English, with a screenshot of each language and the
-# logcat beside it. The APK it proves is the artifact it uploads, so the file
-# that goes to a phone is the file that was tested.
+# stays up in Arabic AND in English, with a screenshot and a logcat for each
+# language. The APK it proves is the artifact it uploads, so the file that goes
+# to a phone is the file that was tested.
+#
+# It runs here rather than through the shared lane because the shared lane
+# launches once, in the device's default language. The order asks for both.
 on:
   workflow_dispatch:
     inputs:
@@ -15,12 +18,67 @@ on:
         description: 'Version code (empty keeps pubspec)'
         required: false
         default: '1'
+      api_level:
+        description: 'Android API level'
+        required: false
+        default: '33'
 permissions:
   contents: read
 jobs:
   proof:
-    uses: RoidNet-Ai/roidnet-workflows/.github/workflows/flutter-emulator-proof.yml@main
-    with:
-      version_name: ${{ inputs.version_name }}
-      version_code: ${{ inputs.version_code }}
-      allow_test_admob: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Build the release APK
+        env:
+          ADMOB_APP_ID: ca-app-pub-3940256099942544~3347511713
+        run: |
+          set -eu
+          ARGS=""
+          if [ -n "${{ inputs.version_name }}" ]; then ARGS="$ARGS --build-name=${{ inputs.version_name }}"; fi
+          if [ -n "${{ inputs.version_code }}" ]; then ARGS="$ARGS --build-number=${{ inputs.version_code }}"; fi
+          env -u CI -u GITHUB_ACTIONS flutter build apk --release $ARGS
+          ls -l build/app/outputs/flutter-apk/
+          sha256sum build/app/outputs/flutter-apk/app-release.apk
+      - name: Read the package and launcher activity from the app
+        run: |
+          set -eu
+          mkdir -p apk
+          PKG="$(grep -rhoE 'applicationId[[:space:]]*=?[[:space:]]*"[^"]+"' android/app/build.gradle.kts | head -1 | sed -E 's/.*"([^"]+)".*/\1/')"
+          ACT="$(grep -oE 'android:name="\.[A-Za-z0-9_]+Activity"' android/app/src/main/AndroidManifest.xml | head -1 | sed -E 's/.*"(\.[^"]+)".*/\1/')"
+          test -n "$PKG" && test -n "$ACT"
+          printf 'PKG=%s\nACT=%s\n' "$PKG" "$ACT" > apk/package.txt
+          cp build/app/outputs/flutter-apk/app-release.apk apk/
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Boot, install, prove Arabic then English
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ inputs.api_level }}
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash .github/scripts/emulator_proof.sh
+      - name: Keep the proved APK, the screenshots and the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: emulator-proof
+          path: |
+            apk/app-release.apk
+            proof/
+          if-no-files-found: error
